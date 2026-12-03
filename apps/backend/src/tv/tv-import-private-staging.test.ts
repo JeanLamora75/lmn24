@@ -1,5 +1,6 @@
 import {describe,expect,it,vi} from "vitest";
 import {readFileSync} from "node:fs";
+import {resolve} from "node:path";
 import type {TvWriterLease} from "./tv-import-publisher";
 import {stagePrivateTvRevision} from "./tv-import-publisher";
 
@@ -32,7 +33,7 @@ describe("Private EPG draft schedule",()=>{
   expect(sql).toContain("'STAGING'");
   expect(sql).toContain("s.programme_rights_status='APPROVED'");
   expect(sql).not.toContain("programme_rights_reference");
-  const publisher=readFileSync(new URL("./tv-import-publisher.ts",import.meta.url),"utf8");
+  const publisher=readFileSync(resolve(process.cwd(),"src/tv/tv-import-publisher.ts"),"utf8");
   expect(publisher).not.toContain("nullif(btrim(s.programme_rights_reference)");
   expect(sql).toContain("INSERT INTO public.tv_airing");
   expect(sql).toContain("COMMIT");

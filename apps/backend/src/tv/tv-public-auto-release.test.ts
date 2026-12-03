@@ -1,6 +1,7 @@
 import {readFileSync} from "node:fs";
+import {resolve} from "node:path";
 import {describe,expect,it} from "vitest";
-const service=readFileSync(new URL("./tv-public.service.ts",import.meta.url),"utf8");
+const service=readFileSync(resolve(process.cwd(),"src/tv/tv-public.service.ts"),"utf8");
 describe("Guide TV: automatic availability of imported programmes",()=>{
  it("shows active channels without editorial review or a national number",()=>{
   const channels=service.slice(service.indexOf("private async channelRows("),service.indexOf("private async publishedAirings("));

@@ -1,7 +1,8 @@
 import {describe,expect,it} from "vitest";
 import {readFileSync} from "node:fs";
+import {resolve} from "node:path";
 
-const service=readFileSync(new URL("./tv-public.service.ts",import.meta.url),"utf8");
+const service=readFileSync(resolve(process.cwd(),"src/tv/tv-public.service.ts"),"utf8");
 const utcStart=`to_char(a.starts_at AT TIME ZONE 'UTC','YYYY-MM-DD"T"HH24:MI:SS.MS"Z"') AS "startsAt"`;
 const utcEnd=`to_char(a.ends_at AT TIME ZONE 'UTC','YYYY-MM-DD"T"HH24:MI:SS.MS"Z"') AS "endsAt"`;
 
