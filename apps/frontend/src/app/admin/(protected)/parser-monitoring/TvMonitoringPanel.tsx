@@ -29,17 +29,18 @@ export function TvMonitoringPanel({visible,period,from,to}:{
  const [page,setPage]=useState(1);
  const [status,setStatus]=useState<TvStatus>("ALL");
  const [revision,setRevision]=useState(0);
+ const [now,setNow]=useState(()=>Date.now());
+ function refresh(){setNow(Date.now());setRevision(n=>n+1);}
  const [detail,setDetail]=useState<TvRun|null>(null);
  const [events,setEvents]=useState<Array<{id:string;occurredAt:string;eventType:string;message:string}>>([]);
  const range=useMemo(()=>{
-  const now=Date.now();
   if(period==="custom"){
    const lo=from?Date.parse(from+"T00:00:00Z"):NaN;
    const hi=to?Date.parse(to+"T23:59:59.999Z"):NaN;
    return {lo,hi};
   }
   return {lo:now-(period==="24h"?1:period==="7d"?7:30)*86_400_000,hi:now};
- },[period,from,to]);
+ },[period,from,to,now]);
  useEffect(()=>{
   if(!visible||!Number.isFinite(range.lo)||!Number.isFinite(range.hi))return;
   const abort=new AbortController();
@@ -58,7 +59,9 @@ export function TvMonitoringPanel({visible,period,from,to}:{
  useEffect(()=>{
   if(!visible)return;
   const timer=window.setInterval(()=>{
-   if(document.visibilityState==="visible")setRevision(n=>n+1);
+   if(document.visibilityState==="visible"){
+    setNow(Date.now());setRevision(n=>n+1);
+   }
   },30_000);
   return()=>window.clearInterval(timer);
  },[visible]);
@@ -101,7 +104,7 @@ export function TvMonitoringPanel({visible,period,from,to}:{
      </select>
     </div>
     <div className="col-12 col-md-auto d-flex align-items-end">
-     <button type="button" className="btn btn-primary" onClick={()=>setRevision(n=>n+1)}
+     <button type="button" className="btn btn-primary" onClick={refresh}
       disabled={loading}>{loading?"Chargement…":"Actualiser"}</button>
     </div>
    </div>
@@ -151,7 +154,7 @@ export function TvMonitoringPanel({visible,period,from,to}:{
     </div>}
    {detail&&<div className="border rounded p-3 mt-3">
      <div className="d-flex justify-content-between align-items-center gap-2">
-      <h3 className="h6 mb-0">Événements de l'import du {dateText(detail.createdAt)}</h3>
+      <h3 className="h6 mb-0">Événements de l&apos;import du {dateText(detail.createdAt)}</h3>
       <button type="button" className="btn btn-sm btn-outline-secondary"
        onClick={()=>setDetail(null)}>Fermer</button>
      </div>

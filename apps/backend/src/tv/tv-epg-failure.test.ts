@@ -31,8 +31,8 @@ describe("EPG import error diagnostics (no secrets leak)",()=>{
  });
  it("distinguishes TLS, connection, compression and HTTP encoding without leaking upstream data",()=>{
   const cases:[Error,"DOWNLOAD"|"DECODE",string][]=[
-   [Object.assign(new Error("request failed for https://secret.example/token"),{code:"ECONNRESET"}),"DOWNLOAD","EPG_CONNECTION_ERROR"],
-   [Object.assign(new Error("socket hang up"),{code:"ECONNRESET"}),"DOWNLOAD","EPG_CONNECTION_ERROR"],
+   [Object.assign(new Error("request failed for https://secret.example/token"),{code:"ECONNRESET"}),"DOWNLOAD","EPG_CONNECTION_RESET"],
+   [Object.assign(new Error("socket hang up"),{code:"ECONNRESET"}),"DOWNLOAD","EPG_CONNECTION_RESET"],
    [Object.assign(new Error("certificate has expired"),{code:"CERT_HAS_EXPIRED"}),"DOWNLOAD","EPG_TLS_ERROR"],
    [new Error("incorrect header check"),"DOWNLOAD","EPG_GZIP_INVALID"],
    [new Error("unexpected end of file"),"DOWNLOAD","EPG_GZIP_INVALID"],

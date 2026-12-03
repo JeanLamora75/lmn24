@@ -16,7 +16,8 @@ describe("TV Guide: Channels tab and channel day",()=>{
   expect(css).toContain("grid-template-columns:repeat(4,minmax(0,1fr))");
   expect(css).toContain("grid-template-columns:repeat(3,minmax(0,1fr))");
   expect(css).toContain("grid-template-columns:repeat(2,minmax(0,1fr))");
-  expect(css).toContain("styles.logoTileCaption");
+  expect(css).toContain(".logoTileCaption");
+  expect(guide).toContain("styles.logoTileCaption");
   expect(guide).toContain("item.channel.number>0?");
   expect(guide).toContain("item.channel.name");
  });

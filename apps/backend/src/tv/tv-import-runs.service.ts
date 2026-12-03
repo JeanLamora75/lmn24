@@ -31,14 +31,14 @@ export class TvImportRunsService {
       // Prisma cannot deserialize that result type, so project a supported integer
       // while keeping the lock held for the full transaction.
       await tx.$queryRaw`SELECT 1::int AS locked FROM pg_advisory_xact_lock(241024,87)`;
-      // One automatic run per UTC calendar day, even if it has completed.
+      // One automatic run per Europe/Paris civil day, even if it has completed.
       // Checked under the same PostgreSQL queue-advisory lock as enqueue.
       if(input.trigger==="AUTOMATIC"){
         const existing=await tx.$queryRaw<Array<{id:string;status:string}>>`
           SELECT id,status FROM public.tv_import_run
           WHERE trigger='AUTOMATIC'
-            AND created_at >= date_trunc('day',now() AT TIME ZONE 'UTC') AT TIME ZONE 'UTC'
-            AND created_at < (date_trunc('day',now() AT TIME ZONE 'UTC')+interval '1 day') AT TIME ZONE 'UTC'
+            AND created_at >= date_trunc('day',now() AT TIME ZONE 'Europe/Paris') AT TIME ZONE 'Europe/Paris'
+            AND created_at < (date_trunc('day',now() AT TIME ZONE 'Europe/Paris')+interval '1 day') AT TIME ZONE 'Europe/Paris'
           ORDER BY created_at DESC LIMIT 1
         `;
         if(existing[0])return {id:existing[0].id,status:existing[0].status,scopeCount:0,alreadyScheduled:true};

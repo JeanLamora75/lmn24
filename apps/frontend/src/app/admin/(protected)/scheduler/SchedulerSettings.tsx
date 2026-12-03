@@ -12,7 +12,7 @@ type Config = {
   lastScheduledAt: string | null; updatedAt: string;
 };
 type TvGuideSchedule={enabled:boolean;configured:boolean;ready:boolean;missingFlags:string[];
- localTime:string;timezone:string;requestedDays:number;managedBy:"ENVIRONMENT"};
+ localTime:string;timezone:string;requestedDays:number;managedBy:"DATABASE";version:string|null;nextDueAt:string|null};
 const names: Record<Type,string> = {
   INFOS:"Actualités RSS/XML", VIDEOS:"Vidéos YouTube",
   WEATHER:"Météo mondiale", HOROSCOPE_IMPORT:"Import Horoscope",
@@ -24,7 +24,7 @@ export function SchedulerSettings() {
   const [tvGuide,setTvGuide] = useState<TvGuideSchedule|null>(null);
   const [draft,setDraft] = useState<Record<string,string>>({});
   const [loading,setLoading] = useState(true);
-  const [saving,setSaving] = useState<Type|null>(null);
+  const [saving,setSaving] = useState<Type|"TV_EPG"|null>(null);
   const [enabledDraft,setEnabledDraft] = useState<Record<string,boolean>>({});
   const [error,setError] = useState("");
   const [notice,setNotice] = useState("");
@@ -36,10 +36,10 @@ export function SchedulerSettings() {
     if(!Array.isArray(body.configured)) throw new Error("Configuration incorrecte.");
     setRows(body.configured);
     setTvGuide(body.tvGuide??null);
-    setEnabledDraft(Object.fromEntries(body.configured.map(x=>[x.parserType,x.isEnabled])));
-    setDraft(Object.fromEntries(body.configured.map(x=>[
+    setEnabledDraft({...Object.fromEntries(body.configured.map(x=>[x.parserType,x.isEnabled])),TV_EPG:body.tvGuide?.configured??false});
+    setDraft({...Object.fromEntries(body.configured.map(x=>[
       x.parserType, x.parserType==="HOROSCOPE_IMPORT" ? x.localTime??"06:15" : String(x.intervalMinutes??60)
-    ])));
+    ])),TV_EPG:body.tvGuide?.localTime??"04:00"});
   }, [router]);
   useEffect(()=>{let live=true;void (async()=>{try{await load()}catch(e){if(live)setError(String(e))}finally{if(live)setLoading(false)}})();return()=>{live=false};},[load]);
   async function save(row:Config) {
@@ -66,6 +66,25 @@ export function SchedulerSettings() {
       if(!res.ok){const b=await res.json().catch(()=>({})) as {message?:string};throw new Error(b.message||"Enregistrement impossible.")}
       await load();
       setNotice(enabled ? "Configuration enregistrée : parser activé." : "Configuration enregistrée : parser désactivé.");
+    }catch(e){setError(e instanceof Error?e.message:String(e))}finally{setSaving(null)}
+  }
+  async function saveTv() {
+    if(!tvGuide)return;
+    setError("");setNotice("");
+    const localTime=draft.TV_EPG??"";
+    if(!/^([01][0-9]|2[0-3]):[0-5][0-9]$/.test(localTime)){
+      setError("Indiquez une heure EPG valide.");return;
+    }
+    setSaving("TV_EPG");
+    try {
+      const res=await fetch("/api/admin/scheduler-settings",{
+        method:"PATCH",headers:{"content-type":"application/json"},
+        body:JSON.stringify({parserType:"TV_EPG",isEnabled:enabledDraft.TV_EPG??tvGuide.configured,
+          localTime,expectedVersion:tvGuide.version})
+      });
+      if(res.status===401){router.replace("/admin/login");return}
+      if(!res.ok){const b=await res.json().catch(()=>({})) as {message?:string};throw new Error(b.message||"Enregistrement EPG impossible.")}
+      await load();setNotice("Configuration EPG enregistrée.");
     }catch(e){setError(e instanceof Error?e.message:String(e))}finally{setSaving(null)}
   }
   return <main className="container py-4 py-lg-5">
@@ -117,19 +136,24 @@ export function SchedulerSettings() {
               </span>
             </div>
             <p className="small text-body-secondary mb-2">Import quotidien automatique des programmes TV sur {tvGuide.requestedDays} jours.</p>
+            <div className="form-check form-switch mb-3">
+              <input className="form-check-input" type="checkbox" role="switch" id="sched-enabled-TV_EPG"
+                checked={enabledDraft.TV_EPG??tvGuide.configured} disabled={saving!==null}
+                onChange={e=>setEnabledDraft(old=>({...old,TV_EPG:e.target.checked}))}/>
+              <label className="form-check-label" htmlFor="sched-enabled-TV_EPG">Activer les exécutions automatiques</label>
+            </div>
             <div className="mb-3">
-              <label className="form-label">Heure quotidienne ({tvGuide.timezone})</label>
-              <input className="form-control" type="time" readOnly value={tvGuide.localTime}
-                aria-label="Heure de collecte automatique du Guide TV"/>
+              <label className="form-label" htmlFor="sched-TV_EPG">Heure quotidienne ({tvGuide.timezone})</label>
+              <input id="sched-TV_EPG" className="form-control" type="time" value={draft.TV_EPG??tvGuide.localTime}
+                disabled={saving!==null} onChange={e=>setDraft(old=>({...old,TV_EPG:e.target.value}))}/>
             </div>
             <p className="small text-body-secondary mb-2">
-              {tvGuide.enabled?"Planification active, prochaine exécution à 04h00 (heure de Paris).":
+              {tvGuide.enabled?"Planification active. Prochaine échéance : "+(tvGuide.nextDueAt?new Date(tvGuide.nextDueAt).toLocaleString("fr-FR",{timeZone:"Europe/Paris"}):"non déterminée"):
                tvGuide.configured?"Planification configurée mais collecte non autorisée.":"Planification inactive."}
             </p>
-            <p className="small text-body-secondary">
-              Configuration gérée sur le serveur LMN24. Cette carte affiche l'état réel ;
-              elle ne modifie pas les paramètres du serveur.
-            </p>
+            <button className="btn btn-primary me-2 mb-2" type="button" disabled={saving!==null} onClick={()=>void saveTv()}>
+              <AdminIcon name="floppy" className="me-2 align-middle"/> {saving==="TV_EPG"?"Enregistrement…":"Enregistrer les paramètres"}
+            </button>
             <Link className="btn btn-outline-primary" href="/admin/tv/imports">
               <AdminIcon name="clock-history" className="me-2 align-middle"/>
               Voir les imports Guide TV

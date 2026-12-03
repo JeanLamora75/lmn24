@@ -2,14 +2,16 @@ import {Injectable,Logger,OnModuleDestroy,OnModuleInit} from "@nestjs/common";
 import {ConfigService} from "@nestjs/config";
 import {TvImportRunsService} from "./tv-import-runs.service";
 import {TvImportExecutionService} from "./tv-import-execution.service";
+import {DatabaseService} from "../database/database.service";
+import {readTvAutomaticSchedule,parisScheduleParts,tvTimePattern} from "./tv-automatic-schedule";
 
-/** 04:00 in Europe/Paris, regardless of CET/CEST. */
-export function dailyTvImportIsDue(now:Date,hourParis=4):boolean{
- if(!Number.isInteger(hourParis)||hourParis<0||hourParis>23)return false;
- const hour=Number(new Intl.DateTimeFormat("en-GB",{
-  timeZone:"Europe/Paris",hour:"2-digit",hourCycle:"h23",
- }).format(now));
- return hour===hourParis;
+/** Daily Paris time; preserve a 60-minute dispatch window for temporary contention. */
+export function dailyTvImportIsDue(now:Date,target:number|string="04:00"):boolean{
+ const localTime=typeof target==="number" ? String(target).padStart(2,"0")+":00" : target;
+ if(!tvTimePattern.test(localTime))return false;
+ const mins=(time:string)=>Number(time.slice(0,2))*60+Number(time.slice(3));
+ const delta=mins(parisScheduleParts(now).time)-mins(localTime);
+ return delta>=0 && delta<60;
 }
 
 /** Automatically starts a seven-day private EPG refresh once a day.
@@ -26,13 +28,9 @@ export class TvImportScheduler implements OnModuleInit,OnModuleDestroy {
   private readonly config:ConfigService,
   private readonly runs:TvImportRunsService,
   private readonly execution:TvImportExecutionService,
+  private readonly db:DatabaseService,
  ){}
- private enabled():boolean{
-  return this.config.get<string>("TV_IMPORT_AUTOMATIC_ENABLED")==="true"
-   && this.execution.readiness().ready;
- }
  onModuleInit(){
-  if(!this.enabled())return;
   this.timer=setInterval(()=>{void this.tick().catch(error=>this.logFailure(error));},60_000);
   this.timer.unref();
   void this.tick().catch(error=>this.logFailure(error));
@@ -45,9 +43,11 @@ export class TvImportScheduler implements OnModuleInit,OnModuleDestroy {
   this.logger.warn("Automatic TV import skipped or failed: "+(error instanceof Error?error.message:String(error)));
  }
  async tick(now=new Date()):Promise<boolean>{
-  if(!this.enabled()||!dailyTvImportIsDue(now)||this.inProgress)return false;
+  if(!this.execution.readiness().ready||this.inProgress)return false;
   this.inProgress=true;
   try{
+   const schedule=await readTvAutomaticSchedule(this.db,this.config);
+   if(!schedule.configured||!dailyTvImportIsDue(now,schedule.localTime))return false;
    const run=await this.runs.create({trigger:"AUTOMATIC",days:7,mode:"STAGING"});
    // A previous instance may already have created/started this day's run.
    // Never start it a second time when the idempotence guard returns it.
