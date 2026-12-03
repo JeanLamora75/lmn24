@@ -7,6 +7,7 @@ import { z } from "zod";
 import { AuthService } from "../auth/auth.service";
 import { AUTH_FAILURE_MESSAGE, DEFAULT_SESSION_COOKIE_NAME } from "../auth/auth.constants";
 import { DatabaseService } from "../database/database.service";
+import { readTvAutomaticSchedule, writeTvAutomaticSchedule, nextTvSchedule, parisScheduleParts, tvTimePattern } from "../tv/tv-automatic-schedule";
 
 type RequestLike = { headers: Record<string, string | string[] | undefined> };
 const parser = z.enum(["INFOS", "VIDEOS", "WEATHER", "HOROSCOPE_IMPORT"]);
@@ -48,20 +49,35 @@ export class SchedulerSettingsController {
     const flags=["TV_CATALOG_ADMIN_ENABLED","TV_IMPORTS_ENABLED",
       "TV_EPG_NETWORK_ENABLED","TV_MIGRATION_QUALIFIED","TV_EPG_SOURCE_USE_APPROVED"];
     const missingFlags=flags.filter(flag=>this.config.get<string>(flag)!=="true");
-    const configured=this.config.get<string>("TV_IMPORT_AUTOMATIC_ENABLED")==="true";
+    const schedule=await readTvAutomaticSchedule(this.db,this.config);
+    const configured=schedule.configured;
+    const enabled=configured && missingFlags.length===0;
+    const now=new Date();
+    const last=enabled ? await this.db.prisma.$queryRaw<Array<{createdAt:Date}>>`
+      SELECT created_at AS "createdAt" FROM public.tv_import_run
+      WHERE trigger='AUTOMATIC' ORDER BY created_at DESC LIMIT 1` : [];
+    const nextDueAt=enabled ? nextTvSchedule(now,schedule.localTime,last[0] ? parisScheduleParts(last[0].createdAt).date : undefined) : null;
     return { configured: await this.db.prisma.schedulerConfig.findMany({
       orderBy: { parserType: "asc" },
     }), schedulerActive: false,
-      tvGuide: { enabled: configured && missingFlags.length===0,
+      tvGuide: { enabled,
         configured, ready: missingFlags.length===0,
-        missingFlags, localTime:"04:00", timezone:"Europe/Paris",
-        requestedDays:7, managedBy:"ENVIRONMENT" as const },
+        missingFlags, localTime:schedule.localTime, timezone:"Europe/Paris",
+        nextDueAt, version:schedule.version, requestedDays:7, managedBy:"DATABASE" as const },
     };
   }
   @Patch()
   @Header("Cache-Control", "no-store")
   async update(@Req() req: RequestLike, @Body() body: unknown) {
     await this.assertAdmin(req);
+    const tvInput=z.object({parserType:z.literal("TV_EPG"),isEnabled:z.boolean(),
+      localTime:z.string().regex(tvTimePattern),expectedVersion:z.string().nullable()}).strict();
+    if (typeof body==="object" && body!==null && "parserType" in body && body.parserType==="TV_EPG") {
+      const tv=tvInput.safeParse(body);
+      if(!tv.success) throw new BadRequestException("Configuration EPG invalide.");
+      await writeTvAutomaticSchedule(this.db,tv.data.isEnabled,tv.data.localTime,tv.data.expectedVersion);
+      return {saved:true};
+    }
     const parsed = input.safeParse(body);
     if (!parsed.success) throw new BadRequestException("Configuration invalide.");
     const item = parsed.data;
