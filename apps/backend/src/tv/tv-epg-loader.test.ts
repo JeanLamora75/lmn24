@@ -76,7 +76,8 @@ describe("SCRUM-117 licensed in-memory EPG ingestion adapter",()=>{
   expect(query.mock.calls.some(c=>c[0].includes("INSERT INTO public.tv_channel(slug,name,logo_url,website_url)"))).toBe(true);
   expect(query.mock.calls.some(c=>c[0].includes("SET website_url=incoming.website_url"))).toBe(true);
   expect(query.mock.calls.some(c=>c[0].includes("c.logo_url <> ''"))).toBe(true);
-  expect(query.mock.calls.some(c=>c[0].includes("OR c.logo_url=''"))).toBe(true);
+  expect(query.mock.calls.some(c=>c[0].includes("c.logo_url NOT LIKE '/tv-icons/%'"))).toBe(true);
+  expect(query.mock.calls.some(c=>c[0].includes("AND incoming.logo_url IS NOT NULL"))).toBe(true);
   expect(query.mock.calls.some(c=>c[0].includes("UPDATE public.tv_channel_external_id"))).toBe(true);
   expect(query.mock.calls.some(c=>c[0].includes("INSERT INTO public.tv_channel_country"))).toBe(false);
   expect(query.mock.calls.some(c=>c[0].includes("INSERT INTO public.tv_programme"))).toBe(false);
@@ -203,7 +204,7 @@ describe("SCRUM-117 licensed in-memory EPG ingestion adapter",()=>{
    now:new Date("2026-11-21T12:00:00Z"),
   });
   const loaded=await loader.loadCountry(countryId,["s1","s2"],new AbortController().signal);
-  const mappings=query.mock.calls.filter(call=>call[0].includes("FROM public.tv_channel_external_id m"));
+  const mappings=query.mock.calls.filter(call=>call[0].includes("SELECT CASE WHEN vc.variant_id"));
   expect(mappings.length).toBeGreaterThan(0);
   expect(mappings.every(call=>call[0].includes("cc.is_active=TRUE"))).toBe(true);
   expect(loaded.days).toEqual([]);

@@ -10,7 +10,10 @@ describe("Guide TV integrates into existing parser administration",()=>{
   expect(scheduler).toContain("Guide TV — Import EPG");
   expect(scheduler).toContain("tvGuide.enabled");
   expect(scheduler).toContain('href="/admin/tv/imports"');
-  expect(scheduler).toContain("Configuration gérée sur le serveur LMN24");
+  expect(scheduler).toContain('parserType:"TV_EPG"');
+  expect(scheduler).toContain("expectedVersion:tvGuide.version");
+  expect(scheduler).toContain("onClick={()=>void saveTv()}");
+  expect(scheduler).toContain("setDraft(old=>({...old,TV_EPG:e.target.value}))");
  });
  it("adds TV selection and its own monitoring panel without polluting Infos/Videos",()=>{
   expect(monitoring).toContain('<option value="TV">Guide TV</option>');
