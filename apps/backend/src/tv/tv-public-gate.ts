@@ -5,6 +5,8 @@ export function isPublicTvApiPath(path: string): boolean {
 }
 
 export function isPublicTvReleased(env: Record<string, string | undefined> = process.env): boolean {
+  // Public release is unconditional; retain the argument for existing callers.
+  void env;
   return true;
 }
 
