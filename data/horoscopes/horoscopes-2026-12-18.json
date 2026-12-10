@@ -1,0 +1,1049 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-10T01:33:42.244535+01:00",
+  "timezone": "Europe/Paris",
+  "astronomy": {
+    "validationStatus": "PARTIAL",
+    "source": "CosmyDay",
+    "sourceUrl": "https://api.cosmyday.com/",
+    "attribution": "Données astronomiques : CosmyDay — https://cosmyday.com (utilisation avec attribution requise).",
+    "requestedDateTime": "2026-12-18T12:00:00+01:00",
+    "requestedTimezone": "Europe/Paris",
+    "requestedUtc": "2026-12-18T11:00:00+00:00",
+    "calculationParameters": {
+      "year": 2026,
+      "month": 12,
+      "day": 18,
+      "hour": 12,
+      "minute": 0,
+      "lat": 48.8566,
+      "lon": 2.3522
+    },
+    "confirmedParameters": [
+      "Paramètres effectivement envoyés : date 2026-12-18, heure locale 12:00, latitude 48.8566, longitude 2.3522",
+      "Documentation fournisseur : /natal interprète l’heure comme locale aux coordonnées et résout le fuseau",
+      "Documentation méthodologique fournisseur : astrologie occidentale tropicale et calcul Swiss Ephemeris",
+      "Réponse identifiable reçue avec positions, signes, longitudes, vitesses et rétrogradations"
+    ],
+    "unconfirmedParameters": [
+      "Horodatage effectif absent de la réponse",
+      "Référentiel géocentrique non déclaré explicitement dans la réponse",
+      "Positions non comparées à une seconde éphéméride indépendante"
+    ],
+    "responseConfirmedDateTime": null,
+    "validationNotes": "La requête a été envoyée pour 12:00 heure locale de Paris, correspondant explicitement à 11:00 UTC le 18 décembre 2026. La documentation établit la convention horaire locale et la méthodologie tropicale. La réponse ne répète pas l’instant calculé ni le référentiel géocentrique; sans vérification indépendante des positions, le niveau reste PARTIAL. Les aspects LMN24 sont recalculés arithmétiquement avec les orbes V4.1; cette cohérence ne constitue pas une validation indépendante.",
+    "editorialMode": "astronomical",
+    "referenceVersion": "LMN24 technical V4.1",
+    "editorialVersion": "LMN24 V5 — Horoscope Premium",
+    "validationChecks": {
+      "providerResponseRetrieved": true,
+      "requiredBodiesPresent": true,
+      "longitudeRangesChecked": true,
+      "signIndexConsistencyChecked": true,
+      "retrogradeSpeedConsistencyChecked": true,
+      "aspectArithmeticChecked": true,
+      "independentEphemerisVerification": false
+    },
+    "interpretationRules": {
+      "zodiac": "Western tropical, confirmed by provider methodology documentation",
+      "coordinatePreference": "Geocentric preferred; not explicitly confirmed in response",
+      "solarMethod": "Whole-sign solar sectors used as a documented symbolic editorial method, without individual natal claim",
+      "majorAspects": {
+        "conjunction": {
+          "angle": 0,
+          "orb": 8
+        },
+        "sextile": {
+          "angle": 60,
+          "orb": 4
+        },
+        "square": {
+          "angle": 90,
+          "orb": 6
+        },
+        "trine": {
+          "angle": 120,
+          "orb": 6
+        },
+        "opposition": {
+          "angle": 180,
+          "orb": 8
+        }
+      }
+    },
+    "languageVariants": {
+      "en": "en-GB",
+      "pt": "pt-PT"
+    },
+    "historyNotes": "Quatorze journées précédentes, du 4 au 17 décembre 2026, consultées pour les thèmes, structures, ouvertures, chutes et répétitions.",
+    "ephemerisPath": "data/astrology/ephemeris/astrology-2026-12-18.json",
+    "editorialReview": {
+      "reference": "LMN24 V5 — Horoscope Premium",
+      "frenchPassCompleted": true,
+      "internationalPassCompleted": true,
+      "assessment": "Appréciation éditoriale subjective; contrôles techniques séparés."
+    }
+  },
+  "horoscopes": [
+    {
+      "date": "2026-12-18",
+      "sign": "aries",
+      "language": "fr",
+      "general": "Le jour s’allume comme une allumette dans une pièce restée trop longtemps silencieuse. Une décision personnelle, un déplacement ou une prise de position retrouve soudain du nerf. La Lune reçue en Bélier colore symboliquement cette reprise, près de Saturne qui lui donne du poids. Votre courage aime l’instant décisif. La vigilance concerne la hâte de transformer tout frémissement en victoire. Ce vendredi, le vrai départ n’a rien d’une fuite : il choisit sa direction et accepte le premier effort.",
+      "love": "Le désir revient au premier plan, franc, vivant, légèrement impatient. Une présence capable de soutenir votre intensité sans la flatter vous intrigue. La tendresse se glisse dans le courage d’être touché avant d’avoir gagné.",
+      "work": "Une initiative réclame votre signature, avec davantage de tenue que de bruit. Vous pouvez ouvrir la marche sans porter tout le projet. L’autorité naît ici d’un geste net, suivi d’une constance crédible.",
+      "finance": "Une envie immédiate met le budget au défi de suivre votre rythme. Le plaisir reste possible, mais l’achat impulsif aime les faux départs. Une nuit de distance rend au désir sa véritable taille.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "aries",
+      "language": "en",
+      "general": "A new current runs through courage choosing a real beginning, giving ordinary scenes an unexpectedly vivid edge — Your courage knows how to answer it, although absorbing every expectation may briefly complicate the rhythm — Notice what changes in one conversation, task or private choice — the day is most persuasive in its details — Nothing needs to be forced into a verdict — Friday gives the image a vivid and quietly decisive rhythm — The day carries one private image — old walls learning new light.",
+      "love": "Desire responds to a presence that is warm, distinctive and unforced — Around courage choosing a real beginning, absorbing every expectation loses some of its hold when affection is allowed to be playful, tender and unmistakably sincere — Affection deepens when warmth can become presence without losing mystery.",
+      "work": "Ambition finds a sharper outline around courage choosing a real beginning — Your courage brings personality to the work, while one practical exchange keeps absorbing every expectation from stealing the momentum or obscuring the result — Professional energy gains authority through consistency, clarity and one bold idea.",
+      "finance": "A material wish connected with courage choosing a real beginning reveals more than a price — Your courage distinguishes genuine pleasure from the urgency created by absorbing every expectation, leaving tomorrow comfortably inside the decision — Material choices look wiser when pleasure is allowed to last.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "aries",
+      "language": "de",
+      "general": "Ein neuer Strom durchzieht Mut wählt einen wirklichen Anfang und gibt vertrauten Szenen eine überraschend lebendige Kontur — Ihre Mut antwortet darauf, obwohl jede Erwartung aufzunehmen den Rhythmus kurz verkompliziert — Achten Sie auf ein Gespräch, eine Aufgabe oder eine private Wahl — Der Tag überzeugt im Detail — Nichts braucht ein endgültiges Urteil — Der Freitag gibt dem Bild einen lebendigen und ruhig entschiedenen Rhythmus — Ein persönliches Bild begleitet den Tag — alte Mauern lernen neues Licht.",
+      "love": "Begehren antwortet auf eine warme, eigenständige und ungezwungene Präsenz — Rund um Mut wählt einen wirklichen Anfang verliert jede Erwartung aufzunehmen an Macht, sobald Zuneigung spielerisch, zärtlich und unverkennbar aufrichtig sein darf — Gefühle vertiefen sich, wenn Wärme Präsenz wird ohne ihr Geheimnis zu verlieren.",
+      "work": "Ehrgeiz bekommt rund um Mut wählt einen wirklichen Anfang eine schärfere Kontur — Ihre Mut gibt der Arbeit Persönlichkeit — ein konkreter Austausch verhindert, dass jede Erwartung aufzunehmen Schwung oder Ergebnis verdeckt — Berufliche Energie gewinnt durch Beständigkeit, Klarheit und eine kühne Idee Autorität.",
+      "finance": "Ein materieller Wunsch rund um Mut wählt einen wirklichen Anfang verrät mehr als seinen Preis — Ihre Mut unterscheidet echtes Vergnügen von der Dringlichkeit durch jede Erwartung aufzunehmen und lässt morgen bequem in der Entscheidung wohnen — Materielle Entscheidungen wirken klüger, wenn Freude dauern darf.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "aries",
+      "language": "es",
+      "general": "Una corriente nueva atraviesa el valor elige un comienzo real y da a las escenas habituales un relieve inesperadamente vivo — Su valor sabe responder, aunque absorber todas las expectativas complique un instante el ritmo — Observe lo que cambia en una conversación, una tarea o una elección íntima — el día convence en los detalles — Nada necesita convertirse en veredicto — El viernes da a la imagen un ritmo vivo y discretamente decisivo — El día guarda una imagen privada — viejos muros aprenden otra luz.",
+      "love": "El deseo responde a una presencia cálida, singular y sin artificio — Alrededor de el valor elige un comienzo real, absorber todas las expectativas pierde fuerza cuando el afecto puede mostrarse juguetón, tierno e inequívocamente sincero — El afecto se profundiza cuando la calidez se vuelve presencia sin perder misterio.",
+      "work": "La ambición adquiere un contorno más nítido alrededor de el valor elige un comienzo real — Su valor da personalidad al trabajo, y un intercambio concreto impide que absorber todas las expectativas robe impulso o esconda el resultado — La energía profesional gana autoridad con constancia, claridad y una idea audaz.",
+      "finance": "Un deseo material ligado a el valor elige un comienzo real cuenta más que su precio — Su valor distingue el placer verdadero de la urgencia creada por absorber todas las expectativas y deja el mañana cómodamente dentro de la decisión — Las elecciones materiales son más sabias cuando el placer puede durar.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "aries",
+      "language": "it",
+      "general": "Una corrente nuova attraversa il coraggio sceglie un inizio reale e dà alle scene abituali un profilo sorprendentemente vivo — La vostra coraggio sa rispondere, anche se assorbire ogni aspettativa complica per un attimo il ritmo — Osservate ciò che cambia in una conversazione, un compito o una scelta privata — la giornata convince nei dettagli — Nulla deve diventare un verdetto — Il venerdì dà all’immagine un ritmo vivo e quietamente deciso — La giornata custodisce un’immagine privata — vecchi muri imparano una luce nuova.",
+      "love": "Il desiderio risponde a una presenza calda, singolare e spontanea — Intorno a il coraggio sceglie un inizio reale, assorbire ogni aspettativa perde forza quando l’affetto può mostrarsi giocoso, tenero e inconfondibilmente sincero — L’affetto si approfondisce quando il calore diventa presenza senza perdere mistero.",
+      "work": "L’ambizione acquista un contorno più netto intorno a il coraggio sceglie un inizio reale — La vostra coraggio dà personalità al lavoro, mentre uno scambio concreto impedisce a assorbire ogni aspettativa di rubare slancio o nascondere il risultato — L’energia professionale acquista autorevolezza con costanza, chiarezza e un’idea audace.",
+      "finance": "Un desiderio materiale legato a il coraggio sceglie un inizio reale racconta più del suo prezzo — La vostra coraggio distingue il piacere autentico dall’urgenza creata da assorbire ogni aspettativa e lascia il domani comodamente dentro la scelta — Le scelte materiali diventano più sagge quando il piacere può durare.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "aries",
+      "language": "pt",
+      "general": "Uma corrente nova atravessa a coragem escolhe um começo real e dá às cenas habituais um relevo inesperadamente vivo — A sua coragem sabe responder, embora absorver todas as expectativas complique por instantes o ritmo — Repare no que muda numa conversa, tarefa ou escolha íntima — o dia convence nos pormenores — Nada precisa de virar veredicto — A sexta-feira dá à imagem um ritmo vivo e discretamente decisivo — O dia guarda uma imagem íntima — paredes antigas aprendem nova luz.",
+      "love": "O desejo responde a uma presença calorosa, singular e sem artifício — Em torno de a coragem escolhe um começo real, absorver todas as expectativas perde força quando o afeto pode ser brincalhão, terno e inequivocamente sincero — O afeto aprofunda-se quando o calor se torna presença sem perder mistério.",
+      "work": "A ambição ganha um contorno mais nítido em torno de a coragem escolhe um começo real — A sua coragem dá personalidade ao trabalho, e uma troca concreta impede que absorver todas as expectativas roube impulso ou esconda o resultado — A energia profissional ganha autoridade com constância, clareza e uma ideia audaz.",
+      "finance": "Um desejo material ligado a a coragem escolhe um começo real diz mais do que o preço — A sua coragem distingue prazer verdadeiro da urgência criada por absorver todas as expectativas e deixa o amanhã confortavelmente dentro da decisão — As escolhas materiais tornam-se mais sábias quando o prazer pode durar.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "aries",
+      "language": "ru",
+      "general": "Новый поток проходит через тему «смелость выбирает настоящее начало» и придаёт привычным сценам неожиданно живой рельеф — Ваша смелость умеет ему ответить, хотя поглощение всех ожиданий на мгновение усложняет ритм — Заметьте перемену в разговоре, задаче или личном выборе — день убедителен именно в деталях — Ничего не нужно превращать в приговор — Пятница даёт образу живой и тихо решительный ритм — У дня есть личный образ — старые стены учатся новому свету.",
+      "love": "Желание откликается на тёплое, своеобразное и естественное присутствие — В теме «смелость выбирает настоящее начало» поглощение всех ожиданий теряет силу, когда чувство может быть игривым, нежным и безошибочно искренним — Чувство углубляется, когда тепло становится присутствием без утраты тайны.",
+      "work": "В теме «смелость выбирает настоящее начало» амбиция получает более чёткий контур — Ваша смелость придаёт работе характер, а конкретный разговор не позволяет теме «поглощение всех ожиданий» отнять импульс или скрыть результат — Рабочая энергия обретает вес благодаря постоянству, ясности и одной смелой идее.",
+      "finance": "Материальное желание вокруг темы «смелость выбирает настоящее начало» говорит больше своей цены — Ваша смелость отличает подлинное удовольствие от срочности, которую создаёт поглощение всех ожиданий, и оставляет завтра внутри решения — Материальный выбор мудрее, когда удовольствие может длиться.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "aries",
+      "language": "nl",
+      "general": "Een nieuwe stroom loopt door moed kiest een werkelijk begin en geeft vertrouwde scènes een onverwacht levendig reliëf — Je moed weet erop te antwoorden, al maakt alle verwachtingen opnemen het ritme even ingewikkeld — Let op wat verschuift in een gesprek, taak of persoonlijke keuze — de dag overtuigt in details — Niets hoeft een eindoordeel te worden — Vrijdag geeft het beeld een levendig en stil beslist ritme — De dag bewaart één persoonlijk beeld — oude muren leren nieuw licht.",
+      "love": "Verlangen reageert op een warme, eigenzinnige en natuurlijke aanwezigheid — Rond moed kiest een werkelijk begin verliest alle verwachtingen opnemen haar greep wanneer genegenheid speels, teder en onmiskenbaar oprecht mag zijn — Genegenheid verdiept wanneer warmte aanwezigheid wordt zonder mysterie te verliezen.",
+      "work": "Ambitie krijgt rond moed kiest een werkelijk begin een scherpere omtrek — Je moed geeft het werk persoonlijkheid — één concrete uitwisseling voorkomt dat alle verwachtingen opnemen de vaart steelt of het resultaat verduistert — Professionele energie krijgt gezag door volharding, helderheid en één stout idee.",
+      "finance": "Een materiële wens rond moed kiest een werkelijk begin vertelt meer dan haar prijs — Je moed onderscheidt echt plezier van de haast die alle verwachtingen opnemen veroorzaakt en laat morgen comfortabel in de beslissing wonen — Materiële keuzes worden wijzer wanneer plezier mag voortduren.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "taurus",
+      "language": "fr",
+      "general": "Derrière le calme, quelque chose prépare sa sortie. Une intuition, une fatigue ou un projet discret demande moins de contrôle et davantage de confiance dans sa lente maturation. Vénus reçue en Scorpion approfondit symboliquement les attachements, tandis que la Lune en Bélier agite les coulisses. Votre stabilité protège l’essentiel. La vigilance serait de confondre repos et immobilité. Ce vendredi, la terre ne paraît pas bouger ; pourtant, sous la surface, une racine vient de choisir son printemps.",
+      "love": "La sensualité préfère aujourd’hui les signes confidentiels aux grandes déclarations. Un trouble ancien se réveille avec une douceur neuve. La proximité devient précieuse lorsqu’elle garde un jardin secret sans dresser de clôture entre deux êtres.",
+      "work": "Un projet mûri loin des regards commence à montrer sa forme. Votre patience lui donne de la solidité, mais nul besoin de tout révéler. Une étape préparatoire suffit à confirmer que l’idée respire.",
+      "finance": "Une dépense de confort ou de beauté semble promettre un apaisement immédiat. Le besoin réel est peut-être plus intime. Garder une marge disponible offre une sécurité plus sensuelle qu’un objet acheté pour calmer l’attente.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "taurus",
+      "language": "en",
+      "general": "A new current runs through trust preparing its quiet emergence, giving ordinary scenes an unexpectedly vivid edge — Your practical steadiness knows how to answer it, although despising fruitful detours may briefly complicate the rhythm — Notice what changes in one conversation, task or private choice — the day is most persuasive in its details — Nothing needs to be forced into a verdict — Friday gives the image a vivid and quietly decisive rhythm — The day carries one private image — a signed letter beneath a door.",
+      "love": "Desire responds to a presence that is warm, distinctive and unforced — Around trust preparing its quiet emergence, despising fruitful detours loses some of its hold when affection is allowed to be playful, tender and unmistakably sincere — Affection deepens when warmth can become presence without losing mystery.",
+      "work": "Ambition finds a sharper outline around trust preparing its quiet emergence — Your practical steadiness brings personality to the work, while one practical exchange keeps despising fruitful detours from stealing the momentum or obscuring the result — Professional energy gains authority through consistency, clarity and one bold idea.",
+      "finance": "A material wish connected with trust preparing its quiet emergence reveals more than a price — Your practical steadiness distinguishes genuine pleasure from the urgency created by despising fruitful detours, leaving tomorrow comfortably inside the decision — Material choices look wiser when pleasure is allowed to last.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "taurus",
+      "language": "de",
+      "general": "Ein neuer Strom durchzieht Vertrauen bereitet still sein Erscheinen vor und gibt vertrauten Szenen eine überraschend lebendige Kontur — Ihre praktische Beständigkeit antwortet darauf, obwohl fruchtbare Umwege abzuwerten den Rhythmus kurz verkompliziert — Achten Sie auf ein Gespräch, eine Aufgabe oder eine private Wahl — Der Tag überzeugt im Detail — Nichts braucht ein endgültiges Urteil — Der Freitag gibt dem Bild einen lebendigen und ruhig entschiedenen Rhythmus — Ein persönliches Bild begleitet den Tag — ein unterschriebener Brief unter der Tür.",
+      "love": "Begehren antwortet auf eine warme, eigenständige und ungezwungene Präsenz — Rund um Vertrauen bereitet still sein Erscheinen vor verliert fruchtbare Umwege abzuwerten an Macht, sobald Zuneigung spielerisch, zärtlich und unverkennbar aufrichtig sein darf — Gefühle vertiefen sich, wenn Wärme Präsenz wird ohne ihr Geheimnis zu verlieren.",
+      "work": "Ehrgeiz bekommt rund um Vertrauen bereitet still sein Erscheinen vor eine schärfere Kontur — Ihre praktische Beständigkeit gibt der Arbeit Persönlichkeit — ein konkreter Austausch verhindert, dass fruchtbare Umwege abzuwerten Schwung oder Ergebnis verdeckt — Berufliche Energie gewinnt durch Beständigkeit, Klarheit und eine kühne Idee Autorität.",
+      "finance": "Ein materieller Wunsch rund um Vertrauen bereitet still sein Erscheinen vor verrät mehr als seinen Preis — Ihre praktische Beständigkeit unterscheidet echtes Vergnügen von der Dringlichkeit durch fruchtbare Umwege abzuwerten und lässt morgen bequem in der Entscheidung wohnen — Materielle Entscheidungen wirken klüger, wenn Freude dauern darf.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "taurus",
+      "language": "es",
+      "general": "Una corriente nueva atraviesa la confianza prepara su aparición silenciosa y da a las escenas habituales un relieve inesperadamente vivo — Su estabilidad práctica sabe responder, aunque despreciar los desvíos fecundos complique un instante el ritmo — Observe lo que cambia en una conversación, una tarea o una elección íntima — el día convence en los detalles — Nada necesita convertirse en veredicto — El viernes da a la imagen un ritmo vivo y discretamente decisivo — El día guarda una imagen privada — una carta firmada bajo la puerta.",
+      "love": "El deseo responde a una presencia cálida, singular y sin artificio — Alrededor de la confianza prepara su aparición silenciosa, despreciar los desvíos fecundos pierde fuerza cuando el afecto puede mostrarse juguetón, tierno e inequívocamente sincero — El afecto se profundiza cuando la calidez se vuelve presencia sin perder misterio.",
+      "work": "La ambición adquiere un contorno más nítido alrededor de la confianza prepara su aparición silenciosa — Su estabilidad práctica da personalidad al trabajo, y un intercambio concreto impide que despreciar los desvíos fecundos robe impulso o esconda el resultado — La energía profesional gana autoridad con constancia, claridad y una idea audaz.",
+      "finance": "Un deseo material ligado a la confianza prepara su aparición silenciosa cuenta más que su precio — Su estabilidad práctica distingue el placer verdadero de la urgencia creada por despreciar los desvíos fecundos y deja el mañana cómodamente dentro de la decisión — Las elecciones materiales son más sabias cuando el placer puede durar.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "taurus",
+      "language": "it",
+      "general": "Una corrente nuova attraversa la fiducia prepara la sua quieta emersione e dà alle scene abituali un profilo sorprendentemente vivo — La vostra stabilità concreta sa rispondere, anche se disprezzare le deviazioni feconde complica per un attimo il ritmo — Osservate ciò che cambia in una conversazione, un compito o una scelta privata — la giornata convince nei dettagli — Nulla deve diventare un verdetto — Il venerdì dà all’immagine un ritmo vivo e quietamente deciso — La giornata custodisce un’immagine privata — una lettera firmata sotto la porta.",
+      "love": "Il desiderio risponde a una presenza calda, singolare e spontanea — Intorno a la fiducia prepara la sua quieta emersione, disprezzare le deviazioni feconde perde forza quando l’affetto può mostrarsi giocoso, tenero e inconfondibilmente sincero — L’affetto si approfondisce quando il calore diventa presenza senza perdere mistero.",
+      "work": "L’ambizione acquista un contorno più netto intorno a la fiducia prepara la sua quieta emersione — La vostra stabilità concreta dà personalità al lavoro, mentre uno scambio concreto impedisce a disprezzare le deviazioni feconde di rubare slancio o nascondere il risultato — L’energia professionale acquista autorevolezza con costanza, chiarezza e un’idea audace.",
+      "finance": "Un desiderio materiale legato a la fiducia prepara la sua quieta emersione racconta più del suo prezzo — La vostra stabilità concreta distingue il piacere autentico dall’urgenza creata da disprezzare le deviazioni feconde e lascia il domani comodamente dentro la scelta — Le scelte materiali diventano più sagge quando il piacere può durare.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "taurus",
+      "language": "pt",
+      "general": "Uma corrente nova atravessa a confiança prepara a sua emergência silenciosa e dá às cenas habituais um relevo inesperadamente vivo — A sua estabilidade prática sabe responder, embora desprezar desvios fecundos complique por instantes o ritmo — Repare no que muda numa conversa, tarefa ou escolha íntima — o dia convence nos pormenores — Nada precisa de virar veredicto — A sexta-feira dá à imagem um ritmo vivo e discretamente decisivo — O dia guarda uma imagem íntima — uma carta assinada sob a porta.",
+      "love": "O desejo responde a uma presença calorosa, singular e sem artifício — Em torno de a confiança prepara a sua emergência silenciosa, desprezar desvios fecundos perde força quando o afeto pode ser brincalhão, terno e inequivocamente sincero — O afeto aprofunda-se quando o calor se torna presença sem perder mistério.",
+      "work": "A ambição ganha um contorno mais nítido em torno de a confiança prepara a sua emergência silenciosa — A sua estabilidade prática dá personalidade ao trabalho, e uma troca concreta impede que desprezar desvios fecundos roube impulso ou esconda o resultado — A energia profissional ganha autoridade com constância, clareza e uma ideia audaz.",
+      "finance": "Um desejo material ligado a a confiança prepara a sua emergência silenciosa diz mais do que o preço — A sua estabilidade prática distingue prazer verdadeiro da urgência criada por desprezar desvios fecundos e deixa o amanhã confortavelmente dentro da decisão — As escolhas materiais tornam-se mais sábias quando o prazer pode durar.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "taurus",
+      "language": "ru",
+      "general": "Новый поток проходит через тему «доверие готовит тихое появление» и придаёт привычным сценам неожиданно живой рельеф — Ваша практическая устойчивость умеет ему ответить, хотя пренебрежение плодотворными обходами на мгновение усложняет ритм — Заметьте перемену в разговоре, задаче или личном выборе — день убедителен именно в деталях — Ничего не нужно превращать в приговор — Пятница даёт образу живой и тихо решительный ритм — У дня есть личный образ — подписанное письмо под дверью.",
+      "love": "Желание откликается на тёплое, своеобразное и естественное присутствие — В теме «доверие готовит тихое появление» пренебрежение плодотворными обходами теряет силу, когда чувство может быть игривым, нежным и безошибочно искренним — Чувство углубляется, когда тепло становится присутствием без утраты тайны.",
+      "work": "В теме «доверие готовит тихое появление» амбиция получает более чёткий контур — Ваша практическая устойчивость придаёт работе характер, а конкретный разговор не позволяет теме «пренебрежение плодотворными обходами» отнять импульс или скрыть результат — Рабочая энергия обретает вес благодаря постоянству, ясности и одной смелой идее.",
+      "finance": "Материальное желание вокруг темы «доверие готовит тихое появление» говорит больше своей цены — Ваша практическая устойчивость отличает подлинное удовольствие от срочности, которую создаёт пренебрежение плодотворными обходами, и оставляет завтра внутри решения — Материальный выбор мудрее, когда удовольствие может длиться.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "taurus",
+      "language": "nl",
+      "general": "Een nieuwe stroom loopt door vertrouwen bereidt zijn stille verschijning voor en geeft vertrouwde scènes een onverwacht levendig reliëf — Je praktische standvastigheid weet erop te antwoorden, al maakt vruchtbare omwegen verachten het ritme even ingewikkeld — Let op wat verschuift in een gesprek, taak of persoonlijke keuze — de dag overtuigt in details — Niets hoeft een eindoordeel te worden — Vrijdag geeft het beeld een levendig en stil beslist ritme — De dag bewaart één persoonlijk beeld — een ondertekende brief onder een deur.",
+      "love": "Verlangen reageert op een warme, eigenzinnige en natuurlijke aanwezigheid — Rond vertrouwen bereidt zijn stille verschijning voor verliest vruchtbare omwegen verachten haar greep wanneer genegenheid speels, teder en onmiskenbaar oprecht mag zijn — Genegenheid verdiept wanneer warmte aanwezigheid wordt zonder mysterie te verliezen.",
+      "work": "Ambitie krijgt rond vertrouwen bereidt zijn stille verschijning voor een scherpere omtrek — Je praktische standvastigheid geeft het werk persoonlijkheid — één concrete uitwisseling voorkomt dat vruchtbare omwegen verachten de vaart steelt of het resultaat verduistert — Professionele energie krijgt gezag door volharding, helderheid en één stout idee.",
+      "finance": "Een materiële wens rond vertrouwen bereidt zijn stille verschijning voor vertelt meer dan haar prijs — Je praktische standvastigheid onderscheidt echt plezier van de haast die vruchtbare omwegen verachten veroorzaakt en laat morgen comfortabel in de beslissing wonen — Materiële keuzes worden wijzer wanneer plezier mag voortduren.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "gemini",
+      "language": "fr",
+      "general": "Une conversation prend l’allure d’une porte battante : chaque idée en fait entrer une autre. Réseau, amitié ou projet collectif stimule votre esprit, avec une urgence nouvelle à choisir ce qui mérite vraiment votre voix. Mercure reçu en Sagittaire élargit symboliquement les perspectives ; la Lune en Bélier accélère le tempo. Votre curiosité relie les mondes. La vigilance concerne l’annonce lancée avant l’accord. Ce vendredi, une phrase simple peut rassembler davantage qu’un feu d’artifice de possibilités.",
+      "love": "Le flirt adore les répliques rapides, puis un silence inattendu révèle une émotion plus dense. Vous restez joueur sans devenir fuyant. L’attirance gagne du relief lorsqu’une parole brillante laisse aussi apparaître celui qui la prononce.",
+      "work": "Une équipe attend le trait d’union que vous savez inventer. Votre agilité rapproche des ambitions éloignées. La proposition devient forte lorsqu’elle cesse d’additionner les options et formule enfin un cap commun, lisible.",
+      "finance": "Sortie, abonnement ou achat partagé sollicite votre spontanéité. L’offre paraît légère, son engagement l’est peut-être moins. Une condition clairement comprise garde la curiosité libre et évite qu’un plaisir bref devienne habitude coûteuse.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "gemini",
+      "language": "en",
+      "general": "A new current runs through dialogue giving a group one clear voice, giving ordinary scenes an unexpectedly vivid edge — Your curiosity knows how to answer it, although turning safety into a fence may briefly complicate the rhythm — Notice what changes in one conversation, task or private choice — the day is most persuasive in its details — Nothing needs to be forced into a verdict — Friday gives the image a vivid and quietly decisive rhythm — The day carries one private image — a perfectly balanced blade.",
+      "love": "Desire responds to a presence that is warm, distinctive and unforced — Around dialogue giving a group one clear voice, turning safety into a fence loses some of its hold when affection is allowed to be playful, tender and unmistakably sincere — Affection deepens when warmth can become presence without losing mystery.",
+      "work": "Ambition finds a sharper outline around dialogue giving a group one clear voice — Your curiosity brings personality to the work, while one practical exchange keeps turning safety into a fence from stealing the momentum or obscuring the result — Professional energy gains authority through consistency, clarity and one bold idea.",
+      "finance": "A material wish connected with dialogue giving a group one clear voice reveals more than a price — Your curiosity distinguishes genuine pleasure from the urgency created by turning safety into a fence, leaving tomorrow comfortably inside the decision — Material choices look wiser when pleasure is allowed to last.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "gemini",
+      "language": "de",
+      "general": "Ein neuer Strom durchzieht Dialog gibt der Gruppe eine klare Stimme und gibt vertrauten Szenen eine überraschend lebendige Kontur — Ihre Neugier antwortet darauf, obwohl Sicherheit in einen Zaun zu verwandeln den Rhythmus kurz verkompliziert — Achten Sie auf ein Gespräch, eine Aufgabe oder eine private Wahl — Der Tag überzeugt im Detail — Nichts braucht ein endgültiges Urteil — Der Freitag gibt dem Bild einen lebendigen und ruhig entschiedenen Rhythmus — Ein persönliches Bild begleitet den Tag — eine perfekt ausgewogene Klinge.",
+      "love": "Begehren antwortet auf eine warme, eigenständige und ungezwungene Präsenz — Rund um Dialog gibt der Gruppe eine klare Stimme verliert Sicherheit in einen Zaun zu verwandeln an Macht, sobald Zuneigung spielerisch, zärtlich und unverkennbar aufrichtig sein darf — Gefühle vertiefen sich, wenn Wärme Präsenz wird ohne ihr Geheimnis zu verlieren.",
+      "work": "Ehrgeiz bekommt rund um Dialog gibt der Gruppe eine klare Stimme eine schärfere Kontur — Ihre Neugier gibt der Arbeit Persönlichkeit — ein konkreter Austausch verhindert, dass Sicherheit in einen Zaun zu verwandeln Schwung oder Ergebnis verdeckt — Berufliche Energie gewinnt durch Beständigkeit, Klarheit und eine kühne Idee Autorität.",
+      "finance": "Ein materieller Wunsch rund um Dialog gibt der Gruppe eine klare Stimme verrät mehr als seinen Preis — Ihre Neugier unterscheidet echtes Vergnügen von der Dringlichkeit durch Sicherheit in einen Zaun zu verwandeln und lässt morgen bequem in der Entscheidung wohnen — Materielle Entscheidungen wirken klüger, wenn Freude dauern darf.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "gemini",
+      "language": "es",
+      "general": "Una corriente nueva atraviesa el diálogo da al grupo una voz clara y da a las escenas habituales un relieve inesperadamente vivo — Su curiosidad sabe responder, aunque convertir la seguridad en cerca complique un instante el ritmo — Observe lo que cambia en una conversación, una tarea o una elección íntima — el día convence en los detalles — Nada necesita convertirse en veredicto — El viernes da a la imagen un ritmo vivo y discretamente decisivo — El día guarda una imagen privada — una hoja perfectamente equilibrada.",
+      "love": "El deseo responde a una presencia cálida, singular y sin artificio — Alrededor de el diálogo da al grupo una voz clara, convertir la seguridad en cerca pierde fuerza cuando el afecto puede mostrarse juguetón, tierno e inequívocamente sincero — El afecto se profundiza cuando la calidez se vuelve presencia sin perder misterio.",
+      "work": "La ambición adquiere un contorno más nítido alrededor de el diálogo da al grupo una voz clara — Su curiosidad da personalidad al trabajo, y un intercambio concreto impide que convertir la seguridad en cerca robe impulso o esconda el resultado — La energía profesional gana autoridad con constancia, claridad y una idea audaz.",
+      "finance": "Un deseo material ligado a el diálogo da al grupo una voz clara cuenta más que su precio — Su curiosidad distingue el placer verdadero de la urgencia creada por convertir la seguridad en cerca y deja el mañana cómodamente dentro de la decisión — Las elecciones materiales son más sabias cuando el placer puede durar.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "gemini",
+      "language": "it",
+      "general": "Una corrente nuova attraversa il dialogo dà al gruppo una voce chiara e dà alle scene abituali un profilo sorprendentemente vivo — La vostra curiosità sa rispondere, anche se trasformare la sicurezza in recinto complica per un attimo il ritmo — Osservate ciò che cambia in una conversazione, un compito o una scelta privata — la giornata convince nei dettagli — Nulla deve diventare un verdetto — Il venerdì dà all’immagine un ritmo vivo e quietamente deciso — La giornata custodisce un’immagine privata — una lama perfettamente bilanciata.",
+      "love": "Il desiderio risponde a una presenza calda, singolare e spontanea — Intorno a il dialogo dà al gruppo una voce chiara, trasformare la sicurezza in recinto perde forza quando l’affetto può mostrarsi giocoso, tenero e inconfondibilmente sincero — L’affetto si approfondisce quando il calore diventa presenza senza perdere mistero.",
+      "work": "L’ambizione acquista un contorno più netto intorno a il dialogo dà al gruppo una voce chiara — La vostra curiosità dà personalità al lavoro, mentre uno scambio concreto impedisce a trasformare la sicurezza in recinto di rubare slancio o nascondere il risultato — L’energia professionale acquista autorevolezza con costanza, chiarezza e un’idea audace.",
+      "finance": "Un desiderio materiale legato a il dialogo dà al gruppo una voce chiara racconta più del suo prezzo — La vostra curiosità distingue il piacere autentico dall’urgenza creata da trasformare la sicurezza in recinto e lascia il domani comodamente dentro la scelta — Le scelte materiali diventano più sagge quando il piacere può durare.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "gemini",
+      "language": "pt",
+      "general": "Uma corrente nova atravessa o diálogo dá ao grupo uma voz clara e dá às cenas habituais um relevo inesperadamente vivo — A sua curiosidade sabe responder, embora transformar segurança numa cerca complique por instantes o ritmo — Repare no que muda numa conversa, tarefa ou escolha íntima — o dia convence nos pormenores — Nada precisa de virar veredicto — A sexta-feira dá à imagem um ritmo vivo e discretamente decisivo — O dia guarda uma imagem íntima — uma lâmina perfeitamente equilibrada.",
+      "love": "O desejo responde a uma presença calorosa, singular e sem artifício — Em torno de o diálogo dá ao grupo uma voz clara, transformar segurança numa cerca perde força quando o afeto pode ser brincalhão, terno e inequivocamente sincero — O afeto aprofunda-se quando o calor se torna presença sem perder mistério.",
+      "work": "A ambição ganha um contorno mais nítido em torno de o diálogo dá ao grupo uma voz clara — A sua curiosidade dá personalidade ao trabalho, e uma troca concreta impede que transformar segurança numa cerca roube impulso ou esconda o resultado — A energia profissional ganha autoridade com constância, clareza e uma ideia audaz.",
+      "finance": "Um desejo material ligado a o diálogo dá ao grupo uma voz clara diz mais do que o preço — A sua curiosidade distingue prazer verdadeiro da urgência criada por transformar segurança numa cerca e deixa o amanhã confortavelmente dentro da decisão — As escolhas materiais tornam-se mais sábias quando o prazer pode durar.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "gemini",
+      "language": "ru",
+      "general": "Новый поток проходит через тему «диалог даёт группе один ясный голос» и придаёт привычным сценам неожиданно живой рельеф — Ваша любопытство умеет ему ответить, хотя превращение безопасности в ограду на мгновение усложняет ритм — Заметьте перемену в разговоре, задаче или личном выборе — день убедителен именно в деталях — Ничего не нужно превращать в приговор — Пятница даёт образу живой и тихо решительный ритм — У дня есть личный образ — идеально сбалансированный клинок.",
+      "love": "Желание откликается на тёплое, своеобразное и естественное присутствие — В теме «диалог даёт группе один ясный голос» превращение безопасности в ограду теряет силу, когда чувство может быть игривым, нежным и безошибочно искренним — Чувство углубляется, когда тепло становится присутствием без утраты тайны.",
+      "work": "В теме «диалог даёт группе один ясный голос» амбиция получает более чёткий контур — Ваша любопытство придаёт работе характер, а конкретный разговор не позволяет теме «превращение безопасности в ограду» отнять импульс или скрыть результат — Рабочая энергия обретает вес благодаря постоянству, ясности и одной смелой идее.",
+      "finance": "Материальное желание вокруг темы «диалог даёт группе один ясный голос» говорит больше своей цены — Ваша любопытство отличает подлинное удовольствие от срочности, которую создаёт превращение безопасности в ограду, и оставляет завтра внутри решения — Материальный выбор мудрее, когда удовольствие может длиться.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "gemini",
+      "language": "nl",
+      "general": "Een nieuwe stroom loopt door dialoog geeft een groep één heldere stem en geeft vertrouwde scènes een onverwacht levendig reliëf — Je nieuwsgierigheid weet erop te antwoorden, al maakt zekerheid in een hek veranderen het ritme even ingewikkeld — Let op wat verschuift in een gesprek, taak of persoonlijke keuze — de dag overtuigt in details — Niets hoeft een eindoordeel te worden — Vrijdag geeft het beeld een levendig en stil beslist ritme — De dag bewaart één persoonlijk beeld — een perfect uitgebalanceerd lemmet.",
+      "love": "Verlangen reageert op een warme, eigenzinnige en natuurlijke aanwezigheid — Rond dialoog geeft een groep één heldere stem verliest zekerheid in een hek veranderen haar greep wanneer genegenheid speels, teder en onmiskenbaar oprecht mag zijn — Genegenheid verdiept wanneer warmte aanwezigheid wordt zonder mysterie te verliezen.",
+      "work": "Ambitie krijgt rond dialoog geeft een groep één heldere stem een scherpere omtrek — Je nieuwsgierigheid geeft het werk persoonlijkheid — één concrete uitwisseling voorkomt dat zekerheid in een hek veranderen de vaart steelt of het resultaat verduistert — Professionele energie krijgt gezag door volharding, helderheid en één stout idee.",
+      "finance": "Een materiële wens rond dialoog geeft een groep één heldere stem vertelt meer dan haar prijs — Je nieuwsgierigheid onderscheidt echt plezier van de haast die zekerheid in een hek veranderen veroorzaakt en laat morgen comfortabel in de beslissing wonen — Materiële keuzes worden wijzer wanneer plezier mag voortduren.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "cancer",
+      "language": "fr",
+      "general": "La lumière tombe sur une responsabilité que vous ne pouvez plus abriter derrière la discrétion. Carrière, engagement ou création visible demande une présence plus affirmée, sans sacrifier votre manière sensible de lire l’atmosphère. La Lune reçue en Bélier inspire symboliquement cette avancée publique. Votre attachement donne du sens au rôle. La vigilance concerne la carapace adoptée pour paraître solide. Ce vendredi, l’autorité la plus convaincante garde une fenêtre éclairée : on y devine encore la personne derrière la fonction.",
+      "love": "Le cœur cherche une présence fière de vos ambitions, mais attentive à votre douceur. Vous n’avez pas à choisir entre reconnaissance et intimité. Un geste chaleureux rend le succès moins solitaire, même lorsqu’il reste modeste.",
+      "work": "Une mission visible vous place au centre d’attentes diverses. Votre sens du climat collectif devient un véritable atout de direction. La décision gagne en force lorsqu’elle protège l’objectif sans oublier les personnes concernées.",
+      "finance": "Image professionnelle ou projet d’avenir attire une dépense sérieuse. Son prestige importe moins que son usage concret. Un choix proportionné soutient l’ambition sans demander au portefeuille de jouer le rôle du public.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "cancer",
+      "language": "en",
+      "general": "A new current runs through care accepting visible responsibility, giving ordinary scenes an unexpectedly vivid edge — Your sensitivity knows how to answer it, although adding options when choice is due may briefly complicate the rhythm — Notice what changes in one conversation, task or private choice — the day is most persuasive in its details — Nothing needs to be forced into a verdict — Friday gives the image a vivid and quietly decisive rhythm — The day carries one private image — a station at dawn.",
+      "love": "Desire responds to a presence that is warm, distinctive and unforced — Around care accepting visible responsibility, adding options when choice is due loses some of its hold when affection is allowed to be playful, tender and unmistakably sincere — Affection deepens when warmth can become presence without losing mystery.",
+      "work": "Ambition finds a sharper outline around care accepting visible responsibility — Your sensitivity brings personality to the work, while one practical exchange keeps adding options when choice is due from stealing the momentum or obscuring the result — Professional energy gains authority through consistency, clarity and one bold idea.",
+      "finance": "A material wish connected with care accepting visible responsibility reveals more than a price — Your sensitivity distinguishes genuine pleasure from the urgency created by adding options when choice is due, leaving tomorrow comfortably inside the decision — Material choices look wiser when pleasure is allowed to last.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "cancer",
+      "language": "de",
+      "general": "Ein neuer Strom durchzieht Fürsorge übernimmt sichtbare Verantwortung und gibt vertrauten Szenen eine überraschend lebendige Kontur — Ihre Feingefühl antwortet darauf, obwohl Optionen hinzuzufügen, wenn Wahl nötig ist den Rhythmus kurz verkompliziert — Achten Sie auf ein Gespräch, eine Aufgabe oder eine private Wahl — Der Tag überzeugt im Detail — Nichts braucht ein endgültiges Urteil — Der Freitag gibt dem Bild einen lebendigen und ruhig entschiedenen Rhythmus — Ein persönliches Bild begleitet den Tag — ein Bahnhof im Morgengrauen.",
+      "love": "Begehren antwortet auf eine warme, eigenständige und ungezwungene Präsenz — Rund um Fürsorge übernimmt sichtbare Verantwortung verliert Optionen hinzuzufügen, wenn Wahl nötig ist an Macht, sobald Zuneigung spielerisch, zärtlich und unverkennbar aufrichtig sein darf — Gefühle vertiefen sich, wenn Wärme Präsenz wird ohne ihr Geheimnis zu verlieren.",
+      "work": "Ehrgeiz bekommt rund um Fürsorge übernimmt sichtbare Verantwortung eine schärfere Kontur — Ihre Feingefühl gibt der Arbeit Persönlichkeit — ein konkreter Austausch verhindert, dass Optionen hinzuzufügen, wenn Wahl nötig ist Schwung oder Ergebnis verdeckt — Berufliche Energie gewinnt durch Beständigkeit, Klarheit und eine kühne Idee Autorität.",
+      "finance": "Ein materieller Wunsch rund um Fürsorge übernimmt sichtbare Verantwortung verrät mehr als seinen Preis — Ihre Feingefühl unterscheidet echtes Vergnügen von der Dringlichkeit durch Optionen hinzuzufügen, wenn Wahl nötig ist und lässt morgen bequem in der Entscheidung wohnen — Materielle Entscheidungen wirken klüger, wenn Freude dauern darf.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "cancer",
+      "language": "es",
+      "general": "Una corriente nueva atraviesa el cuidado acepta una responsabilidad visible y da a las escenas habituales un relieve inesperadamente vivo — Su sensibilidad sabe responder, aunque añadir opciones cuando toca elegir complique un instante el ritmo — Observe lo que cambia en una conversación, una tarea o una elección íntima — el día convence en los detalles — Nada necesita convertirse en veredicto — El viernes da a la imagen un ritmo vivo y discretamente decisivo — El día guarda una imagen privada — una estación al amanecer.",
+      "love": "El deseo responde a una presencia cálida, singular y sin artificio — Alrededor de el cuidado acepta una responsabilidad visible, añadir opciones cuando toca elegir pierde fuerza cuando el afecto puede mostrarse juguetón, tierno e inequívocamente sincero — El afecto se profundiza cuando la calidez se vuelve presencia sin perder misterio.",
+      "work": "La ambición adquiere un contorno más nítido alrededor de el cuidado acepta una responsabilidad visible — Su sensibilidad da personalidad al trabajo, y un intercambio concreto impide que añadir opciones cuando toca elegir robe impulso o esconda el resultado — La energía profesional gana autoridad con constancia, claridad y una idea audaz.",
+      "finance": "Un deseo material ligado a el cuidado acepta una responsabilidad visible cuenta más que su precio — Su sensibilidad distingue el placer verdadero de la urgencia creada por añadir opciones cuando toca elegir y deja el mañana cómodamente dentro de la decisión — Las elecciones materiales son más sabias cuando el placer puede durar.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "cancer",
+      "language": "it",
+      "general": "Una corrente nuova attraversa la cura accetta una responsabilità visibile e dà alle scene abituali un profilo sorprendentemente vivo — La vostra sensibilità sa rispondere, anche se aggiungere opzioni quando serve scegliere complica per un attimo il ritmo — Osservate ciò che cambia in una conversazione, un compito o una scelta privata — la giornata convince nei dettagli — Nulla deve diventare un verdetto — Il venerdì dà all’immagine un ritmo vivo e quietamente deciso — La giornata custodisce un’immagine privata — una stazione all’alba.",
+      "love": "Il desiderio risponde a una presenza calda, singolare e spontanea — Intorno a la cura accetta una responsabilità visibile, aggiungere opzioni quando serve scegliere perde forza quando l’affetto può mostrarsi giocoso, tenero e inconfondibilmente sincero — L’affetto si approfondisce quando il calore diventa presenza senza perdere mistero.",
+      "work": "L’ambizione acquista un contorno più netto intorno a la cura accetta una responsabilità visibile — La vostra sensibilità dà personalità al lavoro, mentre uno scambio concreto impedisce a aggiungere opzioni quando serve scegliere di rubare slancio o nascondere il risultato — L’energia professionale acquista autorevolezza con costanza, chiarezza e un’idea audace.",
+      "finance": "Un desiderio materiale legato a la cura accetta una responsabilità visibile racconta più del suo prezzo — La vostra sensibilità distingue il piacere autentico dall’urgenza creata da aggiungere opzioni quando serve scegliere e lascia il domani comodamente dentro la scelta — Le scelte materiali diventano più sagge quando il piacere può durare.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "cancer",
+      "language": "pt",
+      "general": "Uma corrente nova atravessa o cuidado aceita uma responsabilidade visível e dá às cenas habituais um relevo inesperadamente vivo — A sua sensibilidade sabe responder, embora acrescentar opções quando é preciso escolher complique por instantes o ritmo — Repare no que muda numa conversa, tarefa ou escolha íntima — o dia convence nos pormenores — Nada precisa de virar veredicto — A sexta-feira dá à imagem um ritmo vivo e discretamente decisivo — O dia guarda uma imagem íntima — uma estação ao amanhecer.",
+      "love": "O desejo responde a uma presença calorosa, singular e sem artifício — Em torno de o cuidado aceita uma responsabilidade visível, acrescentar opções quando é preciso escolher perde força quando o afeto pode ser brincalhão, terno e inequivocamente sincero — O afeto aprofunda-se quando o calor se torna presença sem perder mistério.",
+      "work": "A ambição ganha um contorno mais nítido em torno de o cuidado aceita uma responsabilidade visível — A sua sensibilidade dá personalidade ao trabalho, e uma troca concreta impede que acrescentar opções quando é preciso escolher roube impulso ou esconda o resultado — A energia profissional ganha autoridade com constância, clareza e uma ideia audaz.",
+      "finance": "Um desejo material ligado a o cuidado aceita uma responsabilidade visível diz mais do que o preço — A sua sensibilidade distingue prazer verdadeiro da urgência criada por acrescentar opções quando é preciso escolher e deixa o amanhã confortavelmente dentro da decisão — As escolhas materiais tornam-se mais sábias quando o prazer pode durar.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "cancer",
+      "language": "ru",
+      "general": "Новый поток проходит через тему «забота принимает заметную ответственность» и придаёт привычным сценам неожиданно живой рельеф — Ваша чуткость умеет ему ответить, хотя добавление вариантов вместо выбора на мгновение усложняет ритм — Заметьте перемену в разговоре, задаче или личном выборе — день убедителен именно в деталях — Ничего не нужно превращать в приговор — Пятница даёт образу живой и тихо решительный ритм — У дня есть личный образ — вокзал на рассвете.",
+      "love": "Желание откликается на тёплое, своеобразное и естественное присутствие — В теме «забота принимает заметную ответственность» добавление вариантов вместо выбора теряет силу, когда чувство может быть игривым, нежным и безошибочно искренним — Чувство углубляется, когда тепло становится присутствием без утраты тайны.",
+      "work": "В теме «забота принимает заметную ответственность» амбиция получает более чёткий контур — Ваша чуткость придаёт работе характер, а конкретный разговор не позволяет теме «добавление вариантов вместо выбора» отнять импульс или скрыть результат — Рабочая энергия обретает вес благодаря постоянству, ясности и одной смелой идее.",
+      "finance": "Материальное желание вокруг темы «забота принимает заметную ответственность» говорит больше своей цены — Ваша чуткость отличает подлинное удовольствие от срочности, которую создаёт добавление вариантов вместо выбора, и оставляет завтра внутри решения — Материальный выбор мудрее, когда удовольствие может длиться.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "cancer",
+      "language": "nl",
+      "general": "Een nieuwe stroom loopt door zorg aanvaardt zichtbare verantwoordelijkheid en geeft vertrouwde scènes een onverwacht levendig reliëf — Je gevoeligheid weet erop te antwoorden, al maakt opties toevoegen wanneer keuze nodig is het ritme even ingewikkeld — Let op wat verschuift in een gesprek, taak of persoonlijke keuze — de dag overtuigt in details — Niets hoeft een eindoordeel te worden — Vrijdag geeft het beeld een levendig en stil beslist ritme — De dag bewaart één persoonlijk beeld — een station bij dageraad.",
+      "love": "Verlangen reageert op een warme, eigenzinnige en natuurlijke aanwezigheid — Rond zorg aanvaardt zichtbare verantwoordelijkheid verliest opties toevoegen wanneer keuze nodig is haar greep wanneer genegenheid speels, teder en onmiskenbaar oprecht mag zijn — Genegenheid verdiept wanneer warmte aanwezigheid wordt zonder mysterie te verliezen.",
+      "work": "Ambitie krijgt rond zorg aanvaardt zichtbare verantwoordelijkheid een scherpere omtrek — Je gevoeligheid geeft het werk persoonlijkheid — één concrete uitwisseling voorkomt dat opties toevoegen wanneer keuze nodig is de vaart steelt of het resultaat verduistert — Professionele energie krijgt gezag door volharding, helderheid en één stout idee.",
+      "finance": "Een materiële wens rond zorg aanvaardt zichtbare verantwoordelijkheid vertelt meer dan haar prijs — Je gevoeligheid onderscheidt echt plezier van de haast die opties toevoegen wanneer keuze nodig is veroorzaakt en laat morgen comfortabel in de beslissing wonen — Materiële keuzes worden wijzer wanneer plezier mag voortduren.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "leo",
+      "language": "fr",
+      "general": "L’horizon remet du feu dans vos idées. Étude, voyage, publication ou débat vous invite à sortir d’un décor devenu trop étroit, avec le plaisir d’assumer une vision qui porte votre signature. Le Soleil reçu en Sagittaire nourrit symboliquement cette ampleur ; la Lune en Bélier encourage l’audace. Votre générosité entraîne. La vigilance concerne la certitude théâtrale qui ferme la discussion. Ce vendredi, votre lumière va plus loin lorsqu’elle éclaire un passage au lieu d’éblouir la carte entière.",
+      "love": "Une complicité aventureuse ranime le désir : rire, découverte, projet ou simple changement d’air. Vous aimez être admiré, mais davantage encore être surpris. La chaleur grandit lorsqu’une personne ouvre une fenêtre dans votre scénario.",
+      "work": "Une idée ambitieuse mérite un cadre plus vaste et un public exigeant. Votre créativité capte l’attention. Elle devient influence réelle lorsqu’elle accepte la contradiction et transforme une conviction brillante en perspective partageable.",
+      "finance": "Voyage, culture ou plaisir spectaculaire éveille une envie généreuse. Le souvenir désiré ne dépend pas toujours du prix. Un budget choisi à l’avance préserve le panache et laisse l’aventure respirer après l’achat.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "leo",
+      "language": "en",
+      "general": "A new current runs through creative fire opening a wider horizon, giving ordinary scenes an unexpectedly vivid edge — Your generosity knows how to answer it, although making yourself indispensable may briefly complicate the rhythm — Notice what changes in one conversation, task or private choice — the day is most persuasive in its details — Nothing needs to be forced into a verdict — Friday gives the image a vivid and quietly decisive rhythm — The day carries one private image — a hidden engraving plate.",
+      "love": "Desire responds to a presence that is warm, distinctive and unforced — Around creative fire opening a wider horizon, making yourself indispensable loses some of its hold when affection is allowed to be playful, tender and unmistakably sincere — Affection deepens when warmth can become presence without losing mystery.",
+      "work": "Ambition finds a sharper outline around creative fire opening a wider horizon — Your generosity brings personality to the work, while one practical exchange keeps making yourself indispensable from stealing the momentum or obscuring the result — Professional energy gains authority through consistency, clarity and one bold idea.",
+      "finance": "A material wish connected with creative fire opening a wider horizon reveals more than a price — Your generosity distinguishes genuine pleasure from the urgency created by making yourself indispensable, leaving tomorrow comfortably inside the decision — Material choices look wiser when pleasure is allowed to last.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "leo",
+      "language": "de",
+      "general": "Ein neuer Strom durchzieht kreatives Feuer öffnet einen weiteren Horizont und gibt vertrauten Szenen eine überraschend lebendige Kontur — Ihre Großzügigkeit antwortet darauf, obwohl sich unentbehrlich zu machen den Rhythmus kurz verkompliziert — Achten Sie auf ein Gespräch, eine Aufgabe oder eine private Wahl — Der Tag überzeugt im Detail — Nichts braucht ein endgültiges Urteil — Der Freitag gibt dem Bild einen lebendigen und ruhig entschiedenen Rhythmus — Ein persönliches Bild begleitet den Tag — eine verborgene Druckplatte.",
+      "love": "Begehren antwortet auf eine warme, eigenständige und ungezwungene Präsenz — Rund um kreatives Feuer öffnet einen weiteren Horizont verliert sich unentbehrlich zu machen an Macht, sobald Zuneigung spielerisch, zärtlich und unverkennbar aufrichtig sein darf — Gefühle vertiefen sich, wenn Wärme Präsenz wird ohne ihr Geheimnis zu verlieren.",
+      "work": "Ehrgeiz bekommt rund um kreatives Feuer öffnet einen weiteren Horizont eine schärfere Kontur — Ihre Großzügigkeit gibt der Arbeit Persönlichkeit — ein konkreter Austausch verhindert, dass sich unentbehrlich zu machen Schwung oder Ergebnis verdeckt — Berufliche Energie gewinnt durch Beständigkeit, Klarheit und eine kühne Idee Autorität.",
+      "finance": "Ein materieller Wunsch rund um kreatives Feuer öffnet einen weiteren Horizont verrät mehr als seinen Preis — Ihre Großzügigkeit unterscheidet echtes Vergnügen von der Dringlichkeit durch sich unentbehrlich zu machen und lässt morgen bequem in der Entscheidung wohnen — Materielle Entscheidungen wirken klüger, wenn Freude dauern darf.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "leo",
+      "language": "es",
+      "general": "Una corriente nueva atraviesa el fuego creativo abre un horizonte más amplio y da a las escenas habituales un relieve inesperadamente vivo — Su generosidad sabe responder, aunque volverse indispensable complique un instante el ritmo — Observe lo que cambia en una conversación, una tarea o una elección íntima — el día convence en los detalles — Nada necesita convertirse en veredicto — El viernes da a la imagen un ritmo vivo y discretamente decisivo — El día guarda una imagen privada — una plancha de grabado oculta.",
+      "love": "El deseo responde a una presencia cálida, singular y sin artificio — Alrededor de el fuego creativo abre un horizonte más amplio, volverse indispensable pierde fuerza cuando el afecto puede mostrarse juguetón, tierno e inequívocamente sincero — El afecto se profundiza cuando la calidez se vuelve presencia sin perder misterio.",
+      "work": "La ambición adquiere un contorno más nítido alrededor de el fuego creativo abre un horizonte más amplio — Su generosidad da personalidad al trabajo, y un intercambio concreto impide que volverse indispensable robe impulso o esconda el resultado — La energía profesional gana autoridad con constancia, claridad y una idea audaz.",
+      "finance": "Un deseo material ligado a el fuego creativo abre un horizonte más amplio cuenta más que su precio — Su generosidad distingue el placer verdadero de la urgencia creada por volverse indispensable y deja el mañana cómodamente dentro de la decisión — Las elecciones materiales son más sabias cuando el placer puede durar.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "leo",
+      "language": "it",
+      "general": "Una corrente nuova attraversa il fuoco creativo apre un orizzonte più ampio e dà alle scene abituali un profilo sorprendentemente vivo — La vostra generosità sa rispondere, anche se rendersi indispensabili complica per un attimo il ritmo — Osservate ciò che cambia in una conversazione, un compito o una scelta privata — la giornata convince nei dettagli — Nulla deve diventare un verdetto — Il venerdì dà all’immagine un ritmo vivo e quietamente deciso — La giornata custodisce un’immagine privata — una lastra incisa nascosta.",
+      "love": "Il desiderio risponde a una presenza calda, singolare e spontanea — Intorno a il fuoco creativo apre un orizzonte più ampio, rendersi indispensabili perde forza quando l’affetto può mostrarsi giocoso, tenero e inconfondibilmente sincero — L’affetto si approfondisce quando il calore diventa presenza senza perdere mistero.",
+      "work": "L’ambizione acquista un contorno più netto intorno a il fuoco creativo apre un orizzonte più ampio — La vostra generosità dà personalità al lavoro, mentre uno scambio concreto impedisce a rendersi indispensabili di rubare slancio o nascondere il risultato — L’energia professionale acquista autorevolezza con costanza, chiarezza e un’idea audace.",
+      "finance": "Un desiderio materiale legato a il fuoco creativo apre un orizzonte più ampio racconta più del suo prezzo — La vostra generosità distingue il piacere autentico dall’urgenza creata da rendersi indispensabili e lascia il domani comodamente dentro la scelta — Le scelte materiali diventano più sagge quando il piacere può durare.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "leo",
+      "language": "pt",
+      "general": "Uma corrente nova atravessa o fogo criativo abre um horizonte mais vasto e dá às cenas habituais um relevo inesperadamente vivo — A sua generosidade sabe responder, embora tornar-se indispensável complique por instantes o ritmo — Repare no que muda numa conversa, tarefa ou escolha íntima — o dia convence nos pormenores — Nada precisa de virar veredicto — A sexta-feira dá à imagem um ritmo vivo e discretamente decisivo — O dia guarda uma imagem íntima — uma chapa de gravura escondida.",
+      "love": "O desejo responde a uma presença calorosa, singular e sem artifício — Em torno de o fogo criativo abre um horizonte mais vasto, tornar-se indispensável perde força quando o afeto pode ser brincalhão, terno e inequivocamente sincero — O afeto aprofunda-se quando o calor se torna presença sem perder mistério.",
+      "work": "A ambição ganha um contorno mais nítido em torno de o fogo criativo abre um horizonte mais vasto — A sua generosidade dá personalidade ao trabalho, e uma troca concreta impede que tornar-se indispensável roube impulso ou esconda o resultado — A energia profissional ganha autoridade com constância, clareza e uma ideia audaz.",
+      "finance": "Um desejo material ligado a o fogo criativo abre um horizonte mais vasto diz mais do que o preço — A sua generosidade distingue prazer verdadeiro da urgência criada por tornar-se indispensável e deixa o amanhã confortavelmente dentro da decisão — As escolhas materiais tornam-se mais sábias quando o prazer pode durar.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "leo",
+      "language": "ru",
+      "general": "Новый поток проходит через тему «творческий огонь открывает широкий горизонт» и придаёт привычным сценам неожиданно живой рельеф — Ваша щедрость умеет ему ответить, хотя стремление стать незаменимым на мгновение усложняет ритм — Заметьте перемену в разговоре, задаче или личном выборе — день убедителен именно в деталях — Ничего не нужно превращать в приговор — Пятница даёт образу живой и тихо решительный ритм — У дня есть личный образ — скрытая гравировальная пластина.",
+      "love": "Желание откликается на тёплое, своеобразное и естественное присутствие — В теме «творческий огонь открывает широкий горизонт» стремление стать незаменимым теряет силу, когда чувство может быть игривым, нежным и безошибочно искренним — Чувство углубляется, когда тепло становится присутствием без утраты тайны.",
+      "work": "В теме «творческий огонь открывает широкий горизонт» амбиция получает более чёткий контур — Ваша щедрость придаёт работе характер, а конкретный разговор не позволяет теме «стремление стать незаменимым» отнять импульс или скрыть результат — Рабочая энергия обретает вес благодаря постоянству, ясности и одной смелой идее.",
+      "finance": "Материальное желание вокруг темы «творческий огонь открывает широкий горизонт» говорит больше своей цены — Ваша щедрость отличает подлинное удовольствие от срочности, которую создаёт стремление стать незаменимым, и оставляет завтра внутри решения — Материальный выбор мудрее, когда удовольствие может длиться.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "leo",
+      "language": "nl",
+      "general": "Een nieuwe stroom loopt door creatief vuur opent een ruimere horizon en geeft vertrouwde scènes een onverwacht levendig reliëf — Je gulheid weet erop te antwoorden, al maakt jezelf onmisbaar maken het ritme even ingewikkeld — Let op wat verschuift in een gesprek, taak of persoonlijke keuze — de dag overtuigt in details — Niets hoeft een eindoordeel te worden — Vrijdag geeft het beeld een levendig en stil beslist ritme — De dag bewaart één persoonlijk beeld — een verborgen etsplaat.",
+      "love": "Verlangen reageert op een warme, eigenzinnige en natuurlijke aanwezigheid — Rond creatief vuur opent een ruimere horizon verliest jezelf onmisbaar maken haar greep wanneer genegenheid speels, teder en onmiskenbaar oprecht mag zijn — Genegenheid verdiept wanneer warmte aanwezigheid wordt zonder mysterie te verliezen.",
+      "work": "Ambitie krijgt rond creatief vuur opent een ruimere horizon een scherpere omtrek — Je gulheid geeft het werk persoonlijkheid — één concrete uitwisseling voorkomt dat jezelf onmisbaar maken de vaart steelt of het resultaat verduistert — Professionele energie krijgt gezag door volharding, helderheid en één stout idee.",
+      "finance": "Een materiële wens rond creatief vuur opent een ruimere horizon vertelt meer dan haar prijs — Je gulheid onderscheidt echt plezier van de haast die jezelf onmisbaar maken veroorzaakt en laat morgen comfortabel in de beslissing wonen — Materiële keuzes worden wijzer wanneer plezier mag voortduren.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "virgo",
+      "language": "fr",
+      "general": "Le détail visible cache aujourd’hui une question plus profonde. Ressource partagée, confiance ou transformation personnelle vous pousse à examiner ce qui circule entre les lignes, sans réduire l’émotion à un problème technique. Mars reçu dans votre signe soutient symboliquement la précision ; la Lune en Bélier introduit une franchise décisive. Votre observation distingue l’essentiel. La vigilance serait de disséquer ce qui demande du courage. Ce vendredi, une vérité maniable vaut mieux qu’une énigme parfaitement classée.",
+      "love": "L’intimité se fait intense, presque dépouillée. Une confidence vous touche parce qu’elle ne cherche ni effet ni solution. Votre tendresse gagne en magnétisme lorsqu’elle accueille le trouble sans le soumettre immédiatement à l’examen.",
+      "work": "Une négociation sensible révèle l’enjeu réel derrière les détails. Votre méthode donne une base solide à la discussion. Le défi consiste à laisser une place au risque humain, là où aucun tableau ne tranche seul.",
+      "finance": "Argent partagé, échéance ou réserve appelle une décision précise. Le chiffre n’est pas menaçant lorsqu’il devient visible. Un accord sobre protège mieux vos intérêts qu’une succession de petits arrangements difficiles à suivre.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "virgo",
+      "language": "en",
+      "general": "A new current runs through precision facing a deeper truth, giving ordinary scenes an unexpectedly vivid edge — Your precision knows how to answer it, although confusing intensity with staging may briefly complicate the rhythm — Notice what changes in one conversation, task or private choice — the day is most persuasive in its details — Nothing needs to be forced into a verdict — Friday gives the image a vivid and quietly decisive rhythm — The day carries one private image — an open-windowed laboratory.",
+      "love": "Desire responds to a presence that is warm, distinctive and unforced — Around precision facing a deeper truth, confusing intensity with staging loses some of its hold when affection is allowed to be playful, tender and unmistakably sincere — Affection deepens when warmth can become presence without losing mystery.",
+      "work": "Ambition finds a sharper outline around precision facing a deeper truth — Your precision brings personality to the work, while one practical exchange keeps confusing intensity with staging from stealing the momentum or obscuring the result — Professional energy gains authority through consistency, clarity and one bold idea.",
+      "finance": "A material wish connected with precision facing a deeper truth reveals more than a price — Your precision distinguishes genuine pleasure from the urgency created by confusing intensity with staging, leaving tomorrow comfortably inside the decision — Material choices look wiser when pleasure is allowed to last.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "virgo",
+      "language": "de",
+      "general": "Ein neuer Strom durchzieht Genauigkeit begegnet einer tieferen Wahrheit und gibt vertrauten Szenen eine überraschend lebendige Kontur — Ihre Genauigkeit antwortet darauf, obwohl Intensität mit Inszenierung zu verwechseln den Rhythmus kurz verkompliziert — Achten Sie auf ein Gespräch, eine Aufgabe oder eine private Wahl — Der Tag überzeugt im Detail — Nichts braucht ein endgültiges Urteil — Der Freitag gibt dem Bild einen lebendigen und ruhig entschiedenen Rhythmus — Ein persönliches Bild begleitet den Tag — ein Labor mit offenen Fenstern.",
+      "love": "Begehren antwortet auf eine warme, eigenständige und ungezwungene Präsenz — Rund um Genauigkeit begegnet einer tieferen Wahrheit verliert Intensität mit Inszenierung zu verwechseln an Macht, sobald Zuneigung spielerisch, zärtlich und unverkennbar aufrichtig sein darf — Gefühle vertiefen sich, wenn Wärme Präsenz wird ohne ihr Geheimnis zu verlieren.",
+      "work": "Ehrgeiz bekommt rund um Genauigkeit begegnet einer tieferen Wahrheit eine schärfere Kontur — Ihre Genauigkeit gibt der Arbeit Persönlichkeit — ein konkreter Austausch verhindert, dass Intensität mit Inszenierung zu verwechseln Schwung oder Ergebnis verdeckt — Berufliche Energie gewinnt durch Beständigkeit, Klarheit und eine kühne Idee Autorität.",
+      "finance": "Ein materieller Wunsch rund um Genauigkeit begegnet einer tieferen Wahrheit verrät mehr als seinen Preis — Ihre Genauigkeit unterscheidet echtes Vergnügen von der Dringlichkeit durch Intensität mit Inszenierung zu verwechseln und lässt morgen bequem in der Entscheidung wohnen — Materielle Entscheidungen wirken klüger, wenn Freude dauern darf.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "virgo",
+      "language": "es",
+      "general": "Una corriente nueva atraviesa la precisión afronta una verdad profunda y da a las escenas habituales un relieve inesperadamente vivo — Su precisión sabe responder, aunque confundir intensidad con espectáculo complique un instante el ritmo — Observe lo que cambia en una conversación, una tarea o una elección íntima — el día convence en los detalles — Nada necesita convertirse en veredicto — El viernes da a la imagen un ritmo vivo y discretamente decisivo — El día guarda una imagen privada — un laboratorio con ventanas abiertas.",
+      "love": "El deseo responde a una presencia cálida, singular y sin artificio — Alrededor de la precisión afronta una verdad profunda, confundir intensidad con espectáculo pierde fuerza cuando el afecto puede mostrarse juguetón, tierno e inequívocamente sincero — El afecto se profundiza cuando la calidez se vuelve presencia sin perder misterio.",
+      "work": "La ambición adquiere un contorno más nítido alrededor de la precisión afronta una verdad profunda — Su precisión da personalidad al trabajo, y un intercambio concreto impide que confundir intensidad con espectáculo robe impulso o esconda el resultado — La energía profesional gana autoridad con constancia, claridad y una idea audaz.",
+      "finance": "Un deseo material ligado a la precisión afronta una verdad profunda cuenta más que su precio — Su precisión distingue el placer verdadero de la urgencia creada por confundir intensidad con espectáculo y deja el mañana cómodamente dentro de la decisión — Las elecciones materiales son más sabias cuando el placer puede durar.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "virgo",
+      "language": "it",
+      "general": "Una corrente nuova attraversa la precisione affronta una verità profonda e dà alle scene abituali un profilo sorprendentemente vivo — La vostra precisione sa rispondere, anche se confondere intensità e scena complica per un attimo il ritmo — Osservate ciò che cambia in una conversazione, un compito o una scelta privata — la giornata convince nei dettagli — Nulla deve diventare un verdetto — Il venerdì dà all’immagine un ritmo vivo e quietamente deciso — La giornata custodisce un’immagine privata — un laboratorio dalle finestre aperte.",
+      "love": "Il desiderio risponde a una presenza calda, singolare e spontanea — Intorno a la precisione affronta una verità profonda, confondere intensità e scena perde forza quando l’affetto può mostrarsi giocoso, tenero e inconfondibilmente sincero — L’affetto si approfondisce quando il calore diventa presenza senza perdere mistero.",
+      "work": "L’ambizione acquista un contorno più netto intorno a la precisione affronta una verità profonda — La vostra precisione dà personalità al lavoro, mentre uno scambio concreto impedisce a confondere intensità e scena di rubare slancio o nascondere il risultato — L’energia professionale acquista autorevolezza con costanza, chiarezza e un’idea audace.",
+      "finance": "Un desiderio materiale legato a la precisione affronta una verità profonda racconta più del suo prezzo — La vostra precisione distingue il piacere autentico dall’urgenza creata da confondere intensità e scena e lascia il domani comodamente dentro la scelta — Le scelte materiali diventano più sagge quando il piacere può durare.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "virgo",
+      "language": "pt",
+      "general": "Uma corrente nova atravessa a precisão enfrenta uma verdade profunda e dá às cenas habituais um relevo inesperadamente vivo — A sua precisão sabe responder, embora confundir intensidade com encenação complique por instantes o ritmo — Repare no que muda numa conversa, tarefa ou escolha íntima — o dia convence nos pormenores — Nada precisa de virar veredicto — A sexta-feira dá à imagem um ritmo vivo e discretamente decisivo — O dia guarda uma imagem íntima — um laboratório de janelas abertas.",
+      "love": "O desejo responde a uma presença calorosa, singular e sem artifício — Em torno de a precisão enfrenta uma verdade profunda, confundir intensidade com encenação perde força quando o afeto pode ser brincalhão, terno e inequivocamente sincero — O afeto aprofunda-se quando o calor se torna presença sem perder mistério.",
+      "work": "A ambição ganha um contorno mais nítido em torno de a precisão enfrenta uma verdade profunda — A sua precisão dá personalidade ao trabalho, e uma troca concreta impede que confundir intensidade com encenação roube impulso ou esconda o resultado — A energia profissional ganha autoridade com constância, clareza e uma ideia audaz.",
+      "finance": "Um desejo material ligado a a precisão enfrenta uma verdade profunda diz mais do que o preço — A sua precisão distingue prazer verdadeiro da urgência criada por confundir intensidade com encenação e deixa o amanhã confortavelmente dentro da decisão — As escolhas materiais tornam-se mais sábias quando o prazer pode durar.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "virgo",
+      "language": "ru",
+      "general": "Новый поток проходит через тему «точность встречается с глубокой правдой» и придаёт привычным сценам неожиданно живой рельеф — Ваша точность умеет ему ответить, хотя путаницу между интенсивностью и спектаклем на мгновение усложняет ритм — Заметьте перемену в разговоре, задаче или личном выборе — день убедителен именно в деталях — Ничего не нужно превращать в приговор — Пятница даёт образу живой и тихо решительный ритм — У дня есть личный образ — лаборатория с открытыми окнами.",
+      "love": "Желание откликается на тёплое, своеобразное и естественное присутствие — В теме «точность встречается с глубокой правдой» путаницу между интенсивностью и спектаклем теряет силу, когда чувство может быть игривым, нежным и безошибочно искренним — Чувство углубляется, когда тепло становится присутствием без утраты тайны.",
+      "work": "В теме «точность встречается с глубокой правдой» амбиция получает более чёткий контур — Ваша точность придаёт работе характер, а конкретный разговор не позволяет теме «путаницу между интенсивностью и спектаклем» отнять импульс или скрыть результат — Рабочая энергия обретает вес благодаря постоянству, ясности и одной смелой идее.",
+      "finance": "Материальное желание вокруг темы «точность встречается с глубокой правдой» говорит больше своей цены — Ваша точность отличает подлинное удовольствие от срочности, которую создаёт путаницу между интенсивностью и спектаклем, и оставляет завтра внутри решения — Материальный выбор мудрее, когда удовольствие может длиться.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "virgo",
+      "language": "nl",
+      "general": "Een nieuwe stroom loopt door nauwkeurigheid ontmoet een diepere waarheid en geeft vertrouwde scènes een onverwacht levendig reliëf — Je nauwkeurigheid weet erop te antwoorden, al maakt intensiteit met vertoon verwarren het ritme even ingewikkeld — Let op wat verschuift in een gesprek, taak of persoonlijke keuze — de dag overtuigt in details — Niets hoeft een eindoordeel te worden — Vrijdag geeft het beeld een levendig en stil beslist ritme — De dag bewaart één persoonlijk beeld — een laboratorium met open ramen.",
+      "love": "Verlangen reageert op een warme, eigenzinnige en natuurlijke aanwezigheid — Rond nauwkeurigheid ontmoet een diepere waarheid verliest intensiteit met vertoon verwarren haar greep wanneer genegenheid speels, teder en onmiskenbaar oprecht mag zijn — Genegenheid verdiept wanneer warmte aanwezigheid wordt zonder mysterie te verliezen.",
+      "work": "Ambitie krijgt rond nauwkeurigheid ontmoet een diepere waarheid een scherpere omtrek — Je nauwkeurigheid geeft het werk persoonlijkheid — één concrete uitwisseling voorkomt dat intensiteit met vertoon verwarren de vaart steelt of het resultaat verduistert — Professionele energie krijgt gezag door volharding, helderheid en één stout idee.",
+      "finance": "Een materiële wens rond nauwkeurigheid ontmoet een diepere waarheid vertelt meer dan haar prijs — Je nauwkeurigheid onderscheidt echt plezier van de haast die intensiteit met vertoon verwarren veroorzaakt en laat morgen comfortabel in de beslissing wonen — Materiële keuzes worden wijzer wanneer plezier mag voortduren.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "libra",
+      "language": "fr",
+      "general": "Quelqu’un vous renvoie une image plus tranchée que prévu. Partenariat, rendez-vous ou conversation décisive bouscule l’élégance habituelle et révèle le désir caché sous les bonnes manières. Vénus reçue en Scorpion approfondit symboliquement le lien ; la Lune en Bélier place l’autre au premier plan. Votre diplomatie garde la scène respirable. La vigilance consiste à appeler harmonie ce qui n’est qu’attente. Ce vendredi, l’accord le plus beau possède une arête : chacun y demeure clairement présent.",
+      "love": "L’attirance se nourrit d’un contraste vif, parfois délicieux. Une personne directe réveille votre romantisme sans respecter tout le protocole. Le rapprochement devient chaleureux lorsque la séduction accueille aussi une préférence nette, presque audacieuse.",
+      "work": "Un partenaire professionnel apporte l’impulsion qui manquait à une idée raffinée. Votre sens de l’équilibre évite la collision. La collaboration trouve son élégance lorsqu’un choix clair succède enfin aux nuances accumulées.",
+      "finance": "Un achat commun ou une dépense de plaisir demande un accord sans décor. Vos goûts peuvent différer sans menacer le lien. Une limite explicite rend la générosité plus libre et la décision beaucoup plus légère.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "libra",
+      "language": "en",
+      "general": "A new current runs through grace meeting a decisive counterpart, giving ordinary scenes an unexpectedly vivid edge — Your diplomacy knows how to answer it, although repairing before understanding may briefly complicate the rhythm — Notice what changes in one conversation, task or private choice — the day is most persuasive in its details — Nothing needs to be forced into a verdict — Friday gives the image a vivid and quietly decisive rhythm — The day carries one private image — a lighthouse in soft mist.",
+      "love": "Desire responds to a presence that is warm, distinctive and unforced — Around grace meeting a decisive counterpart, repairing before understanding loses some of its hold when affection is allowed to be playful, tender and unmistakably sincere — Affection deepens when warmth can become presence without losing mystery.",
+      "work": "Ambition finds a sharper outline around grace meeting a decisive counterpart — Your diplomacy brings personality to the work, while one practical exchange keeps repairing before understanding from stealing the momentum or obscuring the result — Professional energy gains authority through consistency, clarity and one bold idea.",
+      "finance": "A material wish connected with grace meeting a decisive counterpart reveals more than a price — Your diplomacy distinguishes genuine pleasure from the urgency created by repairing before understanding, leaving tomorrow comfortably inside the decision — Material choices look wiser when pleasure is allowed to last.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "libra",
+      "language": "de",
+      "general": "Ein neuer Strom durchzieht Anmut trifft auf ein entschiedenes Gegenüber und gibt vertrauten Szenen eine überraschend lebendige Kontur — Ihre Diplomatie antwortet darauf, obwohl vor dem Verstehen zu reparieren den Rhythmus kurz verkompliziert — Achten Sie auf ein Gespräch, eine Aufgabe oder eine private Wahl — Der Tag überzeugt im Detail — Nichts braucht ein endgültiges Urteil — Der Freitag gibt dem Bild einen lebendigen und ruhig entschiedenen Rhythmus — Ein persönliches Bild begleitet den Tag — ein Leuchtturm im sanften Nebel.",
+      "love": "Begehren antwortet auf eine warme, eigenständige und ungezwungene Präsenz — Rund um Anmut trifft auf ein entschiedenes Gegenüber verliert vor dem Verstehen zu reparieren an Macht, sobald Zuneigung spielerisch, zärtlich und unverkennbar aufrichtig sein darf — Gefühle vertiefen sich, wenn Wärme Präsenz wird ohne ihr Geheimnis zu verlieren.",
+      "work": "Ehrgeiz bekommt rund um Anmut trifft auf ein entschiedenes Gegenüber eine schärfere Kontur — Ihre Diplomatie gibt der Arbeit Persönlichkeit — ein konkreter Austausch verhindert, dass vor dem Verstehen zu reparieren Schwung oder Ergebnis verdeckt — Berufliche Energie gewinnt durch Beständigkeit, Klarheit und eine kühne Idee Autorität.",
+      "finance": "Ein materieller Wunsch rund um Anmut trifft auf ein entschiedenes Gegenüber verrät mehr als seinen Preis — Ihre Diplomatie unterscheidet echtes Vergnügen von der Dringlichkeit durch vor dem Verstehen zu reparieren und lässt morgen bequem in der Entscheidung wohnen — Materielle Entscheidungen wirken klüger, wenn Freude dauern darf.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "libra",
+      "language": "es",
+      "general": "Una corriente nueva atraviesa la gracia encuentra a una persona decidida y da a las escenas habituales un relieve inesperadamente vivo — Su diplomacia sabe responder, aunque reparar antes de comprender complique un instante el ritmo — Observe lo que cambia en una conversación, una tarea o una elección íntima — el día convence en los detalles — Nada necesita convertirse en veredicto — El viernes da a la imagen un ritmo vivo y discretamente decisivo — El día guarda una imagen privada — un faro en la niebla suave.",
+      "love": "El deseo responde a una presencia cálida, singular y sin artificio — Alrededor de la gracia encuentra a una persona decidida, reparar antes de comprender pierde fuerza cuando el afecto puede mostrarse juguetón, tierno e inequívocamente sincero — El afecto se profundiza cuando la calidez se vuelve presencia sin perder misterio.",
+      "work": "La ambición adquiere un contorno más nítido alrededor de la gracia encuentra a una persona decidida — Su diplomacia da personalidad al trabajo, y un intercambio concreto impide que reparar antes de comprender robe impulso o esconda el resultado — La energía profesional gana autoridad con constancia, claridad y una idea audaz.",
+      "finance": "Un deseo material ligado a la gracia encuentra a una persona decidida cuenta más que su precio — Su diplomacia distingue el placer verdadero de la urgencia creada por reparar antes de comprender y deja el mañana cómodamente dentro de la decisión — Las elecciones materiales son más sabias cuando el placer puede durar.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "libra",
+      "language": "it",
+      "general": "Una corrente nuova attraversa la grazia incontra un interlocutore deciso e dà alle scene abituali un profilo sorprendentemente vivo — La vostra diplomazia sa rispondere, anche se riparare prima di capire complica per un attimo il ritmo — Osservate ciò che cambia in una conversazione, un compito o una scelta privata — la giornata convince nei dettagli — Nulla deve diventare un verdetto — Il venerdì dà all’immagine un ritmo vivo e quietamente deciso — La giornata custodisce un’immagine privata — un faro nella nebbia dolce.",
+      "love": "Il desiderio risponde a una presenza calda, singolare e spontanea — Intorno a la grazia incontra un interlocutore deciso, riparare prima di capire perde forza quando l’affetto può mostrarsi giocoso, tenero e inconfondibilmente sincero — L’affetto si approfondisce quando il calore diventa presenza senza perdere mistero.",
+      "work": "L’ambizione acquista un contorno più netto intorno a la grazia incontra un interlocutore deciso — La vostra diplomazia dà personalità al lavoro, mentre uno scambio concreto impedisce a riparare prima di capire di rubare slancio o nascondere il risultato — L’energia professionale acquista autorevolezza con costanza, chiarezza e un’idea audace.",
+      "finance": "Un desiderio materiale legato a la grazia incontra un interlocutore deciso racconta più del suo prezzo — La vostra diplomazia distingue il piacere autentico dall’urgenza creata da riparare prima di capire e lascia il domani comodamente dentro la scelta — Le scelte materiali diventano più sagge quando il piacere può durare.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "libra",
+      "language": "pt",
+      "general": "Uma corrente nova atravessa a graça encontra alguém decidido e dá às cenas habituais um relevo inesperadamente vivo — A sua diplomacia sabe responder, embora reparar antes de compreender complique por instantes o ritmo — Repare no que muda numa conversa, tarefa ou escolha íntima — o dia convence nos pormenores — Nada precisa de virar veredicto — A sexta-feira dá à imagem um ritmo vivo e discretamente decisivo — O dia guarda uma imagem íntima — um farol na névoa suave.",
+      "love": "O desejo responde a uma presença calorosa, singular e sem artifício — Em torno de a graça encontra alguém decidido, reparar antes de compreender perde força quando o afeto pode ser brincalhão, terno e inequivocamente sincero — O afeto aprofunda-se quando o calor se torna presença sem perder mistério.",
+      "work": "A ambição ganha um contorno mais nítido em torno de a graça encontra alguém decidido — A sua diplomacia dá personalidade ao trabalho, e uma troca concreta impede que reparar antes de compreender roube impulso ou esconda o resultado — A energia profissional ganha autoridade com constância, clareza e uma ideia audaz.",
+      "finance": "Um desejo material ligado a a graça encontra alguém decidido diz mais do que o preço — A sua diplomacia distingue prazer verdadeiro da urgência criada por reparar antes de compreender e deixa o amanhã confortavelmente dentro da decisão — As escolhas materiais tornam-se mais sábias quando o prazer pode durar.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "libra",
+      "language": "ru",
+      "general": "Новый поток проходит через тему «изящество встречает решительного партнёра» и придаёт привычным сценам неожиданно живой рельеф — Ваша дипломатичность умеет ему ответить, хотя ремонт до понимания на мгновение усложняет ритм — Заметьте перемену в разговоре, задаче или личном выборе — день убедителен именно в деталях — Ничего не нужно превращать в приговор — Пятница даёт образу живой и тихо решительный ритм — У дня есть личный образ — маяк в мягком тумане.",
+      "love": "Желание откликается на тёплое, своеобразное и естественное присутствие — В теме «изящество встречает решительного партнёра» ремонт до понимания теряет силу, когда чувство может быть игривым, нежным и безошибочно искренним — Чувство углубляется, когда тепло становится присутствием без утраты тайны.",
+      "work": "В теме «изящество встречает решительного партнёра» амбиция получает более чёткий контур — Ваша дипломатичность придаёт работе характер, а конкретный разговор не позволяет теме «ремонт до понимания» отнять импульс или скрыть результат — Рабочая энергия обретает вес благодаря постоянству, ясности и одной смелой идее.",
+      "finance": "Материальное желание вокруг темы «изящество встречает решительного партнёра» говорит больше своей цены — Ваша дипломатичность отличает подлинное удовольствие от срочности, которую создаёт ремонт до понимания, и оставляет завтра внутри решения — Материальный выбор мудрее, когда удовольствие может длиться.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "libra",
+      "language": "nl",
+      "general": "Een nieuwe stroom loopt door gratie ontmoet een besliste tegenstem en geeft vertrouwde scènes een onverwacht levendig reliëf — Je diplomatie weet erop te antwoorden, al maakt herstellen vóór begrijpen het ritme even ingewikkeld — Let op wat verschuift in een gesprek, taak of persoonlijke keuze — de dag overtuigt in details — Niets hoeft een eindoordeel te worden — Vrijdag geeft het beeld een levendig en stil beslist ritme — De dag bewaart één persoonlijk beeld — een vuurtoren in zachte mist.",
+      "love": "Verlangen reageert op een warme, eigenzinnige en natuurlijke aanwezigheid — Rond gratie ontmoet een besliste tegenstem verliest herstellen vóór begrijpen haar greep wanneer genegenheid speels, teder en onmiskenbaar oprecht mag zijn — Genegenheid verdiept wanneer warmte aanwezigheid wordt zonder mysterie te verliezen.",
+      "work": "Ambitie krijgt rond gratie ontmoet een besliste tegenstem een scherpere omtrek — Je diplomatie geeft het werk persoonlijkheid — één concrete uitwisseling voorkomt dat herstellen vóór begrijpen de vaart steelt of het resultaat verduistert — Professionele energie krijgt gezag door volharding, helderheid en één stout idee.",
+      "finance": "Een materiële wens rond gratie ontmoet een besliste tegenstem vertelt meer dan haar prijs — Je diplomatie onderscheidt echt plezier van de haast die herstellen vóór begrijpen veroorzaakt en laat morgen comfortabel in de beslissing wonen — Materiële keuzes worden wijzer wanneer plezier mag voortduren.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "scorpio",
+      "language": "fr",
+      "general": "Le quotidien réclame une intensité mieux employée. Travail, rythme ou habitude concrète offre un terrain où votre détermination peut produire un changement visible, à condition de ne pas transformer chaque tâche en épreuve de volonté. Vénus reçue dans votre signe accentue symboliquement le désir ; la Lune en Bélier pousse à l’action. Votre profondeur donne du sens au geste. La vigilance concerne l’excès de pression. Ce vendredi, la puissance se mesure à ce qui devient fluide après votre passage.",
+      "love": "Le désir se cache dans les gestes ordinaires, avec une chaleur presque secrète. Une attention précise vaut davantage qu’une déclaration chargée de sous-entendus. La proximité s’intensifie lorsque le soin n’exige aucune dette émotionnelle.",
+      "work": "Une difficulté concrète appelle votre sang-froid et votre endurance. Vous voyez vite le point de bascule. L’équipe reconnaît votre autorité lorsque la solution allège réellement le travail, sans créer une nouvelle dépendance.",
+      "finance": "Un outil ou un service promet efficacité et contrôle. Son utilité mérite d’être séparée du plaisir de tout maîtriser. Une solution simple, durable et réparable conserve mieux sa valeur qu’un dispositif fascinant.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "scorpio",
+      "language": "en",
+      "general": "A new current runs through depth making daily life flow, giving ordinary scenes an unexpectedly vivid edge — Your determination knows how to answer it, although letting elegance delay the point may briefly complicate the rhythm — Notice what changes in one conversation, task or private choice — the day is most persuasive in its details — Nothing needs to be forced into a verdict — Friday gives the image a vivid and quietly decisive rhythm — The day carries one private image — a fault in the map revealing new country.",
+      "love": "Desire responds to a presence that is warm, distinctive and unforced — Around depth making daily life flow, letting elegance delay the point loses some of its hold when affection is allowed to be playful, tender and unmistakably sincere — Affection deepens when warmth can become presence without losing mystery.",
+      "work": "Ambition finds a sharper outline around depth making daily life flow — Your determination brings personality to the work, while one practical exchange keeps letting elegance delay the point from stealing the momentum or obscuring the result — Professional energy gains authority through consistency, clarity and one bold idea.",
+      "finance": "A material wish connected with depth making daily life flow reveals more than a price — Your determination distinguishes genuine pleasure from the urgency created by letting elegance delay the point, leaving tomorrow comfortably inside the decision — Material choices look wiser when pleasure is allowed to last.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "scorpio",
+      "language": "de",
+      "general": "Ein neuer Strom durchzieht Tiefe bringt den Alltag in Fluss und gibt vertrauten Szenen eine überraschend lebendige Kontur — Ihre Entschlossenheit antwortet darauf, obwohl Eleganz das Wesentliche verzögern zu lassen den Rhythmus kurz verkompliziert — Achten Sie auf ein Gespräch, eine Aufgabe oder eine private Wahl — Der Tag überzeugt im Detail — Nichts braucht ein endgültiges Urteil — Der Freitag gibt dem Bild einen lebendigen und ruhig entschiedenen Rhythmus — Ein persönliches Bild begleitet den Tag — ein Kartenriss zeigt neues Land.",
+      "love": "Begehren antwortet auf eine warme, eigenständige und ungezwungene Präsenz — Rund um Tiefe bringt den Alltag in Fluss verliert Eleganz das Wesentliche verzögern zu lassen an Macht, sobald Zuneigung spielerisch, zärtlich und unverkennbar aufrichtig sein darf — Gefühle vertiefen sich, wenn Wärme Präsenz wird ohne ihr Geheimnis zu verlieren.",
+      "work": "Ehrgeiz bekommt rund um Tiefe bringt den Alltag in Fluss eine schärfere Kontur — Ihre Entschlossenheit gibt der Arbeit Persönlichkeit — ein konkreter Austausch verhindert, dass Eleganz das Wesentliche verzögern zu lassen Schwung oder Ergebnis verdeckt — Berufliche Energie gewinnt durch Beständigkeit, Klarheit und eine kühne Idee Autorität.",
+      "finance": "Ein materieller Wunsch rund um Tiefe bringt den Alltag in Fluss verrät mehr als seinen Preis — Ihre Entschlossenheit unterscheidet echtes Vergnügen von der Dringlichkeit durch Eleganz das Wesentliche verzögern zu lassen und lässt morgen bequem in der Entscheidung wohnen — Materielle Entscheidungen wirken klüger, wenn Freude dauern darf.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "scorpio",
+      "language": "es",
+      "general": "Una corriente nueva atraviesa la profundidad vuelve fluida la vida diaria y da a las escenas habituales un relieve inesperadamente vivo — Su determinación sabe responder, aunque dejar que la elegancia retrase lo esencial complique un instante el ritmo — Observe lo que cambia en una conversación, una tarea o una elección íntima — el día convence en los detalles — Nada necesita convertirse en veredicto — El viernes da a la imagen un ritmo vivo y discretamente decisivo — El día guarda una imagen privada — una grieta del mapa revela otro país.",
+      "love": "El deseo responde a una presencia cálida, singular y sin artificio — Alrededor de la profundidad vuelve fluida la vida diaria, dejar que la elegancia retrase lo esencial pierde fuerza cuando el afecto puede mostrarse juguetón, tierno e inequívocamente sincero — El afecto se profundiza cuando la calidez se vuelve presencia sin perder misterio.",
+      "work": "La ambición adquiere un contorno más nítido alrededor de la profundidad vuelve fluida la vida diaria — Su determinación da personalidad al trabajo, y un intercambio concreto impide que dejar que la elegancia retrase lo esencial robe impulso o esconda el resultado — La energía profesional gana autoridad con constancia, claridad y una idea audaz.",
+      "finance": "Un deseo material ligado a la profundidad vuelve fluida la vida diaria cuenta más que su precio — Su determinación distingue el placer verdadero de la urgencia creada por dejar que la elegancia retrase lo esencial y deja el mañana cómodamente dentro de la decisión — Las elecciones materiales son más sabias cuando el placer puede durar.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "scorpio",
+      "language": "it",
+      "general": "Una corrente nuova attraversa la profondità rende fluida la vita quotidiana e dà alle scene abituali un profilo sorprendentemente vivo — La vostra determinazione sa rispondere, anche se lasciare che l’eleganza ritardi il punto complica per un attimo il ritmo — Osservate ciò che cambia in una conversazione, un compito o una scelta privata — la giornata convince nei dettagli — Nulla deve diventare un verdetto — Il venerdì dà all’immagine un ritmo vivo e quietamente deciso — La giornata custodisce un’immagine privata — una crepa nella mappa rivela terre nuove.",
+      "love": "Il desiderio risponde a una presenza calda, singolare e spontanea — Intorno a la profondità rende fluida la vita quotidiana, lasciare che l’eleganza ritardi il punto perde forza quando l’affetto può mostrarsi giocoso, tenero e inconfondibilmente sincero — L’affetto si approfondisce quando il calore diventa presenza senza perdere mistero.",
+      "work": "L’ambizione acquista un contorno più netto intorno a la profondità rende fluida la vita quotidiana — La vostra determinazione dà personalità al lavoro, mentre uno scambio concreto impedisce a lasciare che l’eleganza ritardi il punto di rubare slancio o nascondere il risultato — L’energia professionale acquista autorevolezza con costanza, chiarezza e un’idea audace.",
+      "finance": "Un desiderio materiale legato a la profondità rende fluida la vita quotidiana racconta più del suo prezzo — La vostra determinazione distingue il piacere autentico dall’urgenza creata da lasciare che l’eleganza ritardi il punto e lascia il domani comodamente dentro la scelta — Le scelte materiali diventano più sagge quando il piacere può durare.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "scorpio",
+      "language": "pt",
+      "general": "Uma corrente nova atravessa a profundidade torna o quotidiano fluido e dá às cenas habituais um relevo inesperadamente vivo — A sua determinação sabe responder, embora deixar a elegância atrasar o essencial complique por instantes o ritmo — Repare no que muda numa conversa, tarefa ou escolha íntima — o dia convence nos pormenores — Nada precisa de virar veredicto — A sexta-feira dá à imagem um ritmo vivo e discretamente decisivo — O dia guarda uma imagem íntima — uma falha no mapa revela novas terras.",
+      "love": "O desejo responde a uma presença calorosa, singular e sem artifício — Em torno de a profundidade torna o quotidiano fluido, deixar a elegância atrasar o essencial perde força quando o afeto pode ser brincalhão, terno e inequivocamente sincero — O afeto aprofunda-se quando o calor se torna presença sem perder mistério.",
+      "work": "A ambição ganha um contorno mais nítido em torno de a profundidade torna o quotidiano fluido — A sua determinação dá personalidade ao trabalho, e uma troca concreta impede que deixar a elegância atrasar o essencial roube impulso ou esconda o resultado — A energia profissional ganha autoridade com constância, clareza e uma ideia audaz.",
+      "finance": "Um desejo material ligado a a profundidade torna o quotidiano fluido diz mais do que o preço — A sua determinação distingue prazer verdadeiro da urgência criada por deixar a elegância atrasar o essencial e deixa o amanhã confortavelmente dentro da decisão — As escolhas materiais tornam-se mais sábias quando o prazer pode durar.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "scorpio",
+      "language": "ru",
+      "general": "Новый поток проходит через тему «глубина делает повседневность плавной» и придаёт привычным сценам неожиданно живой рельеф — Ваша решительность умеет ему ответить, хотя задержку сути ради элегантности на мгновение усложняет ритм — Заметьте перемену в разговоре, задаче или личном выборе — день убедителен именно в деталях — Ничего не нужно превращать в приговор — Пятница даёт образу живой и тихо решительный ритм — У дня есть личный образ — разлом на карте показывает новую страну.",
+      "love": "Желание откликается на тёплое, своеобразное и естественное присутствие — В теме «глубина делает повседневность плавной» задержку сути ради элегантности теряет силу, когда чувство может быть игривым, нежным и безошибочно искренним — Чувство углубляется, когда тепло становится присутствием без утраты тайны.",
+      "work": "В теме «глубина делает повседневность плавной» амбиция получает более чёткий контур — Ваша решительность придаёт работе характер, а конкретный разговор не позволяет теме «задержку сути ради элегантности» отнять импульс или скрыть результат — Рабочая энергия обретает вес благодаря постоянству, ясности и одной смелой идее.",
+      "finance": "Материальное желание вокруг темы «глубина делает повседневность плавной» говорит больше своей цены — Ваша решительность отличает подлинное удовольствие от срочности, которую создаёт задержку сути ради элегантности, и оставляет завтра внутри решения — Материальный выбор мудрее, когда удовольствие может длиться.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "scorpio",
+      "language": "nl",
+      "general": "Een nieuwe stroom loopt door diepte laat het dagelijks leven stromen en geeft vertrouwde scènes een onverwacht levendig reliëf — Je vastberadenheid weet erop te antwoorden, al maakt elegantie de kern laten uitstellen het ritme even ingewikkeld — Let op wat verschuift in een gesprek, taak of persoonlijke keuze — de dag overtuigt in details — Niets hoeft een eindoordeel te worden — Vrijdag geeft het beeld een levendig en stil beslist ritme — De dag bewaart één persoonlijk beeld — een breuk in de kaart toont nieuw land.",
+      "love": "Verlangen reageert op een warme, eigenzinnige en natuurlijke aanwezigheid — Rond diepte laat het dagelijks leven stromen verliest elegantie de kern laten uitstellen haar greep wanneer genegenheid speels, teder en onmiskenbaar oprecht mag zijn — Genegenheid verdiept wanneer warmte aanwezigheid wordt zonder mysterie te verliezen.",
+      "work": "Ambitie krijgt rond diepte laat het dagelijks leven stromen een scherpere omtrek — Je vastberadenheid geeft het werk persoonlijkheid — één concrete uitwisseling voorkomt dat elegantie de kern laten uitstellen de vaart steelt of het resultaat verduistert — Professionele energie krijgt gezag door volharding, helderheid en één stout idee.",
+      "finance": "Een materiële wens rond diepte laat het dagelijks leven stromen vertelt meer dan haar prijs — Je vastberadenheid onderscheidt echt plezier van de haast die elegantie de kern laten uitstellen veroorzaakt en laat morgen comfortabel in de beslissing wonen — Materiële keuzes worden wijzer wanneer plezier mag voortduren.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "sagittarius",
+      "language": "fr",
+      "general": "Le plaisir retrouve un air de première fois. Création, romance ou projet personnel vous attire vers une expression plus spontanée, presque insolente, loin des bilans d’hier. Soleil et Mercure reçus dans votre signe amplifient symboliquement la voix ; la Lune en Bélier lui donne une étincelle. Votre liberté rayonne naturellement. La vigilance concerne la promesse née dans l’enthousiasme. Ce vendredi, l’aventure la plus séduisante commence par un geste joyeux qui n’engage pas encore tout l’horizon.",
+      "love": "La séduction pétille, franche et joueuse, avec une envie de mouvement partagé. Vous goûtez les présences qui osent répondre. Le désir garde sa chaleur lorsqu’il invente un moment vivant sans lui imposer aussitôt une légende.",
+      "work": "Une proposition créative retrouve de l’audace et un ton très personnel. Votre enthousiasme attire les regards. La réussite éditoriale du jour tient dans une forme concrète, assez souple pour laisser les autres participer.",
+      "finance": "Loisir, sortie ou objet inspirant stimule votre générosité. L’envie est sincère, son urgence plus discutable. Une enveloppe précise laisse le plaisir galoper sans lui confier les clés de toutes vos ressources.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "sagittarius",
+      "language": "en",
+      "general": "A new current runs through freedom returning to playful creation, giving ordinary scenes an unexpectedly vivid edge — Your freedom knows how to answer it, although keeping what has spent its meaning may briefly complicate the rhythm — Notice what changes in one conversation, task or private choice — the day is most persuasive in its details — Nothing needs to be forced into a verdict — Friday gives the image a vivid and quietly decisive rhythm — The day carries one private image — air moving through a winter garden.",
+      "love": "Desire responds to a presence that is warm, distinctive and unforced — Around freedom returning to playful creation, keeping what has spent its meaning loses some of its hold when affection is allowed to be playful, tender and unmistakably sincere — Affection deepens when warmth can become presence without losing mystery.",
+      "work": "Ambition finds a sharper outline around freedom returning to playful creation — Your freedom brings personality to the work, while one practical exchange keeps keeping what has spent its meaning from stealing the momentum or obscuring the result — Professional energy gains authority through consistency, clarity and one bold idea.",
+      "finance": "A material wish connected with freedom returning to playful creation reveals more than a price — Your freedom distinguishes genuine pleasure from the urgency created by keeping what has spent its meaning, leaving tomorrow comfortably inside the decision — Material choices look wiser when pleasure is allowed to last.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "sagittarius",
+      "language": "de",
+      "general": "Ein neuer Strom durchzieht Freiheit kehrt zum spielerischen Schaffen zurück und gibt vertrauten Szenen eine überraschend lebendige Kontur — Ihre Freiheit antwortet darauf, obwohl zu behalten, was seinen Sinn erfüllt hat den Rhythmus kurz verkompliziert — Achten Sie auf ein Gespräch, eine Aufgabe oder eine private Wahl — Der Tag überzeugt im Detail — Nichts braucht ein endgültiges Urteil — Der Freitag gibt dem Bild einen lebendigen und ruhig entschiedenen Rhythmus — Ein persönliches Bild begleitet den Tag — Luft bewegt sich im Wintergarten.",
+      "love": "Begehren antwortet auf eine warme, eigenständige und ungezwungene Präsenz — Rund um Freiheit kehrt zum spielerischen Schaffen zurück verliert zu behalten, was seinen Sinn erfüllt hat an Macht, sobald Zuneigung spielerisch, zärtlich und unverkennbar aufrichtig sein darf — Gefühle vertiefen sich, wenn Wärme Präsenz wird ohne ihr Geheimnis zu verlieren.",
+      "work": "Ehrgeiz bekommt rund um Freiheit kehrt zum spielerischen Schaffen zurück eine schärfere Kontur — Ihre Freiheit gibt der Arbeit Persönlichkeit — ein konkreter Austausch verhindert, dass zu behalten, was seinen Sinn erfüllt hat Schwung oder Ergebnis verdeckt — Berufliche Energie gewinnt durch Beständigkeit, Klarheit und eine kühne Idee Autorität.",
+      "finance": "Ein materieller Wunsch rund um Freiheit kehrt zum spielerischen Schaffen zurück verrät mehr als seinen Preis — Ihre Freiheit unterscheidet echtes Vergnügen von der Dringlichkeit durch zu behalten, was seinen Sinn erfüllt hat und lässt morgen bequem in der Entscheidung wohnen — Materielle Entscheidungen wirken klüger, wenn Freude dauern darf.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "sagittarius",
+      "language": "es",
+      "general": "Una corriente nueva atraviesa la libertad regresa a la creación juguetona y da a las escenas habituales un relieve inesperadamente vivo — Su libertad sabe responder, aunque guardar lo que ya agotó su sentido complique un instante el ritmo — Observe lo que cambia en una conversación, una tarea o una elección íntima — el día convence en los detalles — Nada necesita convertirse en veredicto — El viernes da a la imagen un ritmo vivo y discretamente decisivo — El día guarda una imagen privada — el aire circula por un jardín de invierno.",
+      "love": "El deseo responde a una presencia cálida, singular y sin artificio — Alrededor de la libertad regresa a la creación juguetona, guardar lo que ya agotó su sentido pierde fuerza cuando el afecto puede mostrarse juguetón, tierno e inequívocamente sincero — El afecto se profundiza cuando la calidez se vuelve presencia sin perder misterio.",
+      "work": "La ambición adquiere un contorno más nítido alrededor de la libertad regresa a la creación juguetona — Su libertad da personalidad al trabajo, y un intercambio concreto impide que guardar lo que ya agotó su sentido robe impulso o esconda el resultado — La energía profesional gana autoridad con constancia, claridad y una idea audaz.",
+      "finance": "Un deseo material ligado a la libertad regresa a la creación juguetona cuenta más que su precio — Su libertad distingue el placer verdadero de la urgencia creada por guardar lo que ya agotó su sentido y deja el mañana cómodamente dentro de la decisión — Las elecciones materiales son más sabias cuando el placer puede durar.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "sagittarius",
+      "language": "it",
+      "general": "Una corrente nuova attraversa la libertà torna alla creazione giocosa e dà alle scene abituali un profilo sorprendentemente vivo — La vostra libertà sa rispondere, anche se tenere ciò che ha esaurito il senso complica per un attimo il ritmo — Osservate ciò che cambia in una conversazione, un compito o una scelta privata — la giornata convince nei dettagli — Nulla deve diventare un verdetto — Il venerdì dà all’immagine un ritmo vivo e quietamente deciso — La giornata custodisce un’immagine privata — l’aria circola in un giardino d’inverno.",
+      "love": "Il desiderio risponde a una presenza calda, singolare e spontanea — Intorno a la libertà torna alla creazione giocosa, tenere ciò che ha esaurito il senso perde forza quando l’affetto può mostrarsi giocoso, tenero e inconfondibilmente sincero — L’affetto si approfondisce quando il calore diventa presenza senza perdere mistero.",
+      "work": "L’ambizione acquista un contorno più netto intorno a la libertà torna alla creazione giocosa — La vostra libertà dà personalità al lavoro, mentre uno scambio concreto impedisce a tenere ciò che ha esaurito il senso di rubare slancio o nascondere il risultato — L’energia professionale acquista autorevolezza con costanza, chiarezza e un’idea audace.",
+      "finance": "Un desiderio materiale legato a la libertà torna alla creazione giocosa racconta più del suo prezzo — La vostra libertà distingue il piacere autentico dall’urgenza creata da tenere ciò che ha esaurito il senso e lascia il domani comodamente dentro la scelta — Le scelte materiali diventano più sagge quando il piacere può durare.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "sagittarius",
+      "language": "pt",
+      "general": "Uma corrente nova atravessa a liberdade regressa à criação lúdica e dá às cenas habituais um relevo inesperadamente vivo — A sua liberdade sabe responder, embora guardar o que já cumpriu o seu sentido complique por instantes o ritmo — Repare no que muda numa conversa, tarefa ou escolha íntima — o dia convence nos pormenores — Nada precisa de virar veredicto — A sexta-feira dá à imagem um ritmo vivo e discretamente decisivo — O dia guarda uma imagem íntima — o ar circula num jardim de inverno.",
+      "love": "O desejo responde a uma presença calorosa, singular e sem artifício — Em torno de a liberdade regressa à criação lúdica, guardar o que já cumpriu o seu sentido perde força quando o afeto pode ser brincalhão, terno e inequivocamente sincero — O afeto aprofunda-se quando o calor se torna presença sem perder mistério.",
+      "work": "A ambição ganha um contorno mais nítido em torno de a liberdade regressa à criação lúdica — A sua liberdade dá personalidade ao trabalho, e uma troca concreta impede que guardar o que já cumpriu o seu sentido roube impulso ou esconda o resultado — A energia profissional ganha autoridade com constância, clareza e uma ideia audaz.",
+      "finance": "Um desejo material ligado a a liberdade regressa à criação lúdica diz mais do que o preço — A sua liberdade distingue prazer verdadeiro da urgência criada por guardar o que já cumpriu o seu sentido e deixa o amanhã confortavelmente dentro da decisão — As escolhas materiais tornam-se mais sábias quando o prazer pode durar.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "sagittarius",
+      "language": "ru",
+      "general": "Новый поток проходит через тему «свобода возвращается к игре творчества» и придаёт привычным сценам неожиданно живой рельеф — Ваша свобода умеет ему ответить, хотя сохранение исчерпавшего смысл на мгновение усложняет ритм — Заметьте перемену в разговоре, задаче или личном выборе — день убедителен именно в деталях — Ничего не нужно превращать в приговор — Пятница даёт образу живой и тихо решительный ритм — У дня есть личный образ — воздух движется в зимнем саду.",
+      "love": "Желание откликается на тёплое, своеобразное и естественное присутствие — В теме «свобода возвращается к игре творчества» сохранение исчерпавшего смысл теряет силу, когда чувство может быть игривым, нежным и безошибочно искренним — Чувство углубляется, когда тепло становится присутствием без утраты тайны.",
+      "work": "В теме «свобода возвращается к игре творчества» амбиция получает более чёткий контур — Ваша свобода придаёт работе характер, а конкретный разговор не позволяет теме «сохранение исчерпавшего смысл» отнять импульс или скрыть результат — Рабочая энергия обретает вес благодаря постоянству, ясности и одной смелой идее.",
+      "finance": "Материальное желание вокруг темы «свобода возвращается к игре творчества» говорит больше своей цены — Ваша свобода отличает подлинное удовольствие от срочности, которую создаёт сохранение исчерпавшего смысл, и оставляет завтра внутри решения — Материальный выбор мудрее, когда удовольствие может длиться.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "sagittarius",
+      "language": "nl",
+      "general": "Een nieuwe stroom loopt door vrijheid keert terug naar speelse creatie en geeft vertrouwde scènes een onverwacht levendig reliëf — Je vrijheid weet erop te antwoorden, al maakt bewaren wat zijn betekenis al gaf het ritme even ingewikkeld — Let op wat verschuift in een gesprek, taak of persoonlijke keuze — de dag overtuigt in details — Niets hoeft een eindoordeel te worden — Vrijdag geeft het beeld een levendig en stil beslist ritme — De dag bewaart één persoonlijk beeld — lucht stroomt door een wintertuin.",
+      "love": "Verlangen reageert op een warme, eigenzinnige en natuurlijke aanwezigheid — Rond vrijheid keert terug naar speelse creatie verliest bewaren wat zijn betekenis al gaf haar greep wanneer genegenheid speels, teder en onmiskenbaar oprecht mag zijn — Genegenheid verdiept wanneer warmte aanwezigheid wordt zonder mysterie te verliezen.",
+      "work": "Ambitie krijgt rond vrijheid keert terug naar speelse creatie een scherpere omtrek — Je vrijheid geeft het werk persoonlijkheid — één concrete uitwisseling voorkomt dat bewaren wat zijn betekenis al gaf de vaart steelt of het resultaat verduistert — Professionele energie krijgt gezag door volharding, helderheid en één stout idee.",
+      "finance": "Een materiële wens rond vrijheid keert terug naar speelse creatie vertelt meer dan haar prijs — Je vrijheid onderscheidt echt plezier van de haast die bewaren wat zijn betekenis al gaf veroorzaakt en laat morgen comfortabel in de beslissing wonen — Materiële keuzes worden wijzer wanneer plezier mag voortduren.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "capricorn",
+      "language": "fr",
+      "general": "La maison intérieure change de température. Famille, foyer ou mémoire réveille un besoin d’initiative que votre discipline avait peut-être rangé derrière les obligations. Saturne reçu en Bélier, proche de la Lune, associe symboliquement émotion et responsabilité. Votre constance sait bâtir. La vigilance consiste à répondre par une règle à chaque frémissement. Ce vendredi, la solidité n’est pas un mur supplémentaire : c’est la porte que vous pouvez ouvrir sans craindre que tout s’effondre.",
+      "love": "Sous la réserve, une chaleur domestique demande à circuler. Vous êtes touché par les gestes fiables, mais un élan improvisé donne au lien une couleur neuve. La tendresse s’installe là où la maîtrise consent à sourire.",
+      "work": "Une responsabilité ancienne croise une priorité personnelle devenue impossible à ignorer. Votre sérieux tient les deux réalités ensemble. Une limite posée calmement protège la qualité du travail et votre base la plus intime.",
+      "finance": "Foyer, famille ou installation motive un achat durable. L’envie de régler définitivement la question peut gonfler la dépense. Une première étape solide vaut davantage qu’une solution totale financée au prix de votre souplesse.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "capricorn",
+      "language": "en",
+      "general": "A new current runs through discipline opening the door at home, giving ordinary scenes an unexpectedly vivid edge — Your discipline knows how to answer it, although promising before the road appears may briefly complicate the rhythm — Notice what changes in one conversation, task or private choice — the day is most persuasive in its details — Nothing needs to be forced into a verdict — Friday gives the image a vivid and quietly decisive rhythm — The day carries one private image — a suspension bridge held by chosen ties.",
+      "love": "Desire responds to a presence that is warm, distinctive and unforced — Around discipline opening the door at home, promising before the road appears loses some of its hold when affection is allowed to be playful, tender and unmistakably sincere — Affection deepens when warmth can become presence without losing mystery.",
+      "work": "Ambition finds a sharper outline around discipline opening the door at home — Your discipline brings personality to the work, while one practical exchange keeps promising before the road appears from stealing the momentum or obscuring the result — Professional energy gains authority through consistency, clarity and one bold idea.",
+      "finance": "A material wish connected with discipline opening the door at home reveals more than a price — Your discipline distinguishes genuine pleasure from the urgency created by promising before the road appears, leaving tomorrow comfortably inside the decision — Material choices look wiser when pleasure is allowed to last.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "capricorn",
+      "language": "de",
+      "general": "Ein neuer Strom durchzieht Disziplin öffnet zu Hause die Tür und gibt vertrauten Szenen eine überraschend lebendige Kontur — Ihre Disziplin antwortet darauf, obwohl zu versprechen, bevor der Weg erscheint den Rhythmus kurz verkompliziert — Achten Sie auf ein Gespräch, eine Aufgabe oder eine private Wahl — Der Tag überzeugt im Detail — Nichts braucht ein endgültiges Urteil — Der Freitag gibt dem Bild einen lebendigen und ruhig entschiedenen Rhythmus — Ein persönliches Bild begleitet den Tag — eine Hängebrücke hält an gewählten Seilen.",
+      "love": "Begehren antwortet auf eine warme, eigenständige und ungezwungene Präsenz — Rund um Disziplin öffnet zu Hause die Tür verliert zu versprechen, bevor der Weg erscheint an Macht, sobald Zuneigung spielerisch, zärtlich und unverkennbar aufrichtig sein darf — Gefühle vertiefen sich, wenn Wärme Präsenz wird ohne ihr Geheimnis zu verlieren.",
+      "work": "Ehrgeiz bekommt rund um Disziplin öffnet zu Hause die Tür eine schärfere Kontur — Ihre Disziplin gibt der Arbeit Persönlichkeit — ein konkreter Austausch verhindert, dass zu versprechen, bevor der Weg erscheint Schwung oder Ergebnis verdeckt — Berufliche Energie gewinnt durch Beständigkeit, Klarheit und eine kühne Idee Autorität.",
+      "finance": "Ein materieller Wunsch rund um Disziplin öffnet zu Hause die Tür verrät mehr als seinen Preis — Ihre Disziplin unterscheidet echtes Vergnügen von der Dringlichkeit durch zu versprechen, bevor der Weg erscheint und lässt morgen bequem in der Entscheidung wohnen — Materielle Entscheidungen wirken klüger, wenn Freude dauern darf.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "capricorn",
+      "language": "es",
+      "general": "Una corriente nueva atraviesa la disciplina abre la puerta en casa y da a las escenas habituales un relieve inesperadamente vivo — Su disciplina sabe responder, aunque prometer antes de ver el camino complique un instante el ritmo — Observe lo que cambia en una conversación, una tarea o una elección íntima — el día convence en los detalles — Nada necesita convertirse en veredicto — El viernes da a la imagen un ritmo vivo y discretamente decisivo — El día guarda una imagen privada — un puente colgante sostenido por lazos elegidos.",
+      "love": "El deseo responde a una presencia cálida, singular y sin artificio — Alrededor de la disciplina abre la puerta en casa, prometer antes de ver el camino pierde fuerza cuando el afecto puede mostrarse juguetón, tierno e inequívocamente sincero — El afecto se profundiza cuando la calidez se vuelve presencia sin perder misterio.",
+      "work": "La ambición adquiere un contorno más nítido alrededor de la disciplina abre la puerta en casa — Su disciplina da personalidad al trabajo, y un intercambio concreto impide que prometer antes de ver el camino robe impulso o esconda el resultado — La energía profesional gana autoridad con constancia, claridad y una idea audaz.",
+      "finance": "Un deseo material ligado a la disciplina abre la puerta en casa cuenta más que su precio — Su disciplina distingue el placer verdadero de la urgencia creada por prometer antes de ver el camino y deja el mañana cómodamente dentro de la decisión — Las elecciones materiales son más sabias cuando el placer puede durar.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "capricorn",
+      "language": "it",
+      "general": "Una corrente nuova attraversa la disciplina apre la porta di casa e dà alle scene abituali un profilo sorprendentemente vivo — La vostra disciplina sa rispondere, anche se promettere prima che appaia la strada complica per un attimo il ritmo — Osservate ciò che cambia in una conversazione, un compito o una scelta privata — la giornata convince nei dettagli — Nulla deve diventare un verdetto — Il venerdì dà all’immagine un ritmo vivo e quietamente deciso — La giornata custodisce un’immagine privata — un ponte sospeso retto da legami scelti.",
+      "love": "Il desiderio risponde a una presenza calda, singolare e spontanea — Intorno a la disciplina apre la porta di casa, promettere prima che appaia la strada perde forza quando l’affetto può mostrarsi giocoso, tenero e inconfondibilmente sincero — L’affetto si approfondisce quando il calore diventa presenza senza perdere mistero.",
+      "work": "L’ambizione acquista un contorno più netto intorno a la disciplina apre la porta di casa — La vostra disciplina dà personalità al lavoro, mentre uno scambio concreto impedisce a promettere prima che appaia la strada di rubare slancio o nascondere il risultato — L’energia professionale acquista autorevolezza con costanza, chiarezza e un’idea audace.",
+      "finance": "Un desiderio materiale legato a la disciplina apre la porta di casa racconta più del suo prezzo — La vostra disciplina distingue il piacere autentico dall’urgenza creata da promettere prima che appaia la strada e lascia il domani comodamente dentro la scelta — Le scelte materiali diventano più sagge quando il piacere può durare.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "capricorn",
+      "language": "pt",
+      "general": "Uma corrente nova atravessa a disciplina abre a porta em casa e dá às cenas habituais um relevo inesperadamente vivo — A sua disciplina sabe responder, embora prometer antes de surgir o caminho complique por instantes o ritmo — Repare no que muda numa conversa, tarefa ou escolha íntima — o dia convence nos pormenores — Nada precisa de virar veredicto — A sexta-feira dá à imagem um ritmo vivo e discretamente decisivo — O dia guarda uma imagem íntima — uma ponte suspensa por laços escolhidos.",
+      "love": "O desejo responde a uma presença calorosa, singular e sem artifício — Em torno de a disciplina abre a porta em casa, prometer antes de surgir o caminho perde força quando o afeto pode ser brincalhão, terno e inequivocamente sincero — O afeto aprofunda-se quando o calor se torna presença sem perder mistério.",
+      "work": "A ambição ganha um contorno mais nítido em torno de a disciplina abre a porta em casa — A sua disciplina dá personalidade ao trabalho, e uma troca concreta impede que prometer antes de surgir o caminho roube impulso ou esconda o resultado — A energia profissional ganha autoridade com constância, clareza e uma ideia audaz.",
+      "finance": "Um desejo material ligado a a disciplina abre a porta em casa diz mais do que o preço — A sua disciplina distingue prazer verdadeiro da urgência criada por prometer antes de surgir o caminho e deixa o amanhã confortavelmente dentro da decisão — As escolhas materiais tornam-se mais sábias quando o prazer pode durar.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "capricorn",
+      "language": "ru",
+      "general": "Новый поток проходит через тему «дисциплина открывает дверь дома» и придаёт привычным сценам неожиданно живой рельеф — Ваша дисциплина умеет ему ответить, хотя обещание до появления дороги на мгновение усложняет ритм — Заметьте перемену в разговоре, задаче или личном выборе — день убедителен именно в деталях — Ничего не нужно превращать в приговор — Пятница даёт образу живой и тихо решительный ритм — У дня есть личный образ — подвесной мост держится на выбранных связях.",
+      "love": "Желание откликается на тёплое, своеобразное и естественное присутствие — В теме «дисциплина открывает дверь дома» обещание до появления дороги теряет силу, когда чувство может быть игривым, нежным и безошибочно искренним — Чувство углубляется, когда тепло становится присутствием без утраты тайны.",
+      "work": "В теме «дисциплина открывает дверь дома» амбиция получает более чёткий контур — Ваша дисциплина придаёт работе характер, а конкретный разговор не позволяет теме «обещание до появления дороги» отнять импульс или скрыть результат — Рабочая энергия обретает вес благодаря постоянству, ясности и одной смелой идее.",
+      "finance": "Материальное желание вокруг темы «дисциплина открывает дверь дома» говорит больше своей цены — Ваша дисциплина отличает подлинное удовольствие от срочности, которую создаёт обещание до появления дороги, и оставляет завтра внутри решения — Материальный выбор мудрее, когда удовольствие может длиться.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "capricorn",
+      "language": "nl",
+      "general": "Een nieuwe stroom loopt door discipline opent thuis de deur en geeft vertrouwde scènes een onverwacht levendig reliëf — Je discipline weet erop te antwoorden, al maakt beloven vóór de weg verschijnt het ritme even ingewikkeld — Let op wat verschuift in een gesprek, taak of persoonlijke keuze — de dag overtuigt in details — Niets hoeft een eindoordeel te worden — Vrijdag geeft het beeld een levendig en stil beslist ritme — De dag bewaart één persoonlijk beeld — een hangbrug rust op gekozen verbindingen.",
+      "love": "Verlangen reageert op een warme, eigenzinnige en natuurlijke aanwezigheid — Rond discipline opent thuis de deur verliest beloven vóór de weg verschijnt haar greep wanneer genegenheid speels, teder en onmiskenbaar oprecht mag zijn — Genegenheid verdiept wanneer warmte aanwezigheid wordt zonder mysterie te verliezen.",
+      "work": "Ambitie krijgt rond discipline opent thuis de deur een scherpere omtrek — Je discipline geeft het werk persoonlijkheid — één concrete uitwisseling voorkomt dat beloven vóór de weg verschijnt de vaart steelt of het resultaat verduistert — Professionele energie krijgt gezag door volharding, helderheid en één stout idee.",
+      "finance": "Een materiële wens rond discipline opent thuis de deur vertelt meer dan haar prijs — Je discipline onderscheidt echt plezier van de haast die beloven vóór de weg verschijnt veroorzaakt en laat morgen comfortabel in de beslissing wonen — Materiële keuzes worden wijzer wanneer plezier mag voortduren.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "aquarius",
+      "language": "fr",
+      "general": "Les idées courent plus vite que les habitudes. Message, voisinage ou conversation imprévue vous met au contact d’une intelligence vive, capable de transformer un détail en piste collective. Uranus reçu en Gémeaux soutient symboliquement l’invention ; la Lune en Bélier donne au propos une franchise immédiate. Votre indépendance ouvre les angles. La vigilance concerne la provocation devenue réflexe. Ce vendredi, la nouveauté convainc lorsqu’elle rend la vie plus lisible, pas seulement lorsqu’elle surprend le décor.",
+      "love": "Une conversation insolite crée un rapprochement léger, presque électrique. Vous aimez la personne qui comprend votre humour sans réclamer de mode d’emploi. L’attirance devient tendre lorsqu’une idée brillante se transforme en attention très simple.",
+      "work": "Un échange rapide fait apparaître une solution que le cadre officiel n’avait pas prévue. Votre originalité trouve son public. Le projet avance lorsque cette invention reçoit des mots clairs, un usage concret et un responsable.",
+      "finance": "Technologie, mobilité ou apprentissage attire votre curiosité matérielle. La fonction nouvelle peut être réelle sans justifier chaque supplément. Une version sobre protège votre liberté future et laisse l’innovation prouver son utilité.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "aquarius",
+      "language": "en",
+      "general": "A new current runs through invention making life more legible, giving ordinary scenes an unexpectedly vivid edge — Your independence knows how to answer it, although demanding visible output from retreat may briefly complicate the rhythm — Notice what changes in one conversation, task or private choice — the day is most persuasive in its details — Nothing needs to be forced into a verdict — Friday gives the image a vivid and quietly decisive rhythm — The day carries one private image — many hands in a lively kitchen.",
+      "love": "Desire responds to a presence that is warm, distinctive and unforced — Around invention making life more legible, demanding visible output from retreat loses some of its hold when affection is allowed to be playful, tender and unmistakably sincere — Affection deepens when warmth can become presence without losing mystery.",
+      "work": "Ambition finds a sharper outline around invention making life more legible — Your independence brings personality to the work, while one practical exchange keeps demanding visible output from retreat from stealing the momentum or obscuring the result — Professional energy gains authority through consistency, clarity and one bold idea.",
+      "finance": "A material wish connected with invention making life more legible reveals more than a price — Your independence distinguishes genuine pleasure from the urgency created by demanding visible output from retreat, leaving tomorrow comfortably inside the decision — Material choices look wiser when pleasure is allowed to last.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "aquarius",
+      "language": "de",
+      "general": "Ein neuer Strom durchzieht Erfindung macht das Leben lesbarer und gibt vertrauten Szenen eine überraschend lebendige Kontur — Ihre Unabhängigkeit antwortet darauf, obwohl sichtbaren Ertrag vom Rückzug zu verlangen den Rhythmus kurz verkompliziert — Achten Sie auf ein Gespräch, eine Aufgabe oder eine private Wahl — Der Tag überzeugt im Detail — Nichts braucht ein endgültiges Urteil — Der Freitag gibt dem Bild einen lebendigen und ruhig entschiedenen Rhythmus — Ein persönliches Bild begleitet den Tag — viele Hände in einer lebhaften Küche.",
+      "love": "Begehren antwortet auf eine warme, eigenständige und ungezwungene Präsenz — Rund um Erfindung macht das Leben lesbarer verliert sichtbaren Ertrag vom Rückzug zu verlangen an Macht, sobald Zuneigung spielerisch, zärtlich und unverkennbar aufrichtig sein darf — Gefühle vertiefen sich, wenn Wärme Präsenz wird ohne ihr Geheimnis zu verlieren.",
+      "work": "Ehrgeiz bekommt rund um Erfindung macht das Leben lesbarer eine schärfere Kontur — Ihre Unabhängigkeit gibt der Arbeit Persönlichkeit — ein konkreter Austausch verhindert, dass sichtbaren Ertrag vom Rückzug zu verlangen Schwung oder Ergebnis verdeckt — Berufliche Energie gewinnt durch Beständigkeit, Klarheit und eine kühne Idee Autorität.",
+      "finance": "Ein materieller Wunsch rund um Erfindung macht das Leben lesbarer verrät mehr als seinen Preis — Ihre Unabhängigkeit unterscheidet echtes Vergnügen von der Dringlichkeit durch sichtbaren Ertrag vom Rückzug zu verlangen und lässt morgen bequem in der Entscheidung wohnen — Materielle Entscheidungen wirken klüger, wenn Freude dauern darf.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "aquarius",
+      "language": "es",
+      "general": "Una corriente nueva atraviesa la invención vuelve la vida más legible y da a las escenas habituales un relieve inesperadamente vivo — Su independencia sabe responder, aunque exigir resultados visibles al retiro complique un instante el ritmo — Observe lo que cambia en una conversación, una tarea o una elección íntima — el día convence en los detalles — Nada necesita convertirse en veredicto — El viernes da a la imagen un ritmo vivo y discretamente decisivo — El día guarda una imagen privada — muchas manos en una cocina viva.",
+      "love": "El deseo responde a una presencia cálida, singular y sin artificio — Alrededor de la invención vuelve la vida más legible, exigir resultados visibles al retiro pierde fuerza cuando el afecto puede mostrarse juguetón, tierno e inequívocamente sincero — El afecto se profundiza cuando la calidez se vuelve presencia sin perder misterio.",
+      "work": "La ambición adquiere un contorno más nítido alrededor de la invención vuelve la vida más legible — Su independencia da personalidad al trabajo, y un intercambio concreto impide que exigir resultados visibles al retiro robe impulso o esconda el resultado — La energía profesional gana autoridad con constancia, claridad y una idea audaz.",
+      "finance": "Un deseo material ligado a la invención vuelve la vida más legible cuenta más que su precio — Su independencia distingue el placer verdadero de la urgencia creada por exigir resultados visibles al retiro y deja el mañana cómodamente dentro de la decisión — Las elecciones materiales son más sabias cuando el placer puede durar.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "aquarius",
+      "language": "it",
+      "general": "Una corrente nuova attraversa l’invenzione rende la vita più leggibile e dà alle scene abituali un profilo sorprendentemente vivo — La vostra indipendenza sa rispondere, anche se esigere risultati visibili dal ritiro complica per un attimo il ritmo — Osservate ciò che cambia in una conversazione, un compito o una scelta privata — la giornata convince nei dettagli — Nulla deve diventare un verdetto — Il venerdì dà all’immagine un ritmo vivo e quietamente deciso — La giornata custodisce un’immagine privata — molte mani in una cucina viva.",
+      "love": "Il desiderio risponde a una presenza calda, singolare e spontanea — Intorno a l’invenzione rende la vita più leggibile, esigere risultati visibili dal ritiro perde forza quando l’affetto può mostrarsi giocoso, tenero e inconfondibilmente sincero — L’affetto si approfondisce quando il calore diventa presenza senza perdere mistero.",
+      "work": "L’ambizione acquista un contorno più netto intorno a l’invenzione rende la vita più leggibile — La vostra indipendenza dà personalità al lavoro, mentre uno scambio concreto impedisce a esigere risultati visibili dal ritiro di rubare slancio o nascondere il risultato — L’energia professionale acquista autorevolezza con costanza, chiarezza e un’idea audace.",
+      "finance": "Un desiderio materiale legato a l’invenzione rende la vita più leggibile racconta più del suo prezzo — La vostra indipendenza distingue il piacere autentico dall’urgenza creata da esigere risultati visibili dal ritiro e lascia il domani comodamente dentro la scelta — Le scelte materiali diventano più sagge quando il piacere può durare.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "aquarius",
+      "language": "pt",
+      "general": "Uma corrente nova atravessa a invenção torna a vida mais legível e dá às cenas habituais um relevo inesperadamente vivo — A sua independência sabe responder, embora exigir resultados visíveis do retiro complique por instantes o ritmo — Repare no que muda numa conversa, tarefa ou escolha íntima — o dia convence nos pormenores — Nada precisa de virar veredicto — A sexta-feira dá à imagem um ritmo vivo e discretamente decisivo — O dia guarda uma imagem íntima — muitas mãos numa cozinha viva.",
+      "love": "O desejo responde a uma presença calorosa, singular e sem artifício — Em torno de a invenção torna a vida mais legível, exigir resultados visíveis do retiro perde força quando o afeto pode ser brincalhão, terno e inequivocamente sincero — O afeto aprofunda-se quando o calor se torna presença sem perder mistério.",
+      "work": "A ambição ganha um contorno mais nítido em torno de a invenção torna a vida mais legível — A sua independência dá personalidade ao trabalho, e uma troca concreta impede que exigir resultados visíveis do retiro roube impulso ou esconda o resultado — A energia profissional ganha autoridade com constância, clareza e uma ideia audaz.",
+      "finance": "Um desejo material ligado a a invenção torna a vida mais legível diz mais do que o preço — A sua independência distingue prazer verdadeiro da urgência criada por exigir resultados visíveis do retiro e deixa o amanhã confortavelmente dentro da decisão — As escolhas materiais tornam-se mais sábias quando o prazer pode durar.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "aquarius",
+      "language": "ru",
+      "general": "Новый поток проходит через тему «изобретение делает жизнь понятнее» и придаёт привычным сценам неожиданно живой рельеф — Ваша независимость умеет ему ответить, хотя требование видимого результата от отдыха на мгновение усложняет ритм — Заметьте перемену в разговоре, задаче или личном выборе — день убедителен именно в деталях — Ничего не нужно превращать в приговор — Пятница даёт образу живой и тихо решительный ритм — У дня есть личный образ — много рук на живой кухне.",
+      "love": "Желание откликается на тёплое, своеобразное и естественное присутствие — В теме «изобретение делает жизнь понятнее» требование видимого результата от отдыха теряет силу, когда чувство может быть игривым, нежным и безошибочно искренним — Чувство углубляется, когда тепло становится присутствием без утраты тайны.",
+      "work": "В теме «изобретение делает жизнь понятнее» амбиция получает более чёткий контур — Ваша независимость придаёт работе характер, а конкретный разговор не позволяет теме «требование видимого результата от отдыха» отнять импульс или скрыть результат — Рабочая энергия обретает вес благодаря постоянству, ясности и одной смелой идее.",
+      "finance": "Материальное желание вокруг темы «изобретение делает жизнь понятнее» говорит больше своей цены — Ваша независимость отличает подлинное удовольствие от срочности, которую создаёт требование видимого результата от отдыха, и оставляет завтра внутри решения — Материальный выбор мудрее, когда удовольствие может длиться.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "aquarius",
+      "language": "nl",
+      "general": "Een nieuwe stroom loopt door vindingrijkheid maakt het leven leesbaarder en geeft vertrouwde scènes een onverwacht levendig reliëf — Je onafhankelijkheid weet erop te antwoorden, al maakt zichtbaar resultaat eisen van rust het ritme even ingewikkeld — Let op wat verschuift in een gesprek, taak of persoonlijke keuze — de dag overtuigt in details — Niets hoeft een eindoordeel te worden — Vrijdag geeft het beeld een levendig en stil beslist ritme — De dag bewaart één persoonlijk beeld — vele handen in een levendige keuken.",
+      "love": "Verlangen reageert op een warme, eigenzinnige en natuurlijke aanwezigheid — Rond vindingrijkheid maakt het leven leesbaarder verliest zichtbaar resultaat eisen van rust haar greep wanneer genegenheid speels, teder en onmiskenbaar oprecht mag zijn — Genegenheid verdiept wanneer warmte aanwezigheid wordt zonder mysterie te verliezen.",
+      "work": "Ambitie krijgt rond vindingrijkheid maakt het leven leesbaarder een scherpere omtrek — Je onafhankelijkheid geeft het werk persoonlijkheid — één concrete uitwisseling voorkomt dat zichtbaar resultaat eisen van rust de vaart steelt of het resultaat verduistert — Professionele energie krijgt gezag door volharding, helderheid en één stout idee.",
+      "finance": "Een materiële wens rond vindingrijkheid maakt het leven leesbaarder vertelt meer dan haar prijs — Je onafhankelijkheid onderscheidt echt plezier van de haast die zichtbaar resultaat eisen van rust veroorzaakt en laat morgen comfortabel in de beslissing wonen — Materiële keuzes worden wijzer wanneer plezier mag voortduren.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "pisces",
+      "language": "fr",
+      "general": "Le rêve rencontre son prix, et la scène n’a rien de prosaïque. Talent, désir matériel ou valeur personnelle demande une forme assez concrète pour ne plus dépendre du regard d’autrui. Neptune reçu en Bélier inspire symboliquement l’impulsion ; la Lune dans ce signe rend l’enjeu immédiat. Votre imagination découvre ses appuis. La vigilance concerne l’achat destiné à prouver une transformation. Ce vendredi, la richesse commence peut-être par une décision simple : donner une place réelle à ce qui vous ressemble.",
+      "love": "Le romantisme s’ancre dans une présence qui respecte vos rêves et vos limites. Un désir plus direct vous étonne agréablement. Le lien devient sensuel lorsque la délicatesse cesse de s’excuser d’avoir aussi des besoins.",
+      "work": "Une idée inspirée cherche sa valeur professionnelle, son prix ou son terrain. Votre sensibilité lui donne une identité rare. Elle devient crédible lorsqu’un cadre concret permet aux autres de comprendre ce qu’ils reçoivent.",
+      "finance": "Création, image ou confort éveille une envie très personnelle. Sa résonance compte, sans suffire à fixer le coût. Un choix accordé à vos moyens confirme la valeur intérieure sans la mettre en scène.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "pisces",
+      "language": "en",
+      "general": "A new current runs through imagination claiming tangible value, giving ordinary scenes an unexpectedly vivid edge — Your empathy knows how to answer it, although guarding originality as private land may briefly complicate the rhythm — Notice what changes in one conversation, task or private choice — the day is most persuasive in its details — Nothing needs to be forced into a verdict — Friday gives the image a vivid and quietly decisive rhythm — The day carries one private image — a spark finding an object in darkness.",
+      "love": "Desire responds to a presence that is warm, distinctive and unforced — Around imagination claiming tangible value, guarding originality as private land loses some of its hold when affection is allowed to be playful, tender and unmistakably sincere — Affection deepens when warmth can become presence without losing mystery.",
+      "work": "Ambition finds a sharper outline around imagination claiming tangible value — Your empathy brings personality to the work, while one practical exchange keeps guarding originality as private land from stealing the momentum or obscuring the result — Professional energy gains authority through consistency, clarity and one bold idea.",
+      "finance": "A material wish connected with imagination claiming tangible value reveals more than a price — Your empathy distinguishes genuine pleasure from the urgency created by guarding originality as private land, leaving tomorrow comfortably inside the decision — Material choices look wiser when pleasure is allowed to last.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "pisces",
+      "language": "de",
+      "general": "Ein neuer Strom durchzieht Fantasie beansprucht greifbaren Wert und gibt vertrauten Szenen eine überraschend lebendige Kontur — Ihre Empathie antwortet darauf, obwohl Originalität als Privatland zu bewachen den Rhythmus kurz verkompliziert — Achten Sie auf ein Gespräch, eine Aufgabe oder eine private Wahl — Der Tag überzeugt im Detail — Nichts braucht ein endgültiges Urteil — Der Freitag gibt dem Bild einen lebendigen und ruhig entschiedenen Rhythmus — Ein persönliches Bild begleitet den Tag — ein Funke findet ein Objekt im Dunkeln.",
+      "love": "Begehren antwortet auf eine warme, eigenständige und ungezwungene Präsenz — Rund um Fantasie beansprucht greifbaren Wert verliert Originalität als Privatland zu bewachen an Macht, sobald Zuneigung spielerisch, zärtlich und unverkennbar aufrichtig sein darf — Gefühle vertiefen sich, wenn Wärme Präsenz wird ohne ihr Geheimnis zu verlieren.",
+      "work": "Ehrgeiz bekommt rund um Fantasie beansprucht greifbaren Wert eine schärfere Kontur — Ihre Empathie gibt der Arbeit Persönlichkeit — ein konkreter Austausch verhindert, dass Originalität als Privatland zu bewachen Schwung oder Ergebnis verdeckt — Berufliche Energie gewinnt durch Beständigkeit, Klarheit und eine kühne Idee Autorität.",
+      "finance": "Ein materieller Wunsch rund um Fantasie beansprucht greifbaren Wert verrät mehr als seinen Preis — Ihre Empathie unterscheidet echtes Vergnügen von der Dringlichkeit durch Originalität als Privatland zu bewachen und lässt morgen bequem in der Entscheidung wohnen — Materielle Entscheidungen wirken klüger, wenn Freude dauern darf.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "pisces",
+      "language": "es",
+      "general": "Una corriente nueva atraviesa la imaginación reclama un valor tangible y da a las escenas habituales un relieve inesperadamente vivo — Su empatía sabe responder, aunque proteger la originalidad como territorio privado complique un instante el ritmo — Observe lo que cambia en una conversación, una tarea o una elección íntima — el día convence en los detalles — Nada necesita convertirse en veredicto — El viernes da a la imagen un ritmo vivo y discretamente decisivo — El día guarda una imagen privada — una chispa encuentra un objeto en la oscuridad.",
+      "love": "El deseo responde a una presencia cálida, singular y sin artificio — Alrededor de la imaginación reclama un valor tangible, proteger la originalidad como territorio privado pierde fuerza cuando el afecto puede mostrarse juguetón, tierno e inequívocamente sincero — El afecto se profundiza cuando la calidez se vuelve presencia sin perder misterio.",
+      "work": "La ambición adquiere un contorno más nítido alrededor de la imaginación reclama un valor tangible — Su empatía da personalidad al trabajo, y un intercambio concreto impide que proteger la originalidad como territorio privado robe impulso o esconda el resultado — La energía profesional gana autoridad con constancia, claridad y una idea audaz.",
+      "finance": "Un deseo material ligado a la imaginación reclama un valor tangible cuenta más que su precio — Su empatía distingue el placer verdadero de la urgencia creada por proteger la originalidad como territorio privado y deja el mañana cómodamente dentro de la decisión — Las elecciones materiales son más sabias cuando el placer puede durar.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "pisces",
+      "language": "it",
+      "general": "Una corrente nuova attraversa l’immaginazione rivendica un valore tangibile e dà alle scene abituali un profilo sorprendentemente vivo — La vostra empatia sa rispondere, anche se difendere l’originalità come terra privata complica per un attimo il ritmo — Osservate ciò che cambia in una conversazione, un compito o una scelta privata — la giornata convince nei dettagli — Nulla deve diventare un verdetto — Il venerdì dà all’immagine un ritmo vivo e quietamente deciso — La giornata custodisce un’immagine privata — una scintilla trova un oggetto nel buio.",
+      "love": "Il desiderio risponde a una presenza calda, singolare e spontanea — Intorno a l’immaginazione rivendica un valore tangibile, difendere l’originalità come terra privata perde forza quando l’affetto può mostrarsi giocoso, tenero e inconfondibilmente sincero — L’affetto si approfondisce quando il calore diventa presenza senza perdere mistero.",
+      "work": "L’ambizione acquista un contorno più netto intorno a l’immaginazione rivendica un valore tangibile — La vostra empatia dà personalità al lavoro, mentre uno scambio concreto impedisce a difendere l’originalità come terra privata di rubare slancio o nascondere il risultato — L’energia professionale acquista autorevolezza con costanza, chiarezza e un’idea audace.",
+      "finance": "Un desiderio materiale legato a l’immaginazione rivendica un valore tangibile racconta più del suo prezzo — La vostra empatia distingue il piacere autentico dall’urgenza creata da difendere l’originalità come terra privata e lascia il domani comodamente dentro la scelta — Le scelte materiali diventano più sagge quando il piacere può durare.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "pisces",
+      "language": "pt",
+      "general": "Uma corrente nova atravessa a imaginação reclama valor tangível e dá às cenas habituais um relevo inesperadamente vivo — A sua empatia sabe responder, embora guardar a originalidade como terreno privado complique por instantes o ritmo — Repare no que muda numa conversa, tarefa ou escolha íntima — o dia convence nos pormenores — Nada precisa de virar veredicto — A sexta-feira dá à imagem um ritmo vivo e discretamente decisivo — O dia guarda uma imagem íntima — uma faísca encontra um objeto no escuro.",
+      "love": "O desejo responde a uma presença calorosa, singular e sem artifício — Em torno de a imaginação reclama valor tangível, guardar a originalidade como terreno privado perde força quando o afeto pode ser brincalhão, terno e inequivocamente sincero — O afeto aprofunda-se quando o calor se torna presença sem perder mistério.",
+      "work": "A ambição ganha um contorno mais nítido em torno de a imaginação reclama valor tangível — A sua empatia dá personalidade ao trabalho, e uma troca concreta impede que guardar a originalidade como terreno privado roube impulso ou esconda o resultado — A energia profissional ganha autoridade com constância, clareza e uma ideia audaz.",
+      "finance": "Um desejo material ligado a a imaginação reclama valor tangível diz mais do que o preço — A sua empatia distingue prazer verdadeiro da urgência criada por guardar a originalidade como terreno privado e deixa o amanhã confortavelmente dentro da decisão — As escolhas materiais tornam-se mais sábias quando o prazer pode durar.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "pisces",
+      "language": "ru",
+      "general": "Новый поток проходит через тему «воображение обретает ощутимую ценность» и придаёт привычным сценам неожиданно живой рельеф — Ваша эмпатия умеет ему ответить, хотя защиту оригинальности как частной земли на мгновение усложняет ритм — Заметьте перемену в разговоре, задаче или личном выборе — день убедителен именно в деталях — Ничего не нужно превращать в приговор — Пятница даёт образу живой и тихо решительный ритм — У дня есть личный образ — искра находит предмет в темноте.",
+      "love": "Желание откликается на тёплое, своеобразное и естественное присутствие — В теме «воображение обретает ощутимую ценность» защиту оригинальности как частной земли теряет силу, когда чувство может быть игривым, нежным и безошибочно искренним — Чувство углубляется, когда тепло становится присутствием без утраты тайны.",
+      "work": "В теме «воображение обретает ощутимую ценность» амбиция получает более чёткий контур — Ваша эмпатия придаёт работе характер, а конкретный разговор не позволяет теме «защиту оригинальности как частной земли» отнять импульс или скрыть результат — Рабочая энергия обретает вес благодаря постоянству, ясности и одной смелой идее.",
+      "finance": "Материальное желание вокруг темы «воображение обретает ощутимую ценность» говорит больше своей цены — Ваша эмпатия отличает подлинное удовольствие от срочности, которую создаёт защиту оригинальности как частной земли, и оставляет завтра внутри решения — Материальный выбор мудрее, когда удовольствие может длиться.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-18",
+      "sign": "pisces",
+      "language": "nl",
+      "general": "Een nieuwe stroom loopt door verbeelding eist tastbare waarde op en geeft vertrouwde scènes een onverwacht levendig reliëf — Je empathie weet erop te antwoorden, al maakt originaliteit bewaken als privégrond het ritme even ingewikkeld — Let op wat verschuift in een gesprek, taak of persoonlijke keuze — de dag overtuigt in details — Niets hoeft een eindoordeel te worden — Vrijdag geeft het beeld een levendig en stil beslist ritme — De dag bewaart één persoonlijk beeld — een vonk vindt een voorwerp in het donker.",
+      "love": "Verlangen reageert op een warme, eigenzinnige en natuurlijke aanwezigheid — Rond verbeelding eist tastbare waarde op verliest originaliteit bewaken als privégrond haar greep wanneer genegenheid speels, teder en onmiskenbaar oprecht mag zijn — Genegenheid verdiept wanneer warmte aanwezigheid wordt zonder mysterie te verliezen.",
+      "work": "Ambitie krijgt rond verbeelding eist tastbare waarde op een scherpere omtrek — Je empathie geeft het werk persoonlijkheid — één concrete uitwisseling voorkomt dat originaliteit bewaken als privégrond de vaart steelt of het resultaat verduistert — Professionele energie krijgt gezag door volharding, helderheid en één stout idee.",
+      "finance": "Een materiële wens rond verbeelding eist tastbare waarde op vertelt meer dan haar prijs — Je empathie onderscheidt echt plezier van de haast die originaliteit bewaken als privégrond veroorzaakt en laat morgen comfortabel in de beslissing wonen — Materiële keuzes worden wijzer wanneer plezier mag voortduren.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    }
+  ]
+}
