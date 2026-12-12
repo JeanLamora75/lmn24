@@ -1,0 +1,1049 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-12T01:37:44.115923+01:00",
+  "timezone": "Europe/Paris",
+  "astronomy": {
+    "validationStatus": "PARTIAL",
+    "source": "CosmyDay",
+    "sourceUrl": "https://api.cosmyday.com/",
+    "attribution": "Données astronomiques : CosmyDay — https://cosmyday.com (utilisation avec attribution requise).",
+    "requestedDateTime": "2026-12-20T12:00:00+01:00",
+    "requestedTimezone": "Europe/Paris",
+    "requestedUtc": "2026-12-20T11:00:00+00:00",
+    "calculationParameters": {
+      "year": 2026,
+      "month": 12,
+      "day": 20,
+      "hour": 12,
+      "minute": 0,
+      "lat": 48.8566,
+      "lon": 2.3522
+    },
+    "confirmedParameters": [
+      "Paramètres effectivement envoyés : date 2026-12-20, heure locale 12:00, latitude 48.8566, longitude 2.3522",
+      "Documentation fournisseur : /natal interprète l’heure comme locale aux coordonnées et résout le fuseau",
+      "Documentation méthodologique fournisseur : astrologie occidentale tropicale et calcul Swiss Ephemeris",
+      "Réponse identifiable reçue avec positions, signes, longitudes, vitesses et rétrogradations"
+    ],
+    "unconfirmedParameters": [
+      "Horodatage effectif absent de la réponse",
+      "Référentiel géocentrique non déclaré explicitement dans la réponse",
+      "Positions non comparées à une seconde éphéméride indépendante"
+    ],
+    "responseConfirmedDateTime": null,
+    "validationNotes": "La requête a été envoyée pour 12:00 heure locale de Paris, correspondant explicitement à 11:00 UTC le 20 décembre 2026. La documentation établit la convention horaire locale et la méthodologie tropicale. La réponse ne répète pas l’instant calculé ni le référentiel géocentrique; sans vérification indépendante des positions, le niveau reste PARTIAL. Les aspects LMN24 sont recalculés arithmétiquement avec les orbes V4.1; cette cohérence ne constitue pas une validation indépendante.",
+    "editorialMode": "astronomical",
+    "referenceVersion": "LMN24 technical V4.1",
+    "editorialVersion": "LMN24 V5 — Horoscope Premium",
+    "validationChecks": {
+      "providerResponseRetrieved": true,
+      "requiredBodiesPresent": true,
+      "longitudeRangesChecked": true,
+      "signIndexConsistencyChecked": true,
+      "retrogradeSpeedConsistencyChecked": true,
+      "aspectArithmeticChecked": true,
+      "independentEphemerisVerification": false
+    },
+    "interpretationRules": {
+      "zodiac": "Western tropical, confirmed by provider methodology documentation",
+      "coordinatePreference": "Geocentric preferred; not explicitly confirmed in response",
+      "solarMethod": "Whole-sign solar sectors used as a documented symbolic editorial method, without individual natal claim",
+      "majorAspects": {
+        "conjunction": {
+          "angle": 0,
+          "orb": 8
+        },
+        "sextile": {
+          "angle": 60,
+          "orb": 4
+        },
+        "square": {
+          "angle": 90,
+          "orb": 6
+        },
+        "trine": {
+          "angle": 120,
+          "orb": 6
+        },
+        "opposition": {
+          "angle": 180,
+          "orb": 8
+        }
+      }
+    },
+    "languageVariants": {
+      "en": "en-GB",
+      "pt": "pt-PT"
+    },
+    "historyNotes": "Quatorze journées précédentes, du 6 au 19 décembre 2026, consultées pour les thèmes, structures, ouvertures, chutes et répétitions.",
+    "ephemerisPath": "data/astrology/ephemeris/astrology-2026-12-20.json",
+    "editorialReview": {
+      "reference": "LMN24 V5 — Horoscope Premium",
+      "frenchPassCompleted": true,
+      "internationalPassCompleted": true,
+      "assessment": "Appréciation éditoriale subjective; contrôles techniques séparés."
+    }
+  },
+  "horoscopes": [
+    {
+      "date": "2026-12-20",
+      "sign": "aries",
+      "language": "fr",
+      "general": "L’élan cherche aujourd’hui une prise solide. Une idée, une décision ou une envie récente gagne en crédibilité lorsqu’elle rencontre un calendrier, une matière, un geste répété. La Lune reçue en Taureau apaise symboliquement le tempo, tandis que Mars en Vierge rappelle le goût du travail bien fait. Votre courage ne disparaît pas ; il apprend à durer. La vigilance concerne l’ennui devant les progrès discrets. Ce dimanche, la conquête la plus élégante tient peut-être dans ce qui résiste au lendemain.",
+      "love": "Le désir ralentit juste assez pour devenir sensuel. Une présence constante vous intrigue davantage qu’un jeu trop rapide. La tendresse se construit dans un détail concret, un contact ou une attention qui n’a rien à prouver.",
+      "work": "Une initiative prend de la valeur grâce à une exécution régulière. Votre énergie ouvre le passage, mais la qualité retient l’adhésion. Le projet avance lorsque l’audace accepte un rythme soutenable et des résultats visibles.",
+      "finance": "Une envie immédiate rencontre la question de la durée. Le bel objet attire, son usage décide. Une dépense choisie pour accompagner longtemps votre quotidien possède davantage d’éclat qu’un plaisir brillant mais vite oublié.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "aries",
+      "language": "en",
+      "general": "Courage building something that lasts gives the day a rich, grounded texture — In one ordinary scene, your courage discovers that lasting movement can be quiet as well as bold — The possible snag is promising before the road appears, which may make a simple choice feel heavier than it is — Let the senses contribute — pace, comfort and practical detail carry useful information — Nothing here asks for spectacle — Sunday gives it a calm, sensuous and enduring rhythm — One tactile image remains — a station at dawn.",
+      "love": "Warmth gathers around courage building something that lasts with an ease that needs no performance — Your courage gives affection character, while promising before the road appears fades when attraction is allowed to become steady, sensual presence — Tenderness deepens when attraction is allowed to settle into genuine presence.",
+      "work": "At work, courage building something that lasts becomes convincing through substance — Your courage shapes the proposal, and practical evidence prevents promising before the road appears from distracting the room from its durable value — At work, tangible proof gives an ambitious idea the weight it deserves.",
+      "finance": "A material question linked to courage building something that lasts reveals the difference between price and worth — Your courage favours lasting use, especially when promising before the road appears tries to make appetite sound urgent — A durable material choice outlasts the brief excitement of impulse.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "aries",
+      "language": "de",
+      "general": "Mut baut etwas dauerhaftes gibt dem Tag eine reiche geerdete Textur — In einer alltäglichen Szene entdeckt Ihre Mut, dass dauerhafte Bewegung leise und zugleich kühn sein kann — Der mögliche Haken ist zu versprechen, bevor der Weg erscheint — dadurch wirkt eine einfache Wahl schwerer als nötig — Lassen Sie die Sinne mitentscheiden — Tempo, Komfort und praktische Details liefern wertvolle Hinweise — Nichts verlangt Spektakel — Der Sonntag gibt ihm einen ruhigen sinnlichen und dauerhaften Rhythmus — Ein greifbares Bild bleibt — ein Bahnhof im Morgengrauen.",
+      "love": "Wärme sammelt sich mühelos rund um Mut baut etwas Dauerhaftes — Ihre Mut gibt der Zuneigung Charakter — zu versprechen, bevor der Weg erscheint verblasst, sobald Anziehung zu beständiger sinnlicher Präsenz werden darf — Zärtlichkeit vertieft sich wenn Anziehung zu echter Gegenwart werden darf.",
+      "work": "Im Beruf überzeugt Mut baut etwas Dauerhaftes durch Substanz — Ihre Mut formt den Vorschlag, und praktische Belege verhindern, dass zu versprechen, bevor der Weg erscheint vom dauerhaften Wert ablenkt — Im Beruf gibt greifbarer Beleg einer ehrgeizigen Idee das nötige Gewicht.",
+      "finance": "Eine materielle Frage rund um Mut baut etwas Dauerhaftes zeigt den Unterschied zwischen Preis und Wert — Ihre Mut bevorzugt dauerhaften Nutzen, besonders wenn zu versprechen, bevor der Weg erscheint den Appetit dringend erscheinen lässt — Eine beständige materielle Wahl überdauert den kurzen Reiz des Impulses.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "aries",
+      "language": "es",
+      "general": "El valor construye algo duradero da al día una textura rica y arraigada — En una escena cotidiana, su valor descubre que un movimiento duradero puede ser silencioso y audaz — El posible tropiezo es prometer antes de ver el camino, que vuelve pesada una elección sencilla — Los sentidos aportan información — ritmo, comodidad y detalle práctico cuentan — Nada exige espectáculo — El domingo le da un ritmo sereno, sensual y duradero — Queda una imagen tangible — una estación al amanecer.",
+      "love": "La calidez se reúne alrededor de el valor construye algo duradero sin esfuerzo ni puesta en escena — Su valor da carácter al afecto — prometer antes de ver el camino se disipa cuando la atracción puede convertirse en presencia sensual y constante — La ternura crece cuando la atracción puede asentarse en una presencia auténtica.",
+      "work": "En el trabajo, el valor construye algo duradero convence mediante la sustancia — Su valor da forma a la propuesta, y una prueba práctica evita que prometer antes de ver el camino distraiga de su valor duradero — En el trabajo una prueba tangible da a una idea ambiciosa el peso merecido.",
+      "finance": "Una cuestión material ligada a el valor construye algo duradero muestra la diferencia entre precio y valor — Su valor prefiere el uso duradero, especialmente cuando prometer antes de ver el camino intenta convertir el apetito en urgencia — Una elección material duradera sobrevive al breve brillo del impulso.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "aries",
+      "language": "it",
+      "general": "Il coraggio costruisce qualcosa che dura dà alla giornata una consistenza ricca e concreta — In una scena quotidiana, la vostra coraggio scopre che un movimento durevole può essere quieto e audace — Il possibile ostacolo è promettere prima che appaia la strada, che rende pesante una scelta semplice — I sensi offrono informazioni — ritmo, comodità e dettagli pratici contano — Nulla chiede spettacolo — La domenica gli dà un ritmo sereno, sensuale e durevole — Resta un’immagine concreta — una stazione all’alba.",
+      "love": "Il calore si raccoglie intorno a il coraggio costruisce qualcosa che dura senza sforzo né scena — La vostra coraggio dà carattere all’affetto — promettere prima che appaia la strada sfuma quando l’attrazione può diventare presenza sensuale e costante — La tenerezza cresce quando l’attrazione può posarsi in una presenza autentica.",
+      "work": "Nel lavoro, il coraggio costruisce qualcosa che dura convince attraverso la sostanza — La vostra coraggio modella la proposta, e una prova pratica impedisce a promettere prima che appaia la strada di nascondere il suo valore durevole — Nel lavoro una prova tangibile dà a un’idea ambiziosa il peso che merita.",
+      "finance": "Una questione materiale legata a il coraggio costruisce qualcosa che dura mostra la differenza tra prezzo e valore — La vostra coraggio preferisce l’uso duraturo, soprattutto quando promettere prima che appaia la strada prova a trasformare l’appetito in urgenza — Una scelta materiale durevole supera il breve fascino dell’impulso.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "aries",
+      "language": "pt",
+      "general": "A coragem constrói algo duradouro dá ao dia uma textura rica e concreta — Numa cena quotidiana, a sua coragem descobre que um movimento duradouro pode ser sereno e audaz — O possível obstáculo é prometer antes de surgir o caminho, que torna pesada uma escolha simples — Os sentidos trazem informação — ritmo, conforto e pormenor prático contam — Nada exige espetáculo — O domingo dá-lhe um ritmo sereno, sensual e duradouro — Fica uma imagem tangível — uma estação ao amanhecer.",
+      "love": "O calor reúne-se em torno de a coragem constrói algo duradouro sem esforço nem encenação — A sua coragem dá caráter ao afeto — prometer antes de surgir o caminho desvanece quando a atração pode tornar-se presença sensual e constante — A ternura aprofunda-se quando a atração assenta numa presença autêntica.",
+      "work": "No trabalho, a coragem constrói algo duradouro convence pela substância — A sua coragem molda a proposta, e uma prova prática impede que prometer antes de surgir o caminho esconda o seu valor duradouro — No trabalho uma prova tangível dá a uma ideia ambiciosa o peso merecido.",
+      "finance": "Uma questão material ligada a a coragem constrói algo duradouro mostra a diferença entre preço e valor — A sua coragem prefere uso duradouro, sobretudo quando prometer antes de surgir o caminho tenta transformar apetite em urgência — Uma escolha material duradoura supera o brilho breve do impulso.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "aries",
+      "language": "ru",
+      "general": "Смелость строит нечто долговечное придаёт дню насыщенную и устойчивую фактуру — В обычной сцене ваша смелость обнаруживает, что прочное движение бывает тихим и смелым — Возможная помеха — обещание до появления дороги — из-за неё простой выбор кажется тяжёлым — Чувства тоже дают информацию — темп, комфорт и практические детали важны — Здесь не нужен спектакль — Воскресенье задаёт ему спокойный чувственный и прочный ритм — Остаётся один ощутимый образ — вокзал на рассвете.",
+      "love": "Тепло без усилий собирается вокруг темы «смелость строит нечто долговечное» — Ваша смелость придаёт чувству характер — обещание до появления дороги отступает, когда влечение становится устойчивым чувственным присутствием — Нежность углубляется когда влечение становится подлинным присутствием.",
+      "work": "В работе тема «смелость строит нечто долговечное» убеждает содержанием — Ваша смелость формирует предложение, а практические доказательства не позволяют теме «обещание до появления дороги» скрыть его прочную ценность — В работе осязаемое доказательство придаёт смелой идее заслуженный вес.",
+      "finance": "Материальный вопрос вокруг темы «смелость строит нечто долговечное» показывает разницу цены и ценности — Ваша смелость выбирает долгую пользу, особенно когда обещание до появления дороги пытается выдать желание за срочность — Прочный материальный выбор переживает краткий блеск импульса.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "aries",
+      "language": "nl",
+      "general": "Moed bouwt iets blijvends geeft de dag een rijke, geaarde textuur — In een gewone scène ontdekt je moed dat blijvende beweging stil én gedurfd kan zijn — De mogelijke hindernis is beloven vóór de weg verschijnt, waardoor een eenvoudige keuze zwaarder lijkt — De zintuigen leveren informatie — tempo, comfort en praktisch detail tellen — Niets vraagt om vertoon — Zondag geeft het een kalm, zinnelijk en duurzaam ritme — Eén tastbaar beeld blijft — een station bij dageraad.",
+      "love": "Warmte verzamelt zich moeiteloos rond moed bouwt iets blijvends — Je moed geeft genegenheid karakter — beloven vóór de weg verschijnt vervaagt wanneer aantrekking een standvastige, zinnelijke aanwezigheid mag worden — Tederheid verdiept wanneer aantrekking in echte aanwezigheid mag landen.",
+      "work": "Op het werk overtuigt moed bouwt iets blijvends door inhoud — Je moed vormt het voorstel, en praktisch bewijs voorkomt dat beloven vóór de weg verschijnt de blijvende waarde aan het zicht onttrekt — Op het werk geeft tastbaar bewijs een ambitieus idee het verdiende gewicht.",
+      "finance": "Een materiële vraag rond moed bouwt iets blijvends toont het verschil tussen prijs en waarde — Je moed kiest voor duurzaam gebruik, vooral wanneer beloven vóór de weg verschijnt trek als urgentie probeert te verkopen — Een duurzame materiële keuze overleeft de korte glans van een impuls.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "taurus",
+      "language": "fr",
+      "general": "Quelque chose se remet exactement à sa place, non par miracle, mais par accord profond avec votre rythme. Corps, apparence ou décision personnelle retrouve une évidence que les urgences avaient brouillée. La Lune reçue dans votre signe donne symboliquement du relief aux sensations. Votre stabilité devient présence, presque magnétique. La vigilance serait de confondre bien-être et refus du mouvement. Ce dimanche, vous n’avez pas besoin d’aller vite : il suffit que chaque pas porte votre poids avec grâce.",
+      "love": "La sensualité occupe la scène sans grand discours. Vous goûtez les présences fiables, les silences chaleureux et les gestes qui savent attendre. Le lien s’intensifie lorsqu’un plaisir simple devient un langage partagé.",
+      "work": "Votre constance attire l’attention sur un savoir-faire que l’on croyait acquis. Une responsabilité peut prendre une couleur plus personnelle. La reconnaissance grandit lorsque vous assumez votre méthode sans la transformer en règle universelle.",
+      "finance": "Qualité, confort et sécurité composent un trio séduisant. Le budget apprécie vos choix durables, mais le prestige discret peut aussi coûter cher. La vraie valeur se révèle dans l’usage répété, jamais dans l’étiquette.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "taurus",
+      "language": "en",
+      "general": "Steadiness becoming magnetic presence gives the day a rich, grounded texture — In one ordinary scene, your practical steadiness discovers that lasting movement can be quiet as well as bold — The possible snag is demanding visible output from retreat, which may make a simple choice feel heavier than it is — Let the senses contribute — pace, comfort and practical detail carry useful information — Nothing here asks for spectacle — Sunday gives it a calm, sensuous and enduring rhythm — One tactile image remains — a hidden engraving plate.",
+      "love": "Warmth gathers around steadiness becoming magnetic presence with an ease that needs no performance — Your practical steadiness gives affection character, while demanding visible output from retreat fades when attraction is allowed to become steady, sensual presence — Tenderness deepens when attraction is allowed to settle into genuine presence.",
+      "work": "At work, steadiness becoming magnetic presence becomes convincing through substance — Your practical steadiness shapes the proposal, and practical evidence prevents demanding visible output from retreat from distracting the room from its durable value — At work, tangible proof gives an ambitious idea the weight it deserves.",
+      "finance": "A material question linked to steadiness becoming magnetic presence reveals the difference between price and worth — Your practical steadiness favours lasting use, especially when demanding visible output from retreat tries to make appetite sound urgent — A durable material choice outlasts the brief excitement of impulse.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "taurus",
+      "language": "de",
+      "general": "Beständigkeit wird zu magnetischer präsenz gibt dem Tag eine reiche geerdete Textur — In einer alltäglichen Szene entdeckt Ihre praktische Beständigkeit, dass dauerhafte Bewegung leise und zugleich kühn sein kann — Der mögliche Haken ist sichtbaren Ertrag vom Rückzug zu verlangen — dadurch wirkt eine einfache Wahl schwerer als nötig — Lassen Sie die Sinne mitentscheiden — Tempo, Komfort und praktische Details liefern wertvolle Hinweise — Nichts verlangt Spektakel — Der Sonntag gibt ihm einen ruhigen sinnlichen und dauerhaften Rhythmus — Ein greifbares Bild bleibt — eine verborgene Druckplatte.",
+      "love": "Wärme sammelt sich mühelos rund um Beständigkeit wird zu magnetischer Präsenz — Ihre praktische Beständigkeit gibt der Zuneigung Charakter — sichtbaren Ertrag vom Rückzug zu verlangen verblasst, sobald Anziehung zu beständiger sinnlicher Präsenz werden darf — Zärtlichkeit vertieft sich wenn Anziehung zu echter Gegenwart werden darf.",
+      "work": "Im Beruf überzeugt Beständigkeit wird zu magnetischer Präsenz durch Substanz — Ihre praktische Beständigkeit formt den Vorschlag, und praktische Belege verhindern, dass sichtbaren Ertrag vom Rückzug zu verlangen vom dauerhaften Wert ablenkt — Im Beruf gibt greifbarer Beleg einer ehrgeizigen Idee das nötige Gewicht.",
+      "finance": "Eine materielle Frage rund um Beständigkeit wird zu magnetischer Präsenz zeigt den Unterschied zwischen Preis und Wert — Ihre praktische Beständigkeit bevorzugt dauerhaften Nutzen, besonders wenn sichtbaren Ertrag vom Rückzug zu verlangen den Appetit dringend erscheinen lässt — Eine beständige materielle Wahl überdauert den kurzen Reiz des Impulses.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "taurus",
+      "language": "es",
+      "general": "La estabilidad se vuelve presencia magnética da al día una textura rica y arraigada — En una escena cotidiana, su estabilidad práctica descubre que un movimiento duradero puede ser silencioso y audaz — El posible tropiezo es exigir resultados visibles al retiro, que vuelve pesada una elección sencilla — Los sentidos aportan información — ritmo, comodidad y detalle práctico cuentan — Nada exige espectáculo — El domingo le da un ritmo sereno, sensual y duradero — Queda una imagen tangible — una plancha de grabado oculta.",
+      "love": "La calidez se reúne alrededor de la estabilidad se vuelve presencia magnética sin esfuerzo ni puesta en escena — Su estabilidad práctica da carácter al afecto — exigir resultados visibles al retiro se disipa cuando la atracción puede convertirse en presencia sensual y constante — La ternura crece cuando la atracción puede asentarse en una presencia auténtica.",
+      "work": "En el trabajo, la estabilidad se vuelve presencia magnética convence mediante la sustancia — Su estabilidad práctica da forma a la propuesta, y una prueba práctica evita que exigir resultados visibles al retiro distraiga de su valor duradero — En el trabajo una prueba tangible da a una idea ambiciosa el peso merecido.",
+      "finance": "Una cuestión material ligada a la estabilidad se vuelve presencia magnética muestra la diferencia entre precio y valor — Su estabilidad práctica prefiere el uso duradero, especialmente cuando exigir resultados visibles al retiro intenta convertir el apetito en urgencia — Una elección material duradera sobrevive al breve brillo del impulso.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "taurus",
+      "language": "it",
+      "general": "La stabilità diventa presenza magnetica dà alla giornata una consistenza ricca e concreta — In una scena quotidiana, la vostra stabilità concreta scopre che un movimento durevole può essere quieto e audace — Il possibile ostacolo è esigere risultati visibili dal ritiro, che rende pesante una scelta semplice — I sensi offrono informazioni — ritmo, comodità e dettagli pratici contano — Nulla chiede spettacolo — La domenica gli dà un ritmo sereno, sensuale e durevole — Resta un’immagine concreta — una lastra incisa nascosta.",
+      "love": "Il calore si raccoglie intorno a la stabilità diventa presenza magnetica senza sforzo né scena — La vostra stabilità concreta dà carattere all’affetto — esigere risultati visibili dal ritiro sfuma quando l’attrazione può diventare presenza sensuale e costante — La tenerezza cresce quando l’attrazione può posarsi in una presenza autentica.",
+      "work": "Nel lavoro, la stabilità diventa presenza magnetica convince attraverso la sostanza — La vostra stabilità concreta modella la proposta, e una prova pratica impedisce a esigere risultati visibili dal ritiro di nascondere il suo valore durevole — Nel lavoro una prova tangibile dà a un’idea ambiziosa il peso che merita.",
+      "finance": "Una questione materiale legata a la stabilità diventa presenza magnetica mostra la differenza tra prezzo e valore — La vostra stabilità concreta preferisce l’uso duraturo, soprattutto quando esigere risultati visibili dal ritiro prova a trasformare l’appetito in urgenza — Una scelta materiale durevole supera il breve fascino dell’impulso.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "taurus",
+      "language": "pt",
+      "general": "A estabilidade torna-se presença magnética dá ao dia uma textura rica e concreta — Numa cena quotidiana, a sua estabilidade prática descobre que um movimento duradouro pode ser sereno e audaz — O possível obstáculo é exigir resultados visíveis do retiro, que torna pesada uma escolha simples — Os sentidos trazem informação — ritmo, conforto e pormenor prático contam — Nada exige espetáculo — O domingo dá-lhe um ritmo sereno, sensual e duradouro — Fica uma imagem tangível — uma chapa de gravura escondida.",
+      "love": "O calor reúne-se em torno de a estabilidade torna-se presença magnética sem esforço nem encenação — A sua estabilidade prática dá caráter ao afeto — exigir resultados visíveis do retiro desvanece quando a atração pode tornar-se presença sensual e constante — A ternura aprofunda-se quando a atração assenta numa presença autêntica.",
+      "work": "No trabalho, a estabilidade torna-se presença magnética convence pela substância — A sua estabilidade prática molda a proposta, e uma prova prática impede que exigir resultados visíveis do retiro esconda o seu valor duradouro — No trabalho uma prova tangível dá a uma ideia ambiciosa o peso merecido.",
+      "finance": "Uma questão material ligada a a estabilidade torna-se presença magnética mostra a diferença entre preço e valor — A sua estabilidade prática prefere uso duradouro, sobretudo quando exigir resultados visíveis do retiro tenta transformar apetite em urgência — Uma escolha material duradoura supera o brilho breve do impulso.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "taurus",
+      "language": "ru",
+      "general": "Устойчивость становится магнетическим присутствием придаёт дню насыщенную и устойчивую фактуру — В обычной сцене ваша практическая устойчивость обнаруживает, что прочное движение бывает тихим и смелым — Возможная помеха — требование видимого результата от отдыха — из-за неё простой выбор кажется тяжёлым — Чувства тоже дают информацию — темп, комфорт и практические детали важны — Здесь не нужен спектакль — Воскресенье задаёт ему спокойный чувственный и прочный ритм — Остаётся один ощутимый образ — скрытая гравировальная пластина.",
+      "love": "Тепло без усилий собирается вокруг темы «устойчивость становится магнетическим присутствием» — Ваша практическая устойчивость придаёт чувству характер — требование видимого результата от отдыха отступает, когда влечение становится устойчивым чувственным присутствием — Нежность углубляется когда влечение становится подлинным присутствием.",
+      "work": "В работе тема «устойчивость становится магнетическим присутствием» убеждает содержанием — Ваша практическая устойчивость формирует предложение, а практические доказательства не позволяют теме «требование видимого результата от отдыха» скрыть его прочную ценность — В работе осязаемое доказательство придаёт смелой идее заслуженный вес.",
+      "finance": "Материальный вопрос вокруг темы «устойчивость становится магнетическим присутствием» показывает разницу цены и ценности — Ваша практическая устойчивость выбирает долгую пользу, особенно когда требование видимого результата от отдыха пытается выдать желание за срочность — Прочный материальный выбор переживает краткий блеск импульса.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "taurus",
+      "language": "nl",
+      "general": "Standvastigheid wordt magnetische aanwezigheid geeft de dag een rijke, geaarde textuur — In een gewone scène ontdekt je praktische standvastigheid dat blijvende beweging stil én gedurfd kan zijn — De mogelijke hindernis is zichtbaar resultaat eisen van rust, waardoor een eenvoudige keuze zwaarder lijkt — De zintuigen leveren informatie — tempo, comfort en praktisch detail tellen — Niets vraagt om vertoon — Zondag geeft het een kalm, zinnelijk en duurzaam ritme — Eén tastbaar beeld blijft — een verborgen etsplaat.",
+      "love": "Warmte verzamelt zich moeiteloos rond standvastigheid wordt magnetische aanwezigheid — Je praktische standvastigheid geeft genegenheid karakter — zichtbaar resultaat eisen van rust vervaagt wanneer aantrekking een standvastige, zinnelijke aanwezigheid mag worden — Tederheid verdiept wanneer aantrekking in echte aanwezigheid mag landen.",
+      "work": "Op het werk overtuigt standvastigheid wordt magnetische aanwezigheid door inhoud — Je praktische standvastigheid vormt het voorstel, en praktisch bewijs voorkomt dat zichtbaar resultaat eisen van rust de blijvende waarde aan het zicht onttrekt — Op het werk geeft tastbaar bewijs een ambitieus idee het verdiende gewicht.",
+      "finance": "Een materiële vraag rond standvastigheid wordt magnetische aanwezigheid toont het verschil tussen prijs en waarde — Je praktische standvastigheid kiest voor duurzaam gebruik, vooral wanneer zichtbaar resultaat eisen van rust trek als urgentie probeert te verkopen — Een duurzame materiële keuze overleeft de korte glans van een impuls.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "gemini",
+      "language": "fr",
+      "general": "Le silence devient un interlocuteur inattendu. Derrière les conversations, les messages et les idées qui circulent, une intuition plus lente cherche à relier ce qui semblait dispersé. Mercure reçu en Sagittaire élargit symboliquement le récit ; la Lune en Taureau lui donne une assise. Votre curiosité sait ouvrir les fenêtres. La vigilance consiste à remplir chaque pause par une nouvelle hypothèse. Ce dimanche, une pensée mûrit mieux lorsqu’elle reste quelques instants hors du bruit, comme une encre qui prend.",
+      "love": "Une émotion discrète se glisse entre deux plaisanteries. Vous n’avez pas besoin de la définir pour l’apprécier. La complicité gagne en douceur lorsqu’une conversation accepte enfin une respiration, un regard ou une présence silencieuse.",
+      "work": "Une idée en coulisse demande moins de commentaires et davantage de préparation. Votre agilité repère les connexions utiles. Le projet se précise lorsqu’un document, un prototype ou une recherche donne une forme au pressentiment.",
+      "finance": "Une petite dépense secrète ou consolatrice attire votre curiosité. Son charme vient peut-être de sa discrétion. Une pause suffit à distinguer le plaisir véritable de l’achat destiné à meubler un moment vide.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "gemini",
+      "language": "en",
+      "general": "Curiosity letting silence gather meaning gives the day a rich, grounded texture — In one ordinary scene, your curiosity discovers that lasting movement can be quiet as well as bold — The possible snag is guarding originality as private land, which may make a simple choice feel heavier than it is — Let the senses contribute — pace, comfort and practical detail carry useful information — Nothing here asks for spectacle — Sunday gives it a calm, sensuous and enduring rhythm — One tactile image remains — an open-windowed laboratory.",
+      "love": "Warmth gathers around curiosity letting silence gather meaning with an ease that needs no performance — Your curiosity gives affection character, while guarding originality as private land fades when attraction is allowed to become steady, sensual presence — Tenderness deepens when attraction is allowed to settle into genuine presence.",
+      "work": "At work, curiosity letting silence gather meaning becomes convincing through substance — Your curiosity shapes the proposal, and practical evidence prevents guarding originality as private land from distracting the room from its durable value — At work, tangible proof gives an ambitious idea the weight it deserves.",
+      "finance": "A material question linked to curiosity letting silence gather meaning reveals the difference between price and worth — Your curiosity favours lasting use, especially when guarding originality as private land tries to make appetite sound urgent — A durable material choice outlasts the brief excitement of impulse.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "gemini",
+      "language": "de",
+      "general": "Neugier lässt stille bedeutung sammeln gibt dem Tag eine reiche geerdete Textur — In einer alltäglichen Szene entdeckt Ihre Neugier, dass dauerhafte Bewegung leise und zugleich kühn sein kann — Der mögliche Haken ist Originalität als Privatland zu bewachen — dadurch wirkt eine einfache Wahl schwerer als nötig — Lassen Sie die Sinne mitentscheiden — Tempo, Komfort und praktische Details liefern wertvolle Hinweise — Nichts verlangt Spektakel — Der Sonntag gibt ihm einen ruhigen sinnlichen und dauerhaften Rhythmus — Ein greifbares Bild bleibt — ein Labor mit offenen Fenstern.",
+      "love": "Wärme sammelt sich mühelos rund um Neugier lässt Stille Bedeutung sammeln — Ihre Neugier gibt der Zuneigung Charakter — Originalität als Privatland zu bewachen verblasst, sobald Anziehung zu beständiger sinnlicher Präsenz werden darf — Zärtlichkeit vertieft sich wenn Anziehung zu echter Gegenwart werden darf.",
+      "work": "Im Beruf überzeugt Neugier lässt Stille Bedeutung sammeln durch Substanz — Ihre Neugier formt den Vorschlag, und praktische Belege verhindern, dass Originalität als Privatland zu bewachen vom dauerhaften Wert ablenkt — Im Beruf gibt greifbarer Beleg einer ehrgeizigen Idee das nötige Gewicht.",
+      "finance": "Eine materielle Frage rund um Neugier lässt Stille Bedeutung sammeln zeigt den Unterschied zwischen Preis und Wert — Ihre Neugier bevorzugt dauerhaften Nutzen, besonders wenn Originalität als Privatland zu bewachen den Appetit dringend erscheinen lässt — Eine beständige materielle Wahl überdauert den kurzen Reiz des Impulses.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "gemini",
+      "language": "es",
+      "general": "La curiosidad deja que el silencio reúna sentido da al día una textura rica y arraigada — En una escena cotidiana, su curiosidad descubre que un movimiento duradero puede ser silencioso y audaz — El posible tropiezo es proteger la originalidad como territorio privado, que vuelve pesada una elección sencilla — Los sentidos aportan información — ritmo, comodidad y detalle práctico cuentan — Nada exige espectáculo — El domingo le da un ritmo sereno, sensual y duradero — Queda una imagen tangible — un laboratorio con ventanas abiertas.",
+      "love": "La calidez se reúne alrededor de la curiosidad deja que el silencio reúna sentido sin esfuerzo ni puesta en escena — Su curiosidad da carácter al afecto — proteger la originalidad como territorio privado se disipa cuando la atracción puede convertirse en presencia sensual y constante — La ternura crece cuando la atracción puede asentarse en una presencia auténtica.",
+      "work": "En el trabajo, la curiosidad deja que el silencio reúna sentido convence mediante la sustancia — Su curiosidad da forma a la propuesta, y una prueba práctica evita que proteger la originalidad como territorio privado distraiga de su valor duradero — En el trabajo una prueba tangible da a una idea ambiciosa el peso merecido.",
+      "finance": "Una cuestión material ligada a la curiosidad deja que el silencio reúna sentido muestra la diferencia entre precio y valor — Su curiosidad prefiere el uso duradero, especialmente cuando proteger la originalidad como territorio privado intenta convertir el apetito en urgencia — Una elección material duradera sobrevive al breve brillo del impulso.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "gemini",
+      "language": "it",
+      "general": "La curiosità lascia al silenzio raccogliere senso dà alla giornata una consistenza ricca e concreta — In una scena quotidiana, la vostra curiosità scopre che un movimento durevole può essere quieto e audace — Il possibile ostacolo è difendere l’originalità come terra privata, che rende pesante una scelta semplice — I sensi offrono informazioni — ritmo, comodità e dettagli pratici contano — Nulla chiede spettacolo — La domenica gli dà un ritmo sereno, sensuale e durevole — Resta un’immagine concreta — un laboratorio dalle finestre aperte.",
+      "love": "Il calore si raccoglie intorno a la curiosità lascia al silenzio raccogliere senso senza sforzo né scena — La vostra curiosità dà carattere all’affetto — difendere l’originalità come terra privata sfuma quando l’attrazione può diventare presenza sensuale e costante — La tenerezza cresce quando l’attrazione può posarsi in una presenza autentica.",
+      "work": "Nel lavoro, la curiosità lascia al silenzio raccogliere senso convince attraverso la sostanza — La vostra curiosità modella la proposta, e una prova pratica impedisce a difendere l’originalità come terra privata di nascondere il suo valore durevole — Nel lavoro una prova tangibile dà a un’idea ambiziosa il peso che merita.",
+      "finance": "Una questione materiale legata a la curiosità lascia al silenzio raccogliere senso mostra la differenza tra prezzo e valore — La vostra curiosità preferisce l’uso duraturo, soprattutto quando difendere l’originalità come terra privata prova a trasformare l’appetito in urgenza — Una scelta materiale durevole supera il breve fascino dell’impulso.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "gemini",
+      "language": "pt",
+      "general": "A curiosidade deixa o silêncio reunir sentido dá ao dia uma textura rica e concreta — Numa cena quotidiana, a sua curiosidade descobre que um movimento duradouro pode ser sereno e audaz — O possível obstáculo é guardar a originalidade como terreno privado, que torna pesada uma escolha simples — Os sentidos trazem informação — ritmo, conforto e pormenor prático contam — Nada exige espetáculo — O domingo dá-lhe um ritmo sereno, sensual e duradouro — Fica uma imagem tangível — um laboratório de janelas abertas.",
+      "love": "O calor reúne-se em torno de a curiosidade deixa o silêncio reunir sentido sem esforço nem encenação — A sua curiosidade dá caráter ao afeto — guardar a originalidade como terreno privado desvanece quando a atração pode tornar-se presença sensual e constante — A ternura aprofunda-se quando a atração assenta numa presença autêntica.",
+      "work": "No trabalho, a curiosidade deixa o silêncio reunir sentido convence pela substância — A sua curiosidade molda a proposta, e uma prova prática impede que guardar a originalidade como terreno privado esconda o seu valor duradouro — No trabalho uma prova tangível dá a uma ideia ambiciosa o peso merecido.",
+      "finance": "Uma questão material ligada a a curiosidade deixa o silêncio reunir sentido mostra a diferença entre preço e valor — A sua curiosidade prefere uso duradouro, sobretudo quando guardar a originalidade como terreno privado tenta transformar apetite em urgência — Uma escolha material duradoura supera o brilho breve do impulso.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "gemini",
+      "language": "ru",
+      "general": "Любопытство позволяет тишине собрать смысл придаёт дню насыщенную и устойчивую фактуру — В обычной сцене ваша любопытство обнаруживает, что прочное движение бывает тихим и смелым — Возможная помеха — защиту оригинальности как частной земли — из-за неё простой выбор кажется тяжёлым — Чувства тоже дают информацию — темп, комфорт и практические детали важны — Здесь не нужен спектакль — Воскресенье задаёт ему спокойный чувственный и прочный ритм — Остаётся один ощутимый образ — лаборатория с открытыми окнами.",
+      "love": "Тепло без усилий собирается вокруг темы «любопытство позволяет тишине собрать смысл» — Ваша любопытство придаёт чувству характер — защиту оригинальности как частной земли отступает, когда влечение становится устойчивым чувственным присутствием — Нежность углубляется когда влечение становится подлинным присутствием.",
+      "work": "В работе тема «любопытство позволяет тишине собрать смысл» убеждает содержанием — Ваша любопытство формирует предложение, а практические доказательства не позволяют теме «защиту оригинальности как частной земли» скрыть его прочную ценность — В работе осязаемое доказательство придаёт смелой идее заслуженный вес.",
+      "finance": "Материальный вопрос вокруг темы «любопытство позволяет тишине собрать смысл» показывает разницу цены и ценности — Ваша любопытство выбирает долгую пользу, особенно когда защиту оригинальности как частной земли пытается выдать желание за срочность — Прочный материальный выбор переживает краткий блеск импульса.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "gemini",
+      "language": "nl",
+      "general": "Nieuwsgierigheid laat stilte betekenis verzamelen geeft de dag een rijke, geaarde textuur — In een gewone scène ontdekt je nieuwsgierigheid dat blijvende beweging stil én gedurfd kan zijn — De mogelijke hindernis is originaliteit bewaken als privégrond, waardoor een eenvoudige keuze zwaarder lijkt — De zintuigen leveren informatie — tempo, comfort en praktisch detail tellen — Niets vraagt om vertoon — Zondag geeft het een kalm, zinnelijk en duurzaam ritme — Eén tastbaar beeld blijft — een laboratorium met open ramen.",
+      "love": "Warmte verzamelt zich moeiteloos rond nieuwsgierigheid laat stilte betekenis verzamelen — Je nieuwsgierigheid geeft genegenheid karakter — originaliteit bewaken als privégrond vervaagt wanneer aantrekking een standvastige, zinnelijke aanwezigheid mag worden — Tederheid verdiept wanneer aantrekking in echte aanwezigheid mag landen.",
+      "work": "Op het werk overtuigt nieuwsgierigheid laat stilte betekenis verzamelen door inhoud — Je nieuwsgierigheid vormt het voorstel, en praktisch bewijs voorkomt dat originaliteit bewaken als privégrond de blijvende waarde aan het zicht onttrekt — Op het werk geeft tastbaar bewijs een ambitieus idee het verdiende gewicht.",
+      "finance": "Een materiële vraag rond nieuwsgierigheid laat stilte betekenis verzamelen toont het verschil tussen prijs en waarde — Je nieuwsgierigheid kiest voor duurzaam gebruik, vooral wanneer originaliteit bewaken als privégrond trek als urgentie probeert te verkopen — Een duurzame materiële keuze overleeft de korte glans van een impuls.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "cancer",
+      "language": "fr",
+      "general": "Le cercle s’élargit sans vous arracher à vos repères. Amitié, réseau ou projet commun offre une chaleur nouvelle, faite de présence concrète plutôt que de grandes déclarations. La Lune reçue en Taureau nourrit symboliquement cette confiance tranquille. Votre sensibilité reconnaît les alliances qui durent. La vigilance concerne le réflexe de devenir indispensable au groupe. Ce dimanche, l’appartenance ressemble à une table généreuse : chacun apporte quelque chose, personne ne porte seul tout le repas.",
+      "love": "La tendresse s’épanouit dans une ambiance amicale, simple et rassurante. Une complicité peut prendre une nuance plus douce sans bouleverser son équilibre. Le cœur apprécie les liens où affection et liberté savent partager la même table.",
+      "work": "Une coopération trouve son rythme grâce à des engagements concrets. Votre attention au climat collectif renforce la confiance. Le projet avance lorsque le soin circule entre plusieurs personnes et ne repose plus sur votre seule disponibilité.",
+      "finance": "Une sortie, un cadeau commun ou une contribution collective sollicite votre générosité. Le plaisir reste entier avec une limite claire. Une participation équilibrée soutient le lien sans transformer l’affection en obligation matérielle.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "cancer",
+      "language": "en",
+      "general": "Care sharing the weight of belonging gives the day a rich, grounded texture — In one ordinary scene, your sensitivity discovers that lasting movement can be quiet as well as bold — The possible snag is absorbing every expectation, which may make a simple choice feel heavier than it is — Let the senses contribute — pace, comfort and practical detail carry useful information — Nothing here asks for spectacle — Sunday gives it a calm, sensuous and enduring rhythm — One tactile image remains — a lighthouse in soft mist.",
+      "love": "Warmth gathers around care sharing the weight of belonging with an ease that needs no performance — Your sensitivity gives affection character, while absorbing every expectation fades when attraction is allowed to become steady, sensual presence — Tenderness deepens when attraction is allowed to settle into genuine presence.",
+      "work": "At work, care sharing the weight of belonging becomes convincing through substance — Your sensitivity shapes the proposal, and practical evidence prevents absorbing every expectation from distracting the room from its durable value — At work, tangible proof gives an ambitious idea the weight it deserves.",
+      "finance": "A material question linked to care sharing the weight of belonging reveals the difference between price and worth — Your sensitivity favours lasting use, especially when absorbing every expectation tries to make appetite sound urgent — A durable material choice outlasts the brief excitement of impulse.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "cancer",
+      "language": "de",
+      "general": "Fürsorge verteilt das gewicht der zugehörigkeit gibt dem Tag eine reiche geerdete Textur — In einer alltäglichen Szene entdeckt Ihre Feingefühl, dass dauerhafte Bewegung leise und zugleich kühn sein kann — Der mögliche Haken ist jede Erwartung aufzunehmen — dadurch wirkt eine einfache Wahl schwerer als nötig — Lassen Sie die Sinne mitentscheiden — Tempo, Komfort und praktische Details liefern wertvolle Hinweise — Nichts verlangt Spektakel — Der Sonntag gibt ihm einen ruhigen sinnlichen und dauerhaften Rhythmus — Ein greifbares Bild bleibt — ein Leuchtturm im sanften Nebel.",
+      "love": "Wärme sammelt sich mühelos rund um Fürsorge verteilt das Gewicht der Zugehörigkeit — Ihre Feingefühl gibt der Zuneigung Charakter — jede Erwartung aufzunehmen verblasst, sobald Anziehung zu beständiger sinnlicher Präsenz werden darf — Zärtlichkeit vertieft sich wenn Anziehung zu echter Gegenwart werden darf.",
+      "work": "Im Beruf überzeugt Fürsorge verteilt das Gewicht der Zugehörigkeit durch Substanz — Ihre Feingefühl formt den Vorschlag, und praktische Belege verhindern, dass jede Erwartung aufzunehmen vom dauerhaften Wert ablenkt — Im Beruf gibt greifbarer Beleg einer ehrgeizigen Idee das nötige Gewicht.",
+      "finance": "Eine materielle Frage rund um Fürsorge verteilt das Gewicht der Zugehörigkeit zeigt den Unterschied zwischen Preis und Wert — Ihre Feingefühl bevorzugt dauerhaften Nutzen, besonders wenn jede Erwartung aufzunehmen den Appetit dringend erscheinen lässt — Eine beständige materielle Wahl überdauert den kurzen Reiz des Impulses.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "cancer",
+      "language": "es",
+      "general": "El cuidado comparte el peso de pertenecer da al día una textura rica y arraigada — En una escena cotidiana, su sensibilidad descubre que un movimiento duradero puede ser silencioso y audaz — El posible tropiezo es absorber todas las expectativas, que vuelve pesada una elección sencilla — Los sentidos aportan información — ritmo, comodidad y detalle práctico cuentan — Nada exige espectáculo — El domingo le da un ritmo sereno, sensual y duradero — Queda una imagen tangible — un faro en la niebla suave.",
+      "love": "La calidez se reúne alrededor de el cuidado comparte el peso de pertenecer sin esfuerzo ni puesta en escena — Su sensibilidad da carácter al afecto — absorber todas las expectativas se disipa cuando la atracción puede convertirse en presencia sensual y constante — La ternura crece cuando la atracción puede asentarse en una presencia auténtica.",
+      "work": "En el trabajo, el cuidado comparte el peso de pertenecer convence mediante la sustancia — Su sensibilidad da forma a la propuesta, y una prueba práctica evita que absorber todas las expectativas distraiga de su valor duradero — En el trabajo una prueba tangible da a una idea ambiciosa el peso merecido.",
+      "finance": "Una cuestión material ligada a el cuidado comparte el peso de pertenecer muestra la diferencia entre precio y valor — Su sensibilidad prefiere el uso duradero, especialmente cuando absorber todas las expectativas intenta convertir el apetito en urgencia — Una elección material duradera sobrevive al breve brillo del impulso.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "cancer",
+      "language": "it",
+      "general": "La cura divide il peso dell’appartenenza dà alla giornata una consistenza ricca e concreta — In una scena quotidiana, la vostra sensibilità scopre che un movimento durevole può essere quieto e audace — Il possibile ostacolo è assorbire ogni aspettativa, che rende pesante una scelta semplice — I sensi offrono informazioni — ritmo, comodità e dettagli pratici contano — Nulla chiede spettacolo — La domenica gli dà un ritmo sereno, sensuale e durevole — Resta un’immagine concreta — un faro nella nebbia dolce.",
+      "love": "Il calore si raccoglie intorno a la cura divide il peso dell’appartenenza senza sforzo né scena — La vostra sensibilità dà carattere all’affetto — assorbire ogni aspettativa sfuma quando l’attrazione può diventare presenza sensuale e costante — La tenerezza cresce quando l’attrazione può posarsi in una presenza autentica.",
+      "work": "Nel lavoro, la cura divide il peso dell’appartenenza convince attraverso la sostanza — La vostra sensibilità modella la proposta, e una prova pratica impedisce a assorbire ogni aspettativa di nascondere il suo valore durevole — Nel lavoro una prova tangibile dà a un’idea ambiziosa il peso che merita.",
+      "finance": "Una questione materiale legata a la cura divide il peso dell’appartenenza mostra la differenza tra prezzo e valore — La vostra sensibilità preferisce l’uso duraturo, soprattutto quando assorbire ogni aspettativa prova a trasformare l’appetito in urgenza — Una scelta materiale durevole supera il breve fascino dell’impulso.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "cancer",
+      "language": "pt",
+      "general": "O cuidado partilha o peso de pertencer dá ao dia uma textura rica e concreta — Numa cena quotidiana, a sua sensibilidade descobre que um movimento duradouro pode ser sereno e audaz — O possível obstáculo é absorver todas as expectativas, que torna pesada uma escolha simples — Os sentidos trazem informação — ritmo, conforto e pormenor prático contam — Nada exige espetáculo — O domingo dá-lhe um ritmo sereno, sensual e duradouro — Fica uma imagem tangível — um farol na névoa suave.",
+      "love": "O calor reúne-se em torno de o cuidado partilha o peso de pertencer sem esforço nem encenação — A sua sensibilidade dá caráter ao afeto — absorver todas as expectativas desvanece quando a atração pode tornar-se presença sensual e constante — A ternura aprofunda-se quando a atração assenta numa presença autêntica.",
+      "work": "No trabalho, o cuidado partilha o peso de pertencer convence pela substância — A sua sensibilidade molda a proposta, e uma prova prática impede que absorver todas as expectativas esconda o seu valor duradouro — No trabalho uma prova tangível dá a uma ideia ambiciosa o peso merecido.",
+      "finance": "Uma questão material ligada a o cuidado partilha o peso de pertencer mostra a diferença entre preço e valor — A sua sensibilidade prefere uso duradouro, sobretudo quando absorver todas as expectativas tenta transformar apetite em urgência — Uma escolha material duradoura supera o brilho breve do impulso.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "cancer",
+      "language": "ru",
+      "general": "Забота делит вес принадлежности придаёт дню насыщенную и устойчивую фактуру — В обычной сцене ваша чуткость обнаруживает, что прочное движение бывает тихим и смелым — Возможная помеха — поглощение всех ожиданий — из-за неё простой выбор кажется тяжёлым — Чувства тоже дают информацию — темп, комфорт и практические детали важны — Здесь не нужен спектакль — Воскресенье задаёт ему спокойный чувственный и прочный ритм — Остаётся один ощутимый образ — маяк в мягком тумане.",
+      "love": "Тепло без усилий собирается вокруг темы «забота делит вес принадлежности» — Ваша чуткость придаёт чувству характер — поглощение всех ожиданий отступает, когда влечение становится устойчивым чувственным присутствием — Нежность углубляется когда влечение становится подлинным присутствием.",
+      "work": "В работе тема «забота делит вес принадлежности» убеждает содержанием — Ваша чуткость формирует предложение, а практические доказательства не позволяют теме «поглощение всех ожиданий» скрыть его прочную ценность — В работе осязаемое доказательство придаёт смелой идее заслуженный вес.",
+      "finance": "Материальный вопрос вокруг темы «забота делит вес принадлежности» показывает разницу цены и ценности — Ваша чуткость выбирает долгую пользу, особенно когда поглощение всех ожиданий пытается выдать желание за срочность — Прочный материальный выбор переживает краткий блеск импульса.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "cancer",
+      "language": "nl",
+      "general": "Zorg deelt het gewicht van verbondenheid geeft de dag een rijke, geaarde textuur — In een gewone scène ontdekt je gevoeligheid dat blijvende beweging stil én gedurfd kan zijn — De mogelijke hindernis is alle verwachtingen opnemen, waardoor een eenvoudige keuze zwaarder lijkt — De zintuigen leveren informatie — tempo, comfort en praktisch detail tellen — Niets vraagt om vertoon — Zondag geeft het een kalm, zinnelijk en duurzaam ritme — Eén tastbaar beeld blijft — een vuurtoren in zachte mist.",
+      "love": "Warmte verzamelt zich moeiteloos rond zorg deelt het gewicht van verbondenheid — Je gevoeligheid geeft genegenheid karakter — alle verwachtingen opnemen vervaagt wanneer aantrekking een standvastige, zinnelijke aanwezigheid mag worden — Tederheid verdiept wanneer aantrekking in echte aanwezigheid mag landen.",
+      "work": "Op het werk overtuigt zorg deelt het gewicht van verbondenheid door inhoud — Je gevoeligheid vormt het voorstel, en praktisch bewijs voorkomt dat alle verwachtingen opnemen de blijvende waarde aan het zicht onttrekt — Op het werk geeft tastbaar bewijs een ambitieus idee het verdiende gewicht.",
+      "finance": "Een materiële vraag rond zorg deelt het gewicht van verbondenheid toont het verschil tussen prijs en waarde — Je gevoeligheid kiest voor duurzaam gebruik, vooral wanneer alle verwachtingen opnemen trek als urgentie probeert te verkopen — Een duurzame materiële keuze overleeft de korte glans van een impuls.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "leo",
+      "language": "fr",
+      "general": "La scène professionnelle réclame moins de feu d’artifice et davantage de matière. Une responsabilité, une création ou une ambition visible peut s’installer durablement si votre talent accepte le temps de la fabrication. Le Soleil reçu en Sagittaire soutient symboliquement l’ampleur ; la Lune en Taureau recherche la qualité. Votre générosité donne envie de suivre. La vigilance concerne l’impatience devant les étapes ordinaires. Ce dimanche, le prestige naît dans l’atelier avant d’apparaître sous les projecteurs.",
+      "love": "Vous souhaitez être admiré, certes, mais surtout reconnu dans vos efforts réels. Une présence fidèle touche derrière le panache. Le désir devient chaleureux lorsqu’il célèbre la personne entière, pas seulement sa plus belle lumière.",
+      "work": "Une ambition visible demande une réalisation capable de parler sans commentaire. Votre créativité donne l’impulsion, la constance lui offre du poids. La reconnaissance s’installe lorsque l’effet spectaculaire repose sur une qualité irréprochable.",
+      "finance": "Image professionnelle ou projet créatif motive une dépense ambitieuse. Le prix n’assure aucun prestige durable. Un outil robuste, réellement utilisé, soutient mieux votre rayonnement qu’un symbole brillant choisi pour être remarqué.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "leo",
+      "language": "en",
+      "general": "Creative fire earning durable recognition gives the day a rich, grounded texture — In one ordinary scene, your generosity discovers that lasting movement can be quiet as well as bold — The possible snag is despising fruitful detours, which may make a simple choice feel heavier than it is — Let the senses contribute — pace, comfort and practical detail carry useful information — Nothing here asks for spectacle — Sunday gives it a calm, sensuous and enduring rhythm — One tactile image remains — a fault in the map revealing new country.",
+      "love": "Warmth gathers around creative fire earning durable recognition with an ease that needs no performance — Your generosity gives affection character, while despising fruitful detours fades when attraction is allowed to become steady, sensual presence — Tenderness deepens when attraction is allowed to settle into genuine presence.",
+      "work": "At work, creative fire earning durable recognition becomes convincing through substance — Your generosity shapes the proposal, and practical evidence prevents despising fruitful detours from distracting the room from its durable value — At work, tangible proof gives an ambitious idea the weight it deserves.",
+      "finance": "A material question linked to creative fire earning durable recognition reveals the difference between price and worth — Your generosity favours lasting use, especially when despising fruitful detours tries to make appetite sound urgent — A durable material choice outlasts the brief excitement of impulse.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "leo",
+      "language": "de",
+      "general": "Kreatives feuer gewinnt dauerhafte anerkennung gibt dem Tag eine reiche geerdete Textur — In einer alltäglichen Szene entdeckt Ihre Großzügigkeit, dass dauerhafte Bewegung leise und zugleich kühn sein kann — Der mögliche Haken ist fruchtbare Umwege abzuwerten — dadurch wirkt eine einfache Wahl schwerer als nötig — Lassen Sie die Sinne mitentscheiden — Tempo, Komfort und praktische Details liefern wertvolle Hinweise — Nichts verlangt Spektakel — Der Sonntag gibt ihm einen ruhigen sinnlichen und dauerhaften Rhythmus — Ein greifbares Bild bleibt — ein Kartenriss zeigt neues Land.",
+      "love": "Wärme sammelt sich mühelos rund um kreatives Feuer gewinnt dauerhafte Anerkennung — Ihre Großzügigkeit gibt der Zuneigung Charakter — fruchtbare Umwege abzuwerten verblasst, sobald Anziehung zu beständiger sinnlicher Präsenz werden darf — Zärtlichkeit vertieft sich wenn Anziehung zu echter Gegenwart werden darf.",
+      "work": "Im Beruf überzeugt kreatives Feuer gewinnt dauerhafte Anerkennung durch Substanz — Ihre Großzügigkeit formt den Vorschlag, und praktische Belege verhindern, dass fruchtbare Umwege abzuwerten vom dauerhaften Wert ablenkt — Im Beruf gibt greifbarer Beleg einer ehrgeizigen Idee das nötige Gewicht.",
+      "finance": "Eine materielle Frage rund um kreatives Feuer gewinnt dauerhafte Anerkennung zeigt den Unterschied zwischen Preis und Wert — Ihre Großzügigkeit bevorzugt dauerhaften Nutzen, besonders wenn fruchtbare Umwege abzuwerten den Appetit dringend erscheinen lässt — Eine beständige materielle Wahl überdauert den kurzen Reiz des Impulses.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "leo",
+      "language": "es",
+      "general": "El fuego creativo obtiene reconocimiento duradero da al día una textura rica y arraigada — En una escena cotidiana, su generosidad descubre que un movimiento duradero puede ser silencioso y audaz — El posible tropiezo es despreciar los desvíos fecundos, que vuelve pesada una elección sencilla — Los sentidos aportan información — ritmo, comodidad y detalle práctico cuentan — Nada exige espectáculo — El domingo le da un ritmo sereno, sensual y duradero — Queda una imagen tangible — una grieta del mapa revela otro país.",
+      "love": "La calidez se reúne alrededor de el fuego creativo obtiene reconocimiento duradero sin esfuerzo ni puesta en escena — Su generosidad da carácter al afecto — despreciar los desvíos fecundos se disipa cuando la atracción puede convertirse en presencia sensual y constante — La ternura crece cuando la atracción puede asentarse en una presencia auténtica.",
+      "work": "En el trabajo, el fuego creativo obtiene reconocimiento duradero convence mediante la sustancia — Su generosidad da forma a la propuesta, y una prueba práctica evita que despreciar los desvíos fecundos distraiga de su valor duradero — En el trabajo una prueba tangible da a una idea ambiciosa el peso merecido.",
+      "finance": "Una cuestión material ligada a el fuego creativo obtiene reconocimiento duradero muestra la diferencia entre precio y valor — Su generosidad prefiere el uso duradero, especialmente cuando despreciar los desvíos fecundos intenta convertir el apetito en urgencia — Una elección material duradera sobrevive al breve brillo del impulso.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "leo",
+      "language": "it",
+      "general": "Il fuoco creativo conquista riconoscimento durevole dà alla giornata una consistenza ricca e concreta — In una scena quotidiana, la vostra generosità scopre che un movimento durevole può essere quieto e audace — Il possibile ostacolo è disprezzare le deviazioni feconde, che rende pesante una scelta semplice — I sensi offrono informazioni — ritmo, comodità e dettagli pratici contano — Nulla chiede spettacolo — La domenica gli dà un ritmo sereno, sensuale e durevole — Resta un’immagine concreta — una crepa nella mappa rivela terre nuove.",
+      "love": "Il calore si raccoglie intorno a il fuoco creativo conquista riconoscimento durevole senza sforzo né scena — La vostra generosità dà carattere all’affetto — disprezzare le deviazioni feconde sfuma quando l’attrazione può diventare presenza sensuale e costante — La tenerezza cresce quando l’attrazione può posarsi in una presenza autentica.",
+      "work": "Nel lavoro, il fuoco creativo conquista riconoscimento durevole convince attraverso la sostanza — La vostra generosità modella la proposta, e una prova pratica impedisce a disprezzare le deviazioni feconde di nascondere il suo valore durevole — Nel lavoro una prova tangibile dà a un’idea ambiziosa il peso che merita.",
+      "finance": "Una questione materiale legata a il fuoco creativo conquista riconoscimento durevole mostra la differenza tra prezzo e valore — La vostra generosità preferisce l’uso duraturo, soprattutto quando disprezzare le deviazioni feconde prova a trasformare l’appetito in urgenza — Una scelta materiale durevole supera il breve fascino dell’impulso.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "leo",
+      "language": "pt",
+      "general": "O fogo criativo conquista reconhecimento duradouro dá ao dia uma textura rica e concreta — Numa cena quotidiana, a sua generosidade descobre que um movimento duradouro pode ser sereno e audaz — O possível obstáculo é desprezar desvios fecundos, que torna pesada uma escolha simples — Os sentidos trazem informação — ritmo, conforto e pormenor prático contam — Nada exige espetáculo — O domingo dá-lhe um ritmo sereno, sensual e duradouro — Fica uma imagem tangível — uma falha no mapa revela novas terras.",
+      "love": "O calor reúne-se em torno de o fogo criativo conquista reconhecimento duradouro sem esforço nem encenação — A sua generosidade dá caráter ao afeto — desprezar desvios fecundos desvanece quando a atração pode tornar-se presença sensual e constante — A ternura aprofunda-se quando a atração assenta numa presença autêntica.",
+      "work": "No trabalho, o fogo criativo conquista reconhecimento duradouro convence pela substância — A sua generosidade molda a proposta, e uma prova prática impede que desprezar desvios fecundos esconda o seu valor duradouro — No trabalho uma prova tangível dá a uma ideia ambiciosa o peso merecido.",
+      "finance": "Uma questão material ligada a o fogo criativo conquista reconhecimento duradouro mostra a diferença entre preço e valor — A sua generosidade prefere uso duradouro, sobretudo quando desprezar desvios fecundos tenta transformar apetite em urgência — Uma escolha material duradoura supera o brilho breve do impulso.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "leo",
+      "language": "ru",
+      "general": "Творческий огонь заслуживает прочное признание придаёт дню насыщенную и устойчивую фактуру — В обычной сцене ваша щедрость обнаруживает, что прочное движение бывает тихим и смелым — Возможная помеха — пренебрежение плодотворными обходами — из-за неё простой выбор кажется тяжёлым — Чувства тоже дают информацию — темп, комфорт и практические детали важны — Здесь не нужен спектакль — Воскресенье задаёт ему спокойный чувственный и прочный ритм — Остаётся один ощутимый образ — разлом на карте показывает новую страну.",
+      "love": "Тепло без усилий собирается вокруг темы «творческий огонь заслуживает прочное признание» — Ваша щедрость придаёт чувству характер — пренебрежение плодотворными обходами отступает, когда влечение становится устойчивым чувственным присутствием — Нежность углубляется когда влечение становится подлинным присутствием.",
+      "work": "В работе тема «творческий огонь заслуживает прочное признание» убеждает содержанием — Ваша щедрость формирует предложение, а практические доказательства не позволяют теме «пренебрежение плодотворными обходами» скрыть его прочную ценность — В работе осязаемое доказательство придаёт смелой идее заслуженный вес.",
+      "finance": "Материальный вопрос вокруг темы «творческий огонь заслуживает прочное признание» показывает разницу цены и ценности — Ваша щедрость выбирает долгую пользу, особенно когда пренебрежение плодотворными обходами пытается выдать желание за срочность — Прочный материальный выбор переживает краткий блеск импульса.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "leo",
+      "language": "nl",
+      "general": "Creatief vuur verdient blijvende erkenning geeft de dag een rijke, geaarde textuur — In een gewone scène ontdekt je gulheid dat blijvende beweging stil én gedurfd kan zijn — De mogelijke hindernis is vruchtbare omwegen verachten, waardoor een eenvoudige keuze zwaarder lijkt — De zintuigen leveren informatie — tempo, comfort en praktisch detail tellen — Niets vraagt om vertoon — Zondag geeft het een kalm, zinnelijk en duurzaam ritme — Eén tastbaar beeld blijft — een breuk in de kaart toont nieuw land.",
+      "love": "Warmte verzamelt zich moeiteloos rond creatief vuur verdient blijvende erkenning — Je gulheid geeft genegenheid karakter — vruchtbare omwegen verachten vervaagt wanneer aantrekking een standvastige, zinnelijke aanwezigheid mag worden — Tederheid verdiept wanneer aantrekking in echte aanwezigheid mag landen.",
+      "work": "Op het werk overtuigt creatief vuur verdient blijvende erkenning door inhoud — Je gulheid vormt het voorstel, en praktisch bewijs voorkomt dat vruchtbare omwegen verachten de blijvende waarde aan het zicht onttrekt — Op het werk geeft tastbaar bewijs een ambitieus idee het verdiende gewicht.",
+      "finance": "Een materiële vraag rond creatief vuur verdient blijvende erkenning toont het verschil tussen prijs en waarde — Je gulheid kiest voor duurzaam gebruik, vooral wanneer vruchtbare omwegen verachten trek als urgentie probeert te verkopen — Een duurzame materiële keuze overleeft de korte glans van een impuls.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "virgo",
+      "language": "fr",
+      "general": "L’horizon prend une texture concrète. Étude, déplacement ou projet d’avenir cesse d’être une abstraction dès qu’une première étape trouve son lieu, son coût et son rythme. Mars reçu dans votre signe soutient symboliquement la précision ; la Lune en Taureau apporte patience et sens pratique. Votre observation dessine la route. La vigilance serait d’optimiser le voyage jusqu’à lui retirer tout désir. Ce dimanche, un plan vivant laisse toujours une place à la lumière inconnue du paysage.",
+      "love": "Une envie d’ailleurs rapproche les cœurs sans exiger de promesse immense. Vous appréciez la personne qui transforme un rêve en proposition délicate. La complicité grandit entre curiosité partagée et confiance dans les détails.",
+      "work": "Une perspective plus vaste mérite une méthode simple. Votre précision donne aux ambitions lointaines un premier terrain. Le projet gagne en crédibilité lorsqu’une échéance réaliste accompagne l’idée sans réduire son pouvoir d’ouverture.",
+      "finance": "Formation, voyage ou équipement futur attire votre sens du calcul. L’investissement de temps compte autant que la somme. Une option progressive permet d’explorer la valeur réelle avant d’engager davantage de ressources.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "virgo",
+      "language": "en",
+      "general": "Precision giving a distant plan solid ground gives the day a rich, grounded texture — In one ordinary scene, your precision discovers that lasting movement can be quiet as well as bold — The possible snag is turning safety into a fence, which may make a simple choice feel heavier than it is — Let the senses contribute — pace, comfort and practical detail carry useful information — Nothing here asks for spectacle — Sunday gives it a calm, sensuous and enduring rhythm — One tactile image remains — air moving through a winter garden.",
+      "love": "Warmth gathers around precision giving a distant plan solid ground with an ease that needs no performance — Your precision gives affection character, while turning safety into a fence fades when attraction is allowed to become steady, sensual presence — Tenderness deepens when attraction is allowed to settle into genuine presence.",
+      "work": "At work, precision giving a distant plan solid ground becomes convincing through substance — Your precision shapes the proposal, and practical evidence prevents turning safety into a fence from distracting the room from its durable value — At work, tangible proof gives an ambitious idea the weight it deserves.",
+      "finance": "A material question linked to precision giving a distant plan solid ground reveals the difference between price and worth — Your precision favours lasting use, especially when turning safety into a fence tries to make appetite sound urgent — A durable material choice outlasts the brief excitement of impulse.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "virgo",
+      "language": "de",
+      "general": "Genauigkeit gibt einem fernen plan festen boden gibt dem Tag eine reiche geerdete Textur — In einer alltäglichen Szene entdeckt Ihre Genauigkeit, dass dauerhafte Bewegung leise und zugleich kühn sein kann — Der mögliche Haken ist Sicherheit in einen Zaun zu verwandeln — dadurch wirkt eine einfache Wahl schwerer als nötig — Lassen Sie die Sinne mitentscheiden — Tempo, Komfort und praktische Details liefern wertvolle Hinweise — Nichts verlangt Spektakel — Der Sonntag gibt ihm einen ruhigen sinnlichen und dauerhaften Rhythmus — Ein greifbares Bild bleibt — Luft bewegt sich im Wintergarten.",
+      "love": "Wärme sammelt sich mühelos rund um Genauigkeit gibt einem fernen Plan festen Boden — Ihre Genauigkeit gibt der Zuneigung Charakter — Sicherheit in einen Zaun zu verwandeln verblasst, sobald Anziehung zu beständiger sinnlicher Präsenz werden darf — Zärtlichkeit vertieft sich wenn Anziehung zu echter Gegenwart werden darf.",
+      "work": "Im Beruf überzeugt Genauigkeit gibt einem fernen Plan festen Boden durch Substanz — Ihre Genauigkeit formt den Vorschlag, und praktische Belege verhindern, dass Sicherheit in einen Zaun zu verwandeln vom dauerhaften Wert ablenkt — Im Beruf gibt greifbarer Beleg einer ehrgeizigen Idee das nötige Gewicht.",
+      "finance": "Eine materielle Frage rund um Genauigkeit gibt einem fernen Plan festen Boden zeigt den Unterschied zwischen Preis und Wert — Ihre Genauigkeit bevorzugt dauerhaften Nutzen, besonders wenn Sicherheit in einen Zaun zu verwandeln den Appetit dringend erscheinen lässt — Eine beständige materielle Wahl überdauert den kurzen Reiz des Impulses.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "virgo",
+      "language": "es",
+      "general": "La precisión da suelo firme a un plan lejano da al día una textura rica y arraigada — En una escena cotidiana, su precisión descubre que un movimiento duradero puede ser silencioso y audaz — El posible tropiezo es convertir la seguridad en cerca, que vuelve pesada una elección sencilla — Los sentidos aportan información — ritmo, comodidad y detalle práctico cuentan — Nada exige espectáculo — El domingo le da un ritmo sereno, sensual y duradero — Queda una imagen tangible — el aire circula por un jardín de invierno.",
+      "love": "La calidez se reúne alrededor de la precisión da suelo firme a un plan lejano sin esfuerzo ni puesta en escena — Su precisión da carácter al afecto — convertir la seguridad en cerca se disipa cuando la atracción puede convertirse en presencia sensual y constante — La ternura crece cuando la atracción puede asentarse en una presencia auténtica.",
+      "work": "En el trabajo, la precisión da suelo firme a un plan lejano convence mediante la sustancia — Su precisión da forma a la propuesta, y una prueba práctica evita que convertir la seguridad en cerca distraiga de su valor duradero — En el trabajo una prueba tangible da a una idea ambiciosa el peso merecido.",
+      "finance": "Una cuestión material ligada a la precisión da suelo firme a un plan lejano muestra la diferencia entre precio y valor — Su precisión prefiere el uso duradero, especialmente cuando convertir la seguridad en cerca intenta convertir el apetito en urgencia — Una elección material duradera sobrevive al breve brillo del impulso.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "virgo",
+      "language": "it",
+      "general": "La precisione dà terreno a un piano lontano dà alla giornata una consistenza ricca e concreta — In una scena quotidiana, la vostra precisione scopre che un movimento durevole può essere quieto e audace — Il possibile ostacolo è trasformare la sicurezza in recinto, che rende pesante una scelta semplice — I sensi offrono informazioni — ritmo, comodità e dettagli pratici contano — Nulla chiede spettacolo — La domenica gli dà un ritmo sereno, sensuale e durevole — Resta un’immagine concreta — l’aria circola in un giardino d’inverno.",
+      "love": "Il calore si raccoglie intorno a la precisione dà terreno a un piano lontano senza sforzo né scena — La vostra precisione dà carattere all’affetto — trasformare la sicurezza in recinto sfuma quando l’attrazione può diventare presenza sensuale e costante — La tenerezza cresce quando l’attrazione può posarsi in una presenza autentica.",
+      "work": "Nel lavoro, la precisione dà terreno a un piano lontano convince attraverso la sostanza — La vostra precisione modella la proposta, e una prova pratica impedisce a trasformare la sicurezza in recinto di nascondere il suo valore durevole — Nel lavoro una prova tangibile dà a un’idea ambiziosa il peso che merita.",
+      "finance": "Una questione materiale legata a la precisione dà terreno a un piano lontano mostra la differenza tra prezzo e valore — La vostra precisione preferisce l’uso duraturo, soprattutto quando trasformare la sicurezza in recinto prova a trasformare l’appetito in urgenza — Una scelta materiale durevole supera il breve fascino dell’impulso.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "virgo",
+      "language": "pt",
+      "general": "A precisão dá terreno firme a um plano distante dá ao dia uma textura rica e concreta — Numa cena quotidiana, a sua precisão descobre que um movimento duradouro pode ser sereno e audaz — O possível obstáculo é transformar segurança numa cerca, que torna pesada uma escolha simples — Os sentidos trazem informação — ritmo, conforto e pormenor prático contam — Nada exige espetáculo — O domingo dá-lhe um ritmo sereno, sensual e duradouro — Fica uma imagem tangível — o ar circula num jardim de inverno.",
+      "love": "O calor reúne-se em torno de a precisão dá terreno firme a um plano distante sem esforço nem encenação — A sua precisão dá caráter ao afeto — transformar segurança numa cerca desvanece quando a atração pode tornar-se presença sensual e constante — A ternura aprofunda-se quando a atração assenta numa presença autêntica.",
+      "work": "No trabalho, a precisão dá terreno firme a um plano distante convence pela substância — A sua precisão molda a proposta, e uma prova prática impede que transformar segurança numa cerca esconda o seu valor duradouro — No trabalho uma prova tangível dá a uma ideia ambiciosa o peso merecido.",
+      "finance": "Uma questão material ligada a a precisão dá terreno firme a um plano distante mostra a diferença entre preço e valor — A sua precisão prefere uso duradouro, sobretudo quando transformar segurança numa cerca tenta transformar apetite em urgência — Uma escolha material duradoura supera o brilho breve do impulso.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "virgo",
+      "language": "ru",
+      "general": "Точность даёт далёкому плану твёрдую почву придаёт дню насыщенную и устойчивую фактуру — В обычной сцене ваша точность обнаруживает, что прочное движение бывает тихим и смелым — Возможная помеха — превращение безопасности в ограду — из-за неё простой выбор кажется тяжёлым — Чувства тоже дают информацию — темп, комфорт и практические детали важны — Здесь не нужен спектакль — Воскресенье задаёт ему спокойный чувственный и прочный ритм — Остаётся один ощутимый образ — воздух движется в зимнем саду.",
+      "love": "Тепло без усилий собирается вокруг темы «точность даёт далёкому плану твёрдую почву» — Ваша точность придаёт чувству характер — превращение безопасности в ограду отступает, когда влечение становится устойчивым чувственным присутствием — Нежность углубляется когда влечение становится подлинным присутствием.",
+      "work": "В работе тема «точность даёт далёкому плану твёрдую почву» убеждает содержанием — Ваша точность формирует предложение, а практические доказательства не позволяют теме «превращение безопасности в ограду» скрыть его прочную ценность — В работе осязаемое доказательство придаёт смелой идее заслуженный вес.",
+      "finance": "Материальный вопрос вокруг темы «точность даёт далёкому плану твёрдую почву» показывает разницу цены и ценности — Ваша точность выбирает долгую пользу, особенно когда превращение безопасности в ограду пытается выдать желание за срочность — Прочный материальный выбор переживает краткий блеск импульса.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "virgo",
+      "language": "nl",
+      "general": "Nauwkeurigheid geeft een ver plan vaste grond geeft de dag een rijke, geaarde textuur — In een gewone scène ontdekt je nauwkeurigheid dat blijvende beweging stil én gedurfd kan zijn — De mogelijke hindernis is zekerheid in een hek veranderen, waardoor een eenvoudige keuze zwaarder lijkt — De zintuigen leveren informatie — tempo, comfort en praktisch detail tellen — Niets vraagt om vertoon — Zondag geeft het een kalm, zinnelijk en duurzaam ritme — Eén tastbaar beeld blijft — lucht stroomt door een wintertuin.",
+      "love": "Warmte verzamelt zich moeiteloos rond nauwkeurigheid geeft een ver plan vaste grond — Je nauwkeurigheid geeft genegenheid karakter — zekerheid in een hek veranderen vervaagt wanneer aantrekking een standvastige, zinnelijke aanwezigheid mag worden — Tederheid verdiept wanneer aantrekking in echte aanwezigheid mag landen.",
+      "work": "Op het werk overtuigt nauwkeurigheid geeft een ver plan vaste grond door inhoud — Je nauwkeurigheid vormt het voorstel, en praktisch bewijs voorkomt dat zekerheid in een hek veranderen de blijvende waarde aan het zicht onttrekt — Op het werk geeft tastbaar bewijs een ambitieus idee het verdiende gewicht.",
+      "finance": "Een materiële vraag rond nauwkeurigheid geeft een ver plan vaste grond toont het verschil tussen prijs en waarde — Je nauwkeurigheid kiest voor duurzaam gebruik, vooral wanneer zekerheid in een hek veranderen trek als urgentie probeert te verkopen — Een duurzame materiële keuze overleeft de korte glans van een impuls.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "libra",
+      "language": "fr",
+      "general": "La confiance se mesure aujourd’hui à la qualité du partage. Intimité, engagement ou ressource commune révèle ce qui devient plus solide lorsqu’on le nomme sans théâtre. Vénus reçue en Scorpion approfondit symboliquement le lien ; la Lune en Taureau recherche une sécurité sensible. Votre diplomatie adoucit les angles. La vigilance consiste à préserver l’élégance au prix de la précision. Ce dimanche, un accord gagne en beauté lorsque chacun peut sentir le sol sous ses propres pieds.",
+      "love": "Le romantisme se fait dense, sensuel et un peu secret. Vous cherchez une proximité qui rassure sans posséder. L’attirance devient profonde lorsqu’un geste fidèle accompagne les mots et laisse encore respirer le mystère.",
+      "work": "Une collaboration importante aborde une question de confiance ou de responsabilité partagée. Votre sens de l’équilibre facilite le passage. L’accord devient durable lorsque les contributions sont aussi claires que les intentions affichées.",
+      "finance": "Argent commun, réserve ou engagement matériel demande une règle lisible. La générosité n’en perd pas son charme. Une répartition précise protège l’harmonie et évite aux non-dits de devenir une facture émotionnelle.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "libra",
+      "language": "en",
+      "general": "Grace making trust tangible gives the day a rich, grounded texture — In one ordinary scene, your diplomacy discovers that lasting movement can be quiet as well as bold — The possible snag is adding options when choice is due, which may make a simple choice feel heavier than it is — Let the senses contribute — pace, comfort and practical detail carry useful information — Nothing here asks for spectacle — Sunday gives it a calm, sensuous and enduring rhythm — One tactile image remains — a suspension bridge held by chosen ties.",
+      "love": "Warmth gathers around grace making trust tangible with an ease that needs no performance — Your diplomacy gives affection character, while adding options when choice is due fades when attraction is allowed to become steady, sensual presence — Tenderness deepens when attraction is allowed to settle into genuine presence.",
+      "work": "At work, grace making trust tangible becomes convincing through substance — Your diplomacy shapes the proposal, and practical evidence prevents adding options when choice is due from distracting the room from its durable value — At work, tangible proof gives an ambitious idea the weight it deserves.",
+      "finance": "A material question linked to grace making trust tangible reveals the difference between price and worth — Your diplomacy favours lasting use, especially when adding options when choice is due tries to make appetite sound urgent — A durable material choice outlasts the brief excitement of impulse.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "libra",
+      "language": "de",
+      "general": "Anmut macht vertrauen greifbar gibt dem Tag eine reiche geerdete Textur — In einer alltäglichen Szene entdeckt Ihre Diplomatie, dass dauerhafte Bewegung leise und zugleich kühn sein kann — Der mögliche Haken ist Optionen hinzuzufügen, wenn Wahl nötig ist — dadurch wirkt eine einfache Wahl schwerer als nötig — Lassen Sie die Sinne mitentscheiden — Tempo, Komfort und praktische Details liefern wertvolle Hinweise — Nichts verlangt Spektakel — Der Sonntag gibt ihm einen ruhigen sinnlichen und dauerhaften Rhythmus — Ein greifbares Bild bleibt — eine Hängebrücke hält an gewählten Seilen.",
+      "love": "Wärme sammelt sich mühelos rund um Anmut macht Vertrauen greifbar — Ihre Diplomatie gibt der Zuneigung Charakter — Optionen hinzuzufügen, wenn Wahl nötig ist verblasst, sobald Anziehung zu beständiger sinnlicher Präsenz werden darf — Zärtlichkeit vertieft sich wenn Anziehung zu echter Gegenwart werden darf.",
+      "work": "Im Beruf überzeugt Anmut macht Vertrauen greifbar durch Substanz — Ihre Diplomatie formt den Vorschlag, und praktische Belege verhindern, dass Optionen hinzuzufügen, wenn Wahl nötig ist vom dauerhaften Wert ablenkt — Im Beruf gibt greifbarer Beleg einer ehrgeizigen Idee das nötige Gewicht.",
+      "finance": "Eine materielle Frage rund um Anmut macht Vertrauen greifbar zeigt den Unterschied zwischen Preis und Wert — Ihre Diplomatie bevorzugt dauerhaften Nutzen, besonders wenn Optionen hinzuzufügen, wenn Wahl nötig ist den Appetit dringend erscheinen lässt — Eine beständige materielle Wahl überdauert den kurzen Reiz des Impulses.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "libra",
+      "language": "es",
+      "general": "La gracia vuelve tangible la confianza da al día una textura rica y arraigada — En una escena cotidiana, su diplomacia descubre que un movimiento duradero puede ser silencioso y audaz — El posible tropiezo es añadir opciones cuando toca elegir, que vuelve pesada una elección sencilla — Los sentidos aportan información — ritmo, comodidad y detalle práctico cuentan — Nada exige espectáculo — El domingo le da un ritmo sereno, sensual y duradero — Queda una imagen tangible — un puente colgante sostenido por lazos elegidos.",
+      "love": "La calidez se reúne alrededor de la gracia vuelve tangible la confianza sin esfuerzo ni puesta en escena — Su diplomacia da carácter al afecto — añadir opciones cuando toca elegir se disipa cuando la atracción puede convertirse en presencia sensual y constante — La ternura crece cuando la atracción puede asentarse en una presencia auténtica.",
+      "work": "En el trabajo, la gracia vuelve tangible la confianza convence mediante la sustancia — Su diplomacia da forma a la propuesta, y una prueba práctica evita que añadir opciones cuando toca elegir distraiga de su valor duradero — En el trabajo una prueba tangible da a una idea ambiciosa el peso merecido.",
+      "finance": "Una cuestión material ligada a la gracia vuelve tangible la confianza muestra la diferencia entre precio y valor — Su diplomacia prefiere el uso duradero, especialmente cuando añadir opciones cuando toca elegir intenta convertir el apetito en urgencia — Una elección material duradera sobrevive al breve brillo del impulso.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "libra",
+      "language": "it",
+      "general": "La grazia rende tangibile la fiducia dà alla giornata una consistenza ricca e concreta — In una scena quotidiana, la vostra diplomazia scopre che un movimento durevole può essere quieto e audace — Il possibile ostacolo è aggiungere opzioni quando serve scegliere, che rende pesante una scelta semplice — I sensi offrono informazioni — ritmo, comodità e dettagli pratici contano — Nulla chiede spettacolo — La domenica gli dà un ritmo sereno, sensuale e durevole — Resta un’immagine concreta — un ponte sospeso retto da legami scelti.",
+      "love": "Il calore si raccoglie intorno a la grazia rende tangibile la fiducia senza sforzo né scena — La vostra diplomazia dà carattere all’affetto — aggiungere opzioni quando serve scegliere sfuma quando l’attrazione può diventare presenza sensuale e costante — La tenerezza cresce quando l’attrazione può posarsi in una presenza autentica.",
+      "work": "Nel lavoro, la grazia rende tangibile la fiducia convince attraverso la sostanza — La vostra diplomazia modella la proposta, e una prova pratica impedisce a aggiungere opzioni quando serve scegliere di nascondere il suo valore durevole — Nel lavoro una prova tangibile dà a un’idea ambiziosa il peso che merita.",
+      "finance": "Una questione materiale legata a la grazia rende tangibile la fiducia mostra la differenza tra prezzo e valore — La vostra diplomazia preferisce l’uso duraturo, soprattutto quando aggiungere opzioni quando serve scegliere prova a trasformare l’appetito in urgenza — Una scelta materiale durevole supera il breve fascino dell’impulso.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "libra",
+      "language": "pt",
+      "general": "A graça torna a confiança tangível dá ao dia uma textura rica e concreta — Numa cena quotidiana, a sua diplomacia descobre que um movimento duradouro pode ser sereno e audaz — O possível obstáculo é acrescentar opções quando é preciso escolher, que torna pesada uma escolha simples — Os sentidos trazem informação — ritmo, conforto e pormenor prático contam — Nada exige espetáculo — O domingo dá-lhe um ritmo sereno, sensual e duradouro — Fica uma imagem tangível — uma ponte suspensa por laços escolhidos.",
+      "love": "O calor reúne-se em torno de a graça torna a confiança tangível sem esforço nem encenação — A sua diplomacia dá caráter ao afeto — acrescentar opções quando é preciso escolher desvanece quando a atração pode tornar-se presença sensual e constante — A ternura aprofunda-se quando a atração assenta numa presença autêntica.",
+      "work": "No trabalho, a graça torna a confiança tangível convence pela substância — A sua diplomacia molda a proposta, e uma prova prática impede que acrescentar opções quando é preciso escolher esconda o seu valor duradouro — No trabalho uma prova tangível dá a uma ideia ambiciosa o peso merecido.",
+      "finance": "Uma questão material ligada a a graça torna a confiança tangível mostra a diferença entre preço e valor — A sua diplomacia prefere uso duradouro, sobretudo quando acrescentar opções quando é preciso escolher tenta transformar apetite em urgência — Uma escolha material duradoura supera o brilho breve do impulso.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "libra",
+      "language": "ru",
+      "general": "Изящество делает доверие ощутимым придаёт дню насыщенную и устойчивую фактуру — В обычной сцене ваша дипломатичность обнаруживает, что прочное движение бывает тихим и смелым — Возможная помеха — добавление вариантов вместо выбора — из-за неё простой выбор кажется тяжёлым — Чувства тоже дают информацию — темп, комфорт и практические детали важны — Здесь не нужен спектакль — Воскресенье задаёт ему спокойный чувственный и прочный ритм — Остаётся один ощутимый образ — подвесной мост держится на выбранных связях.",
+      "love": "Тепло без усилий собирается вокруг темы «изящество делает доверие ощутимым» — Ваша дипломатичность придаёт чувству характер — добавление вариантов вместо выбора отступает, когда влечение становится устойчивым чувственным присутствием — Нежность углубляется когда влечение становится подлинным присутствием.",
+      "work": "В работе тема «изящество делает доверие ощутимым» убеждает содержанием — Ваша дипломатичность формирует предложение, а практические доказательства не позволяют теме «добавление вариантов вместо выбора» скрыть его прочную ценность — В работе осязаемое доказательство придаёт смелой идее заслуженный вес.",
+      "finance": "Материальный вопрос вокруг темы «изящество делает доверие ощутимым» показывает разницу цены и ценности — Ваша дипломатичность выбирает долгую пользу, особенно когда добавление вариантов вместо выбора пытается выдать желание за срочность — Прочный материальный выбор переживает краткий блеск импульса.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "libra",
+      "language": "nl",
+      "general": "Gratie maakt vertrouwen tastbaar geeft de dag een rijke, geaarde textuur — In een gewone scène ontdekt je diplomatie dat blijvende beweging stil én gedurfd kan zijn — De mogelijke hindernis is opties toevoegen wanneer keuze nodig is, waardoor een eenvoudige keuze zwaarder lijkt — De zintuigen leveren informatie — tempo, comfort en praktisch detail tellen — Niets vraagt om vertoon — Zondag geeft het een kalm, zinnelijk en duurzaam ritme — Eén tastbaar beeld blijft — een hangbrug rust op gekozen verbindingen.",
+      "love": "Warmte verzamelt zich moeiteloos rond gratie maakt vertrouwen tastbaar — Je diplomatie geeft genegenheid karakter — opties toevoegen wanneer keuze nodig is vervaagt wanneer aantrekking een standvastige, zinnelijke aanwezigheid mag worden — Tederheid verdiept wanneer aantrekking in echte aanwezigheid mag landen.",
+      "work": "Op het werk overtuigt gratie maakt vertrouwen tastbaar door inhoud — Je diplomatie vormt het voorstel, en praktisch bewijs voorkomt dat opties toevoegen wanneer keuze nodig is de blijvende waarde aan het zicht onttrekt — Op het werk geeft tastbaar bewijs een ambitieus idee het verdiende gewicht.",
+      "finance": "Een materiële vraag rond gratie maakt vertrouwen tastbaar toont het verschil tussen prijs en waarde — Je diplomatie kiest voor duurzaam gebruik, vooral wanneer opties toevoegen wanneer keuze nodig is trek als urgentie probeert te verkopen — Een duurzame materiële keuze overleeft de korte glans van een impuls.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "scorpio",
+      "language": "fr",
+      "general": "Le face-à-face possède une intensité calme, presque minérale. Partenaire, proche ou interlocuteur important vous oppose une présence qui ne cède ni au charme ni à la pression, et cela réveille votre respect. Vénus reçue dans votre signe renforce symboliquement le magnétisme ; la Lune en Taureau lui répond par la stabilité. Votre détermination va au fond. La vigilance concerne le test inutile. Ce dimanche, la confiance devient puissante lorsqu’elle n’a plus besoin de vainqueur.",
+      "love": "Le désir se nourrit d’une présence solide, sensuelle et difficile à impressionner. Vous appréciez cette résistance sans froideur. Le rapprochement devient intense lorsque la fidélité cesse d’être éprouvée et commence simplement à être vécue.",
+      "work": "Une négociation avance grâce à un interlocuteur aussi déterminé que vous. Votre stratégie gagne à reconnaître cette force. Le partenariat devient fécond lorsqu’un terrain stable remplace le duel silencieux autour du contrôle.",
+      "finance": "Un accord ou un achat partagé confronte deux définitions de la valeur. Aucun rapport de force n’est nécessaire. Des critères concrets permettent au désir, à la prudence et à l’équité de cohabiter.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "scorpio",
+      "language": "en",
+      "general": "Depth meeting an equally steady counterpart gives the day a rich, grounded texture — In one ordinary scene, your determination discovers that lasting movement can be quiet as well as bold — The possible snag is making yourself indispensable, which may make a simple choice feel heavier than it is — Let the senses contribute — pace, comfort and practical detail carry useful information — Nothing here asks for spectacle — Sunday gives it a calm, sensuous and enduring rhythm — One tactile image remains — many hands in a lively kitchen.",
+      "love": "Warmth gathers around depth meeting an equally steady counterpart with an ease that needs no performance — Your determination gives affection character, while making yourself indispensable fades when attraction is allowed to become steady, sensual presence — Tenderness deepens when attraction is allowed to settle into genuine presence.",
+      "work": "At work, depth meeting an equally steady counterpart becomes convincing through substance — Your determination shapes the proposal, and practical evidence prevents making yourself indispensable from distracting the room from its durable value — At work, tangible proof gives an ambitious idea the weight it deserves.",
+      "finance": "A material question linked to depth meeting an equally steady counterpart reveals the difference between price and worth — Your determination favours lasting use, especially when making yourself indispensable tries to make appetite sound urgent — A durable material choice outlasts the brief excitement of impulse.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "scorpio",
+      "language": "de",
+      "general": "Tiefe trifft auf ein ebenso stabiles gegenüber gibt dem Tag eine reiche geerdete Textur — In einer alltäglichen Szene entdeckt Ihre Entschlossenheit, dass dauerhafte Bewegung leise und zugleich kühn sein kann — Der mögliche Haken ist sich unentbehrlich zu machen — dadurch wirkt eine einfache Wahl schwerer als nötig — Lassen Sie die Sinne mitentscheiden — Tempo, Komfort und praktische Details liefern wertvolle Hinweise — Nichts verlangt Spektakel — Der Sonntag gibt ihm einen ruhigen sinnlichen und dauerhaften Rhythmus — Ein greifbares Bild bleibt — viele Hände in einer lebhaften Küche.",
+      "love": "Wärme sammelt sich mühelos rund um Tiefe trifft auf ein ebenso stabiles Gegenüber — Ihre Entschlossenheit gibt der Zuneigung Charakter — sich unentbehrlich zu machen verblasst, sobald Anziehung zu beständiger sinnlicher Präsenz werden darf — Zärtlichkeit vertieft sich wenn Anziehung zu echter Gegenwart werden darf.",
+      "work": "Im Beruf überzeugt Tiefe trifft auf ein ebenso stabiles Gegenüber durch Substanz — Ihre Entschlossenheit formt den Vorschlag, und praktische Belege verhindern, dass sich unentbehrlich zu machen vom dauerhaften Wert ablenkt — Im Beruf gibt greifbarer Beleg einer ehrgeizigen Idee das nötige Gewicht.",
+      "finance": "Eine materielle Frage rund um Tiefe trifft auf ein ebenso stabiles Gegenüber zeigt den Unterschied zwischen Preis und Wert — Ihre Entschlossenheit bevorzugt dauerhaften Nutzen, besonders wenn sich unentbehrlich zu machen den Appetit dringend erscheinen lässt — Eine beständige materielle Wahl überdauert den kurzen Reiz des Impulses.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "scorpio",
+      "language": "es",
+      "general": "La profundidad encuentra a alguien igualmente firme da al día una textura rica y arraigada — En una escena cotidiana, su determinación descubre que un movimiento duradero puede ser silencioso y audaz — El posible tropiezo es volverse indispensable, que vuelve pesada una elección sencilla — Los sentidos aportan información — ritmo, comodidad y detalle práctico cuentan — Nada exige espectáculo — El domingo le da un ritmo sereno, sensual y duradero — Queda una imagen tangible — muchas manos en una cocina viva.",
+      "love": "La calidez se reúne alrededor de la profundidad encuentra a alguien igualmente firme sin esfuerzo ni puesta en escena — Su determinación da carácter al afecto — volverse indispensable se disipa cuando la atracción puede convertirse en presencia sensual y constante — La ternura crece cuando la atracción puede asentarse en una presencia auténtica.",
+      "work": "En el trabajo, la profundidad encuentra a alguien igualmente firme convence mediante la sustancia — Su determinación da forma a la propuesta, y una prueba práctica evita que volverse indispensable distraiga de su valor duradero — En el trabajo una prueba tangible da a una idea ambiciosa el peso merecido.",
+      "finance": "Una cuestión material ligada a la profundidad encuentra a alguien igualmente firme muestra la diferencia entre precio y valor — Su determinación prefiere el uso duradero, especialmente cuando volverse indispensable intenta convertir el apetito en urgencia — Una elección material duradera sobrevive al breve brillo del impulso.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "scorpio",
+      "language": "it",
+      "general": "La profondità incontra una presenza altrettanto salda dà alla giornata una consistenza ricca e concreta — In una scena quotidiana, la vostra determinazione scopre che un movimento durevole può essere quieto e audace — Il possibile ostacolo è rendersi indispensabili, che rende pesante una scelta semplice — I sensi offrono informazioni — ritmo, comodità e dettagli pratici contano — Nulla chiede spettacolo — La domenica gli dà un ritmo sereno, sensuale e durevole — Resta un’immagine concreta — molte mani in una cucina viva.",
+      "love": "Il calore si raccoglie intorno a la profondità incontra una presenza altrettanto salda senza sforzo né scena — La vostra determinazione dà carattere all’affetto — rendersi indispensabili sfuma quando l’attrazione può diventare presenza sensuale e costante — La tenerezza cresce quando l’attrazione può posarsi in una presenza autentica.",
+      "work": "Nel lavoro, la profondità incontra una presenza altrettanto salda convince attraverso la sostanza — La vostra determinazione modella la proposta, e una prova pratica impedisce a rendersi indispensabili di nascondere il suo valore durevole — Nel lavoro una prova tangibile dà a un’idea ambiziosa il peso che merita.",
+      "finance": "Una questione materiale legata a la profondità incontra una presenza altrettanto salda mostra la differenza tra prezzo e valore — La vostra determinazione preferisce l’uso duraturo, soprattutto quando rendersi indispensabili prova a trasformare l’appetito in urgenza — Una scelta materiale durevole supera il breve fascino dell’impulso.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "scorpio",
+      "language": "pt",
+      "general": "A profundidade encontra alguém igualmente firme dá ao dia uma textura rica e concreta — Numa cena quotidiana, a sua determinação descobre que um movimento duradouro pode ser sereno e audaz — O possível obstáculo é tornar-se indispensável, que torna pesada uma escolha simples — Os sentidos trazem informação — ritmo, conforto e pormenor prático contam — Nada exige espetáculo — O domingo dá-lhe um ritmo sereno, sensual e duradouro — Fica uma imagem tangível — muitas mãos numa cozinha viva.",
+      "love": "O calor reúne-se em torno de a profundidade encontra alguém igualmente firme sem esforço nem encenação — A sua determinação dá caráter ao afeto — tornar-se indispensável desvanece quando a atração pode tornar-se presença sensual e constante — A ternura aprofunda-se quando a atração assenta numa presença autêntica.",
+      "work": "No trabalho, a profundidade encontra alguém igualmente firme convence pela substância — A sua determinação molda a proposta, e uma prova prática impede que tornar-se indispensável esconda o seu valor duradouro — No trabalho uma prova tangível dá a uma ideia ambiciosa o peso merecido.",
+      "finance": "Uma questão material ligada a a profundidade encontra alguém igualmente firme mostra a diferença entre preço e valor — A sua determinação prefere uso duradouro, sobretudo quando tornar-se indispensável tenta transformar apetite em urgência — Uma escolha material duradoura supera o brilho breve do impulso.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "scorpio",
+      "language": "ru",
+      "general": "Глубина встречает столь же устойчивого партнёра придаёт дню насыщенную и устойчивую фактуру — В обычной сцене ваша решительность обнаруживает, что прочное движение бывает тихим и смелым — Возможная помеха — стремление стать незаменимым — из-за неё простой выбор кажется тяжёлым — Чувства тоже дают информацию — темп, комфорт и практические детали важны — Здесь не нужен спектакль — Воскресенье задаёт ему спокойный чувственный и прочный ритм — Остаётся один ощутимый образ — много рук на живой кухне.",
+      "love": "Тепло без усилий собирается вокруг темы «глубина встречает столь же устойчивого партнёра» — Ваша решительность придаёт чувству характер — стремление стать незаменимым отступает, когда влечение становится устойчивым чувственным присутствием — Нежность углубляется когда влечение становится подлинным присутствием.",
+      "work": "В работе тема «глубина встречает столь же устойчивого партнёра» убеждает содержанием — Ваша решительность формирует предложение, а практические доказательства не позволяют теме «стремление стать незаменимым» скрыть его прочную ценность — В работе осязаемое доказательство придаёт смелой идее заслуженный вес.",
+      "finance": "Материальный вопрос вокруг темы «глубина встречает столь же устойчивого партнёра» показывает разницу цены и ценности — Ваша решительность выбирает долгую пользу, особенно когда стремление стать незаменимым пытается выдать желание за срочность — Прочный материальный выбор переживает краткий блеск импульса.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "scorpio",
+      "language": "nl",
+      "general": "Diepte ontmoet een even standvastige tegenstem geeft de dag een rijke, geaarde textuur — In een gewone scène ontdekt je vastberadenheid dat blijvende beweging stil én gedurfd kan zijn — De mogelijke hindernis is jezelf onmisbaar maken, waardoor een eenvoudige keuze zwaarder lijkt — De zintuigen leveren informatie — tempo, comfort en praktisch detail tellen — Niets vraagt om vertoon — Zondag geeft het een kalm, zinnelijk en duurzaam ritme — Eén tastbaar beeld blijft — vele handen in een levendige keuken.",
+      "love": "Warmte verzamelt zich moeiteloos rond diepte ontmoet een even standvastige tegenstem — Je vastberadenheid geeft genegenheid karakter — jezelf onmisbaar maken vervaagt wanneer aantrekking een standvastige, zinnelijke aanwezigheid mag worden — Tederheid verdiept wanneer aantrekking in echte aanwezigheid mag landen.",
+      "work": "Op het werk overtuigt diepte ontmoet een even standvastige tegenstem door inhoud — Je vastberadenheid vormt het voorstel, en praktisch bewijs voorkomt dat jezelf onmisbaar maken de blijvende waarde aan het zicht onttrekt — Op het werk geeft tastbaar bewijs een ambitieus idee het verdiende gewicht.",
+      "finance": "Een materiële vraag rond diepte ontmoet een even standvastige tegenstem toont het verschil tussen prijs en waarde — Je vastberadenheid kiest voor duurzaam gebruik, vooral wanneer jezelf onmisbaar maken trek als urgentie probeert te verkopen — Een duurzame materiële keuze overleeft de korte glans van een impuls.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "sagittarius",
+      "language": "fr",
+      "general": "Le quotidien vous demande une fidélité inhabituelle aux petits gestes. Travail, rythme ou soin concret paraît moins grisant qu’un nouvel horizon, mais il construit précisément l’énergie nécessaire aux prochains départs. Soleil et Mercure reçus dans votre signe entretiennent symboliquement la vision ; la Lune en Taureau consolide les fondations. Votre liberté aime l’espace. La vigilance concerne le mépris pour la répétition. Ce dimanche, l’aventure commence peut-être dans une habitude qui tient enfin ses promesses.",
+      "love": "La chaleur se glisse dans les gestes ordinaires : un repas, une attention, une présence disponible. Vous gardez votre goût du large. Le lien s’approfondit lorsque la liberté sait aussi revenir à une douceur familière.",
+      "work": "Une ambition retrouve de la force grâce à une méthode plus régulière. Votre enthousiasme demeure le moteur, mais la constance donne la traction. Le projet progresse lorsque chaque étape produit un résultat utilisable.",
+      "finance": "Confort, équipement ou organisation quotidienne appelle une dépense pratique. La commodité annoncée mérite une preuve. Un choix simple, solide et adaptable soutient mieux votre liberté qu’un achat saturé de fonctions inutiles.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "sagittarius",
+      "language": "en",
+      "general": "Freedom finding strength in daily rhythm gives the day a rich, grounded texture — In one ordinary scene, your freedom discovers that lasting movement can be quiet as well as bold — The possible snag is confusing intensity with staging, which may make a simple choice feel heavier than it is — Let the senses contribute — pace, comfort and practical detail carry useful information — Nothing here asks for spectacle — Sunday gives it a calm, sensuous and enduring rhythm — One tactile image remains — a spark finding an object in darkness.",
+      "love": "Warmth gathers around freedom finding strength in daily rhythm with an ease that needs no performance — Your freedom gives affection character, while confusing intensity with staging fades when attraction is allowed to become steady, sensual presence — Tenderness deepens when attraction is allowed to settle into genuine presence.",
+      "work": "At work, freedom finding strength in daily rhythm becomes convincing through substance — Your freedom shapes the proposal, and practical evidence prevents confusing intensity with staging from distracting the room from its durable value — At work, tangible proof gives an ambitious idea the weight it deserves.",
+      "finance": "A material question linked to freedom finding strength in daily rhythm reveals the difference between price and worth — Your freedom favours lasting use, especially when confusing intensity with staging tries to make appetite sound urgent — A durable material choice outlasts the brief excitement of impulse.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "sagittarius",
+      "language": "de",
+      "general": "Freiheit findet kraft im täglichen rhythmus gibt dem Tag eine reiche geerdete Textur — In einer alltäglichen Szene entdeckt Ihre Freiheit, dass dauerhafte Bewegung leise und zugleich kühn sein kann — Der mögliche Haken ist Intensität mit Inszenierung zu verwechseln — dadurch wirkt eine einfache Wahl schwerer als nötig — Lassen Sie die Sinne mitentscheiden — Tempo, Komfort und praktische Details liefern wertvolle Hinweise — Nichts verlangt Spektakel — Der Sonntag gibt ihm einen ruhigen sinnlichen und dauerhaften Rhythmus — Ein greifbares Bild bleibt — ein Funke findet ein Objekt im Dunkeln.",
+      "love": "Wärme sammelt sich mühelos rund um Freiheit findet Kraft im täglichen Rhythmus — Ihre Freiheit gibt der Zuneigung Charakter — Intensität mit Inszenierung zu verwechseln verblasst, sobald Anziehung zu beständiger sinnlicher Präsenz werden darf — Zärtlichkeit vertieft sich wenn Anziehung zu echter Gegenwart werden darf.",
+      "work": "Im Beruf überzeugt Freiheit findet Kraft im täglichen Rhythmus durch Substanz — Ihre Freiheit formt den Vorschlag, und praktische Belege verhindern, dass Intensität mit Inszenierung zu verwechseln vom dauerhaften Wert ablenkt — Im Beruf gibt greifbarer Beleg einer ehrgeizigen Idee das nötige Gewicht.",
+      "finance": "Eine materielle Frage rund um Freiheit findet Kraft im täglichen Rhythmus zeigt den Unterschied zwischen Preis und Wert — Ihre Freiheit bevorzugt dauerhaften Nutzen, besonders wenn Intensität mit Inszenierung zu verwechseln den Appetit dringend erscheinen lässt — Eine beständige materielle Wahl überdauert den kurzen Reiz des Impulses.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "sagittarius",
+      "language": "es",
+      "general": "La libertad halla fuerza en el ritmo cotidiano da al día una textura rica y arraigada — En una escena cotidiana, su libertad descubre que un movimiento duradero puede ser silencioso y audaz — El posible tropiezo es confundir intensidad con espectáculo, que vuelve pesada una elección sencilla — Los sentidos aportan información — ritmo, comodidad y detalle práctico cuentan — Nada exige espectáculo — El domingo le da un ritmo sereno, sensual y duradero — Queda una imagen tangible — una chispa encuentra un objeto en la oscuridad.",
+      "love": "La calidez se reúne alrededor de la libertad halla fuerza en el ritmo cotidiano sin esfuerzo ni puesta en escena — Su libertad da carácter al afecto — confundir intensidad con espectáculo se disipa cuando la atracción puede convertirse en presencia sensual y constante — La ternura crece cuando la atracción puede asentarse en una presencia auténtica.",
+      "work": "En el trabajo, la libertad halla fuerza en el ritmo cotidiano convence mediante la sustancia — Su libertad da forma a la propuesta, y una prueba práctica evita que confundir intensidad con espectáculo distraiga de su valor duradero — En el trabajo una prueba tangible da a una idea ambiciosa el peso merecido.",
+      "finance": "Una cuestión material ligada a la libertad halla fuerza en el ritmo cotidiano muestra la diferencia entre precio y valor — Su libertad prefiere el uso duradero, especialmente cuando confundir intensidad con espectáculo intenta convertir el apetito en urgencia — Una elección material duradera sobrevive al breve brillo del impulso.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "sagittarius",
+      "language": "it",
+      "general": "La libertà trova forza nel ritmo quotidiano dà alla giornata una consistenza ricca e concreta — In una scena quotidiana, la vostra libertà scopre che un movimento durevole può essere quieto e audace — Il possibile ostacolo è confondere intensità e scena, che rende pesante una scelta semplice — I sensi offrono informazioni — ritmo, comodità e dettagli pratici contano — Nulla chiede spettacolo — La domenica gli dà un ritmo sereno, sensuale e durevole — Resta un’immagine concreta — una scintilla trova un oggetto nel buio.",
+      "love": "Il calore si raccoglie intorno a la libertà trova forza nel ritmo quotidiano senza sforzo né scena — La vostra libertà dà carattere all’affetto — confondere intensità e scena sfuma quando l’attrazione può diventare presenza sensuale e costante — La tenerezza cresce quando l’attrazione può posarsi in una presenza autentica.",
+      "work": "Nel lavoro, la libertà trova forza nel ritmo quotidiano convince attraverso la sostanza — La vostra libertà modella la proposta, e una prova pratica impedisce a confondere intensità e scena di nascondere il suo valore durevole — Nel lavoro una prova tangibile dà a un’idea ambiziosa il peso che merita.",
+      "finance": "Una questione materiale legata a la libertà trova forza nel ritmo quotidiano mostra la differenza tra prezzo e valore — La vostra libertà preferisce l’uso duraturo, soprattutto quando confondere intensità e scena prova a trasformare l’appetito in urgenza — Una scelta materiale durevole supera il breve fascino dell’impulso.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "sagittarius",
+      "language": "pt",
+      "general": "A liberdade encontra força no ritmo quotidiano dá ao dia uma textura rica e concreta — Numa cena quotidiana, a sua liberdade descobre que um movimento duradouro pode ser sereno e audaz — O possível obstáculo é confundir intensidade com encenação, que torna pesada uma escolha simples — Os sentidos trazem informação — ritmo, conforto e pormenor prático contam — Nada exige espetáculo — O domingo dá-lhe um ritmo sereno, sensual e duradouro — Fica uma imagem tangível — uma faísca encontra um objeto no escuro.",
+      "love": "O calor reúne-se em torno de a liberdade encontra força no ritmo quotidiano sem esforço nem encenação — A sua liberdade dá caráter ao afeto — confundir intensidade com encenação desvanece quando a atração pode tornar-se presença sensual e constante — A ternura aprofunda-se quando a atração assenta numa presença autêntica.",
+      "work": "No trabalho, a liberdade encontra força no ritmo quotidiano convence pela substância — A sua liberdade molda a proposta, e uma prova prática impede que confundir intensidade com encenação esconda o seu valor duradouro — No trabalho uma prova tangível dá a uma ideia ambiciosa o peso merecido.",
+      "finance": "Uma questão material ligada a a liberdade encontra força no ritmo quotidiano mostra a diferença entre preço e valor — A sua liberdade prefere uso duradouro, sobretudo quando confundir intensidade com encenação tenta transformar apetite em urgência — Uma escolha material duradoura supera o brilho breve do impulso.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "sagittarius",
+      "language": "ru",
+      "general": "Свобода находит силу в повседневном ритме придаёт дню насыщенную и устойчивую фактуру — В обычной сцене ваша свобода обнаруживает, что прочное движение бывает тихим и смелым — Возможная помеха — путаницу между интенсивностью и спектаклем — из-за неё простой выбор кажется тяжёлым — Чувства тоже дают информацию — темп, комфорт и практические детали важны — Здесь не нужен спектакль — Воскресенье задаёт ему спокойный чувственный и прочный ритм — Остаётся один ощутимый образ — искра находит предмет в темноте.",
+      "love": "Тепло без усилий собирается вокруг темы «свобода находит силу в повседневном ритме» — Ваша свобода придаёт чувству характер — путаницу между интенсивностью и спектаклем отступает, когда влечение становится устойчивым чувственным присутствием — Нежность углубляется когда влечение становится подлинным присутствием.",
+      "work": "В работе тема «свобода находит силу в повседневном ритме» убеждает содержанием — Ваша свобода формирует предложение, а практические доказательства не позволяют теме «путаницу между интенсивностью и спектаклем» скрыть его прочную ценность — В работе осязаемое доказательство придаёт смелой идее заслуженный вес.",
+      "finance": "Материальный вопрос вокруг темы «свобода находит силу в повседневном ритме» показывает разницу цены и ценности — Ваша свобода выбирает долгую пользу, особенно когда путаницу между интенсивностью и спектаклем пытается выдать желание за срочность — Прочный материальный выбор переживает краткий блеск импульса.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "sagittarius",
+      "language": "nl",
+      "general": "Vrijheid vindt kracht in dagelijks ritme geeft de dag een rijke, geaarde textuur — In een gewone scène ontdekt je vrijheid dat blijvende beweging stil én gedurfd kan zijn — De mogelijke hindernis is intensiteit met vertoon verwarren, waardoor een eenvoudige keuze zwaarder lijkt — De zintuigen leveren informatie — tempo, comfort en praktisch detail tellen — Niets vraagt om vertoon — Zondag geeft het een kalm, zinnelijk en duurzaam ritme — Eén tastbaar beeld blijft — een vonk vindt een voorwerp in het donker.",
+      "love": "Warmte verzamelt zich moeiteloos rond vrijheid vindt kracht in dagelijks ritme — Je vrijheid geeft genegenheid karakter — intensiteit met vertoon verwarren vervaagt wanneer aantrekking een standvastige, zinnelijke aanwezigheid mag worden — Tederheid verdiept wanneer aantrekking in echte aanwezigheid mag landen.",
+      "work": "Op het werk overtuigt vrijheid vindt kracht in dagelijks ritme door inhoud — Je vrijheid vormt het voorstel, en praktisch bewijs voorkomt dat intensiteit met vertoon verwarren de blijvende waarde aan het zicht onttrekt — Op het werk geeft tastbaar bewijs een ambitieus idee het verdiende gewicht.",
+      "finance": "Een materiële vraag rond vrijheid vindt kracht in dagelijks ritme toont het verschil tussen prijs en waarde — Je vrijheid kiest voor duurzaam gebruik, vooral wanneer intensiteit met vertoon verwarren trek als urgentie probeert te verkopen — Een duurzame materiële keuze overleeft de korte glans van een impuls.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "capricorn",
+      "language": "fr",
+      "general": "Le plaisir entre sans rendez-vous dans une journée que vous auriez volontiers organisée. Création, romance ou loisir vous rappelle que la discipline n’a pas vocation à occuper chaque pièce de la maison intérieure. Saturne reçu en Bélier maintient symboliquement le sens du cadre ; la Lune en Taureau invite à savourer. Votre responsabilité ne vacille pas. La vigilance consiste à traiter la joie comme une récompense tardive. Ce dimanche, le sérieux retrouve son élégance lorsqu’il sait aussi sourire.",
+      "love": "Une sensualité tranquille traverse votre réserve. Vous appréciez les gestes fiables, puis une fantaisie douce vient déplacer le décor. La tendresse devient magnétique lorsqu’elle ne demande aucune justification à votre désir de plaisir.",
+      "work": "Une idée créative apporte de l’air à une responsabilité exigeante. Votre rigueur lui donne une forme crédible. Le résultat se distingue lorsque la méthode laisse une place visible à l’invention et au goût personnel.",
+      "finance": "Loisir, beauté ou célébration réveille une envie longtemps différée. Le plaisir mérite une vraie ligne, pas des restes. Une somme choisie à l’avance permet de savourer sans négocier ensuite avec la culpabilité.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "capricorn",
+      "language": "en",
+      "general": "Discipline allowing pleasure into the room gives the day a rich, grounded texture — In one ordinary scene, your discipline discovers that lasting movement can be quiet as well as bold — The possible snag is repairing before understanding, which may make a simple choice feel heavier than it is — Let the senses contribute — pace, comfort and practical detail carry useful information — Nothing here asks for spectacle — Sunday gives it a calm, sensuous and enduring rhythm — One tactile image remains — old walls learning new light.",
+      "love": "Warmth gathers around discipline allowing pleasure into the room with an ease that needs no performance — Your discipline gives affection character, while repairing before understanding fades when attraction is allowed to become steady, sensual presence — Tenderness deepens when attraction is allowed to settle into genuine presence.",
+      "work": "At work, discipline allowing pleasure into the room becomes convincing through substance — Your discipline shapes the proposal, and practical evidence prevents repairing before understanding from distracting the room from its durable value — At work, tangible proof gives an ambitious idea the weight it deserves.",
+      "finance": "A material question linked to discipline allowing pleasure into the room reveals the difference between price and worth — Your discipline favours lasting use, especially when repairing before understanding tries to make appetite sound urgent — A durable material choice outlasts the brief excitement of impulse.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "capricorn",
+      "language": "de",
+      "general": "Disziplin lässt freude in den raum gibt dem Tag eine reiche geerdete Textur — In einer alltäglichen Szene entdeckt Ihre Disziplin, dass dauerhafte Bewegung leise und zugleich kühn sein kann — Der mögliche Haken ist vor dem Verstehen zu reparieren — dadurch wirkt eine einfache Wahl schwerer als nötig — Lassen Sie die Sinne mitentscheiden — Tempo, Komfort und praktische Details liefern wertvolle Hinweise — Nichts verlangt Spektakel — Der Sonntag gibt ihm einen ruhigen sinnlichen und dauerhaften Rhythmus — Ein greifbares Bild bleibt — alte Mauern lernen neues Licht.",
+      "love": "Wärme sammelt sich mühelos rund um Disziplin lässt Freude in den Raum — Ihre Disziplin gibt der Zuneigung Charakter — vor dem Verstehen zu reparieren verblasst, sobald Anziehung zu beständiger sinnlicher Präsenz werden darf — Zärtlichkeit vertieft sich wenn Anziehung zu echter Gegenwart werden darf.",
+      "work": "Im Beruf überzeugt Disziplin lässt Freude in den Raum durch Substanz — Ihre Disziplin formt den Vorschlag, und praktische Belege verhindern, dass vor dem Verstehen zu reparieren vom dauerhaften Wert ablenkt — Im Beruf gibt greifbarer Beleg einer ehrgeizigen Idee das nötige Gewicht.",
+      "finance": "Eine materielle Frage rund um Disziplin lässt Freude in den Raum zeigt den Unterschied zwischen Preis und Wert — Ihre Disziplin bevorzugt dauerhaften Nutzen, besonders wenn vor dem Verstehen zu reparieren den Appetit dringend erscheinen lässt — Eine beständige materielle Wahl überdauert den kurzen Reiz des Impulses.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "capricorn",
+      "language": "es",
+      "general": "La disciplina deja entrar el placer da al día una textura rica y arraigada — En una escena cotidiana, su disciplina descubre que un movimiento duradero puede ser silencioso y audaz — El posible tropiezo es reparar antes de comprender, que vuelve pesada una elección sencilla — Los sentidos aportan información — ritmo, comodidad y detalle práctico cuentan — Nada exige espectáculo — El domingo le da un ritmo sereno, sensual y duradero — Queda una imagen tangible — viejos muros aprenden otra luz.",
+      "love": "La calidez se reúne alrededor de la disciplina deja entrar el placer sin esfuerzo ni puesta en escena — Su disciplina da carácter al afecto — reparar antes de comprender se disipa cuando la atracción puede convertirse en presencia sensual y constante — La ternura crece cuando la atracción puede asentarse en una presencia auténtica.",
+      "work": "En el trabajo, la disciplina deja entrar el placer convence mediante la sustancia — Su disciplina da forma a la propuesta, y una prueba práctica evita que reparar antes de comprender distraiga de su valor duradero — En el trabajo una prueba tangible da a una idea ambiciosa el peso merecido.",
+      "finance": "Una cuestión material ligada a la disciplina deja entrar el placer muestra la diferencia entre precio y valor — Su disciplina prefiere el uso duradero, especialmente cuando reparar antes de comprender intenta convertir el apetito en urgencia — Una elección material duradera sobrevive al breve brillo del impulso.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "capricorn",
+      "language": "it",
+      "general": "La disciplina lascia entrare il piacere dà alla giornata una consistenza ricca e concreta — In una scena quotidiana, la vostra disciplina scopre che un movimento durevole può essere quieto e audace — Il possibile ostacolo è riparare prima di capire, che rende pesante una scelta semplice — I sensi offrono informazioni — ritmo, comodità e dettagli pratici contano — Nulla chiede spettacolo — La domenica gli dà un ritmo sereno, sensuale e durevole — Resta un’immagine concreta — vecchi muri imparano una luce nuova.",
+      "love": "Il calore si raccoglie intorno a la disciplina lascia entrare il piacere senza sforzo né scena — La vostra disciplina dà carattere all’affetto — riparare prima di capire sfuma quando l’attrazione può diventare presenza sensuale e costante — La tenerezza cresce quando l’attrazione può posarsi in una presenza autentica.",
+      "work": "Nel lavoro, la disciplina lascia entrare il piacere convince attraverso la sostanza — La vostra disciplina modella la proposta, e una prova pratica impedisce a riparare prima di capire di nascondere il suo valore durevole — Nel lavoro una prova tangibile dà a un’idea ambiziosa il peso che merita.",
+      "finance": "Una questione materiale legata a la disciplina lascia entrare il piacere mostra la differenza tra prezzo e valore — La vostra disciplina preferisce l’uso duraturo, soprattutto quando riparare prima di capire prova a trasformare l’appetito in urgenza — Una scelta materiale durevole supera il breve fascino dell’impulso.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "capricorn",
+      "language": "pt",
+      "general": "A disciplina deixa o prazer entrar dá ao dia uma textura rica e concreta — Numa cena quotidiana, a sua disciplina descobre que um movimento duradouro pode ser sereno e audaz — O possível obstáculo é reparar antes de compreender, que torna pesada uma escolha simples — Os sentidos trazem informação — ritmo, conforto e pormenor prático contam — Nada exige espetáculo — O domingo dá-lhe um ritmo sereno, sensual e duradouro — Fica uma imagem tangível — paredes antigas aprendem nova luz.",
+      "love": "O calor reúne-se em torno de a disciplina deixa o prazer entrar sem esforço nem encenação — A sua disciplina dá caráter ao afeto — reparar antes de compreender desvanece quando a atração pode tornar-se presença sensual e constante — A ternura aprofunda-se quando a atração assenta numa presença autêntica.",
+      "work": "No trabalho, a disciplina deixa o prazer entrar convence pela substância — A sua disciplina molda a proposta, e uma prova prática impede que reparar antes de compreender esconda o seu valor duradouro — No trabalho uma prova tangível dá a uma ideia ambiciosa o peso merecido.",
+      "finance": "Uma questão material ligada a a disciplina deixa o prazer entrar mostra a diferença entre preço e valor — A sua disciplina prefere uso duradouro, sobretudo quando reparar antes de compreender tenta transformar apetite em urgência — Uma escolha material duradoura supera o brilho breve do impulso.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "capricorn",
+      "language": "ru",
+      "general": "Дисциплина впускает удовольствие придаёт дню насыщенную и устойчивую фактуру — В обычной сцене ваша дисциплина обнаруживает, что прочное движение бывает тихим и смелым — Возможная помеха — ремонт до понимания — из-за неё простой выбор кажется тяжёлым — Чувства тоже дают информацию — темп, комфорт и практические детали важны — Здесь не нужен спектакль — Воскресенье задаёт ему спокойный чувственный и прочный ритм — Остаётся один ощутимый образ — старые стены учатся новому свету.",
+      "love": "Тепло без усилий собирается вокруг темы «дисциплина впускает удовольствие» — Ваша дисциплина придаёт чувству характер — ремонт до понимания отступает, когда влечение становится устойчивым чувственным присутствием — Нежность углубляется когда влечение становится подлинным присутствием.",
+      "work": "В работе тема «дисциплина впускает удовольствие» убеждает содержанием — Ваша дисциплина формирует предложение, а практические доказательства не позволяют теме «ремонт до понимания» скрыть его прочную ценность — В работе осязаемое доказательство придаёт смелой идее заслуженный вес.",
+      "finance": "Материальный вопрос вокруг темы «дисциплина впускает удовольствие» показывает разницу цены и ценности — Ваша дисциплина выбирает долгую пользу, особенно когда ремонт до понимания пытается выдать желание за срочность — Прочный материальный выбор переживает краткий блеск импульса.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "capricorn",
+      "language": "nl",
+      "general": "Discipline laat plezier de kamer binnen geeft de dag een rijke, geaarde textuur — In een gewone scène ontdekt je discipline dat blijvende beweging stil én gedurfd kan zijn — De mogelijke hindernis is herstellen vóór begrijpen, waardoor een eenvoudige keuze zwaarder lijkt — De zintuigen leveren informatie — tempo, comfort en praktisch detail tellen — Niets vraagt om vertoon — Zondag geeft het een kalm, zinnelijk en duurzaam ritme — Eén tastbaar beeld blijft — oude muren leren nieuw licht.",
+      "love": "Warmte verzamelt zich moeiteloos rond discipline laat plezier de kamer binnen — Je discipline geeft genegenheid karakter — herstellen vóór begrijpen vervaagt wanneer aantrekking een standvastige, zinnelijke aanwezigheid mag worden — Tederheid verdiept wanneer aantrekking in echte aanwezigheid mag landen.",
+      "work": "Op het werk overtuigt discipline laat plezier de kamer binnen door inhoud — Je discipline vormt het voorstel, en praktisch bewijs voorkomt dat herstellen vóór begrijpen de blijvende waarde aan het zicht onttrekt — Op het werk geeft tastbaar bewijs een ambitieus idee het verdiende gewicht.",
+      "finance": "Een materiële vraag rond discipline laat plezier de kamer binnen toont het verschil tussen prijs en waarde — Je discipline kiest voor duurzaam gebruik, vooral wanneer herstellen vóór begrijpen trek als urgentie probeert te verkopen — Een duurzame materiële keuze overleeft de korte glans van een impuls.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "aquarius",
+      "language": "fr",
+      "general": "La maison réelle ou symbolique réclame une présence moins cérébrale. Famille, mémoire ou besoin d’ancrage vous invite à toucher ce qui demeure lorsque les idées changent de vitesse. Uranus reçu en Gémeaux nourrit symboliquement l’invention ; la Lune en Taureau rappelle la force des sensations simples. Votre indépendance reste intacte. La vigilance concerne la distance automatique. Ce dimanche, le futur paraît plus habitable lorsqu’il possède une chaise confortable, une odeur familière et une porte qui ferme bien.",
+      "love": "La proximité cherche un refuge doux, sans renoncer aux singularités. Vous êtes touché par une présence qui respecte votre espace tout en créant de la chaleur. Le lien s’enracine dans une intimité jamais possessive.",
+      "work": "Une question personnelle influence votre disponibilité professionnelle. Votre originalité n’en souffre pas ; elle trouve une base plus juste. Une organisation souple protège le travail tout en laissant une place au foyer.",
+      "finance": "Maison, technologie domestique ou confort attire votre intérêt. L’innovation reste séduisante lorsqu’elle simplifie vraiment l’usage au quotidien. Un équipement réparable et compatible protège mieux l’avenir qu’un système brillant mais fermé.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "aquarius",
+      "language": "en",
+      "general": "Independence creating a habitable home gives the day a rich, grounded texture — In one ordinary scene, your independence discovers that lasting movement can be quiet as well as bold — The possible snag is letting elegance delay the point, which may make a simple choice feel heavier than it is — Let the senses contribute — pace, comfort and practical detail carry useful information — Nothing here asks for spectacle — Sunday gives it a calm, sensuous and enduring rhythm — One tactile image remains — a signed letter beneath a door.",
+      "love": "Warmth gathers around independence creating a habitable home with an ease that needs no performance — Your independence gives affection character, while letting elegance delay the point fades when attraction is allowed to become steady, sensual presence — Tenderness deepens when attraction is allowed to settle into genuine presence.",
+      "work": "At work, independence creating a habitable home becomes convincing through substance — Your independence shapes the proposal, and practical evidence prevents letting elegance delay the point from distracting the room from its durable value — At work, tangible proof gives an ambitious idea the weight it deserves.",
+      "finance": "A material question linked to independence creating a habitable home reveals the difference between price and worth — Your independence favours lasting use, especially when letting elegance delay the point tries to make appetite sound urgent — A durable material choice outlasts the brief excitement of impulse.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "aquarius",
+      "language": "de",
+      "general": "Unabhängigkeit schafft ein bewohnbares zuhause gibt dem Tag eine reiche geerdete Textur — In einer alltäglichen Szene entdeckt Ihre Unabhängigkeit, dass dauerhafte Bewegung leise und zugleich kühn sein kann — Der mögliche Haken ist Eleganz das Wesentliche verzögern zu lassen — dadurch wirkt eine einfache Wahl schwerer als nötig — Lassen Sie die Sinne mitentscheiden — Tempo, Komfort und praktische Details liefern wertvolle Hinweise — Nichts verlangt Spektakel — Der Sonntag gibt ihm einen ruhigen sinnlichen und dauerhaften Rhythmus — Ein greifbares Bild bleibt — ein unterschriebener Brief unter der Tür.",
+      "love": "Wärme sammelt sich mühelos rund um Unabhängigkeit schafft ein bewohnbares Zuhause — Ihre Unabhängigkeit gibt der Zuneigung Charakter — Eleganz das Wesentliche verzögern zu lassen verblasst, sobald Anziehung zu beständiger sinnlicher Präsenz werden darf — Zärtlichkeit vertieft sich wenn Anziehung zu echter Gegenwart werden darf.",
+      "work": "Im Beruf überzeugt Unabhängigkeit schafft ein bewohnbares Zuhause durch Substanz — Ihre Unabhängigkeit formt den Vorschlag, und praktische Belege verhindern, dass Eleganz das Wesentliche verzögern zu lassen vom dauerhaften Wert ablenkt — Im Beruf gibt greifbarer Beleg einer ehrgeizigen Idee das nötige Gewicht.",
+      "finance": "Eine materielle Frage rund um Unabhängigkeit schafft ein bewohnbares Zuhause zeigt den Unterschied zwischen Preis und Wert — Ihre Unabhängigkeit bevorzugt dauerhaften Nutzen, besonders wenn Eleganz das Wesentliche verzögern zu lassen den Appetit dringend erscheinen lässt — Eine beständige materielle Wahl überdauert den kurzen Reiz des Impulses.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "aquarius",
+      "language": "es",
+      "general": "La independencia crea un hogar habitable da al día una textura rica y arraigada — En una escena cotidiana, su independencia descubre que un movimiento duradero puede ser silencioso y audaz — El posible tropiezo es dejar que la elegancia retrase lo esencial, que vuelve pesada una elección sencilla — Los sentidos aportan información — ritmo, comodidad y detalle práctico cuentan — Nada exige espectáculo — El domingo le da un ritmo sereno, sensual y duradero — Queda una imagen tangible — una carta firmada bajo la puerta.",
+      "love": "La calidez se reúne alrededor de la independencia crea un hogar habitable sin esfuerzo ni puesta en escena — Su independencia da carácter al afecto — dejar que la elegancia retrase lo esencial se disipa cuando la atracción puede convertirse en presencia sensual y constante — La ternura crece cuando la atracción puede asentarse en una presencia auténtica.",
+      "work": "En el trabajo, la independencia crea un hogar habitable convence mediante la sustancia — Su independencia da forma a la propuesta, y una prueba práctica evita que dejar que la elegancia retrase lo esencial distraiga de su valor duradero — En el trabajo una prueba tangible da a una idea ambiciosa el peso merecido.",
+      "finance": "Una cuestión material ligada a la independencia crea un hogar habitable muestra la diferencia entre precio y valor — Su independencia prefiere el uso duradero, especialmente cuando dejar que la elegancia retrase lo esencial intenta convertir el apetito en urgencia — Una elección material duradera sobrevive al breve brillo del impulso.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "aquarius",
+      "language": "it",
+      "general": "L’indipendenza crea una casa abitabile dà alla giornata una consistenza ricca e concreta — In una scena quotidiana, la vostra indipendenza scopre che un movimento durevole può essere quieto e audace — Il possibile ostacolo è lasciare che l’eleganza ritardi il punto, che rende pesante una scelta semplice — I sensi offrono informazioni — ritmo, comodità e dettagli pratici contano — Nulla chiede spettacolo — La domenica gli dà un ritmo sereno, sensuale e durevole — Resta un’immagine concreta — una lettera firmata sotto la porta.",
+      "love": "Il calore si raccoglie intorno a l’indipendenza crea una casa abitabile senza sforzo né scena — La vostra indipendenza dà carattere all’affetto — lasciare che l’eleganza ritardi il punto sfuma quando l’attrazione può diventare presenza sensuale e costante — La tenerezza cresce quando l’attrazione può posarsi in una presenza autentica.",
+      "work": "Nel lavoro, l’indipendenza crea una casa abitabile convince attraverso la sostanza — La vostra indipendenza modella la proposta, e una prova pratica impedisce a lasciare che l’eleganza ritardi il punto di nascondere il suo valore durevole — Nel lavoro una prova tangibile dà a un’idea ambiziosa il peso che merita.",
+      "finance": "Una questione materiale legata a l’indipendenza crea una casa abitabile mostra la differenza tra prezzo e valore — La vostra indipendenza preferisce l’uso duraturo, soprattutto quando lasciare che l’eleganza ritardi il punto prova a trasformare l’appetito in urgenza — Una scelta materiale durevole supera il breve fascino dell’impulso.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "aquarius",
+      "language": "pt",
+      "general": "A independência cria uma casa habitável dá ao dia uma textura rica e concreta — Numa cena quotidiana, a sua independência descobre que um movimento duradouro pode ser sereno e audaz — O possível obstáculo é deixar a elegância atrasar o essencial, que torna pesada uma escolha simples — Os sentidos trazem informação — ritmo, conforto e pormenor prático contam — Nada exige espetáculo — O domingo dá-lhe um ritmo sereno, sensual e duradouro — Fica uma imagem tangível — uma carta assinada sob a porta.",
+      "love": "O calor reúne-se em torno de a independência cria uma casa habitável sem esforço nem encenação — A sua independência dá caráter ao afeto — deixar a elegância atrasar o essencial desvanece quando a atração pode tornar-se presença sensual e constante — A ternura aprofunda-se quando a atração assenta numa presença autêntica.",
+      "work": "No trabalho, a independência cria uma casa habitável convence pela substância — A sua independência molda a proposta, e uma prova prática impede que deixar a elegância atrasar o essencial esconda o seu valor duradouro — No trabalho uma prova tangível dá a uma ideia ambiciosa o peso merecido.",
+      "finance": "Uma questão material ligada a a independência cria uma casa habitável mostra a diferença entre preço e valor — A sua independência prefere uso duradouro, sobretudo quando deixar a elegância atrasar o essencial tenta transformar apetite em urgência — Uma escolha material duradoura supera o brilho breve do impulso.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "aquarius",
+      "language": "ru",
+      "general": "Независимость создаёт пригодный для жизни дом придаёт дню насыщенную и устойчивую фактуру — В обычной сцене ваша независимость обнаруживает, что прочное движение бывает тихим и смелым — Возможная помеха — задержку сути ради элегантности — из-за неё простой выбор кажется тяжёлым — Чувства тоже дают информацию — темп, комфорт и практические детали важны — Здесь не нужен спектакль — Воскресенье задаёт ему спокойный чувственный и прочный ритм — Остаётся один ощутимый образ — подписанное письмо под дверью.",
+      "love": "Тепло без усилий собирается вокруг темы «независимость создаёт пригодный для жизни дом» — Ваша независимость придаёт чувству характер — задержку сути ради элегантности отступает, когда влечение становится устойчивым чувственным присутствием — Нежность углубляется когда влечение становится подлинным присутствием.",
+      "work": "В работе тема «независимость создаёт пригодный для жизни дом» убеждает содержанием — Ваша независимость формирует предложение, а практические доказательства не позволяют теме «задержку сути ради элегантности» скрыть его прочную ценность — В работе осязаемое доказательство придаёт смелой идее заслуженный вес.",
+      "finance": "Материальный вопрос вокруг темы «независимость создаёт пригодный для жизни дом» показывает разницу цены и ценности — Ваша независимость выбирает долгую пользу, особенно когда задержку сути ради элегантности пытается выдать желание за срочность — Прочный материальный выбор переживает краткий блеск импульса.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "aquarius",
+      "language": "nl",
+      "general": "Onafhankelijkheid maakt een bewoonbaar thuis geeft de dag een rijke, geaarde textuur — In een gewone scène ontdekt je onafhankelijkheid dat blijvende beweging stil én gedurfd kan zijn — De mogelijke hindernis is elegantie de kern laten uitstellen, waardoor een eenvoudige keuze zwaarder lijkt — De zintuigen leveren informatie — tempo, comfort en praktisch detail tellen — Niets vraagt om vertoon — Zondag geeft het een kalm, zinnelijk en duurzaam ritme — Eén tastbaar beeld blijft — een ondertekende brief onder een deur.",
+      "love": "Warmte verzamelt zich moeiteloos rond onafhankelijkheid maakt een bewoonbaar thuis — Je onafhankelijkheid geeft genegenheid karakter — elegantie de kern laten uitstellen vervaagt wanneer aantrekking een standvastige, zinnelijke aanwezigheid mag worden — Tederheid verdiept wanneer aantrekking in echte aanwezigheid mag landen.",
+      "work": "Op het werk overtuigt onafhankelijkheid maakt een bewoonbaar thuis door inhoud — Je onafhankelijkheid vormt het voorstel, en praktisch bewijs voorkomt dat elegantie de kern laten uitstellen de blijvende waarde aan het zicht onttrekt — Op het werk geeft tastbaar bewijs een ambitieus idee het verdiende gewicht.",
+      "finance": "Een materiële vraag rond onafhankelijkheid maakt een bewoonbaar thuis toont het verschil tussen prijs en waarde — Je onafhankelijkheid kiest voor duurzaam gebruik, vooral wanneer elegantie de kern laten uitstellen trek als urgentie probeert te verkopen — Een duurzame materiële keuze overleeft de korte glans van een impuls.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "pisces",
+      "language": "fr",
+      "general": "Les mots trouvent enfin une rive. Message, rendez-vous ou apprentissage donne une forme accessible à une intuition qui flottait encore, et votre imagination apprécie cette matérialité nouvelle. Neptune reçu en Bélier inspire symboliquement l’impulsion ; la Lune en Taureau stabilise la voix. Votre empathie choisit le ton juste. La vigilance concerne l’explication trop longue, par peur d’être mal compris. Ce dimanche, une phrase simple peut porter tout un océan sans en renverser l’eau.",
+      "love": "Une conversation douce installe une proximité très sensuelle. Vous entendez ce qui vibre sous les mots sans inventer toute l’histoire. Le romantisme grandit lorsqu’un message précis rejoint une présence concrète et disponible.",
+      "work": "Une intuition devient partageable grâce à une formulation nette. Votre créativité conserve son mystère tout en gagnant un usage. Le projet avance lorsqu’une phrase, une image ou un exemple suffit à ouvrir la porte.",
+      "finance": "Mobilité, culture ou petit équipement stimule votre curiosité. Plusieurs envies modestes peuvent former une somme moins légère. Une préférence claire conserve le plaisir et donne au budget une direction apaisée.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "pisces",
+      "language": "en",
+      "general": "Imagination giving words a shoreline gives the day a rich, grounded texture — In one ordinary scene, your empathy discovers that lasting movement can be quiet as well as bold — The possible snag is keeping what has spent its meaning, which may make a simple choice feel heavier than it is — Let the senses contribute — pace, comfort and practical detail carry useful information — Nothing here asks for spectacle — Sunday gives it a calm, sensuous and enduring rhythm — One tactile image remains — a perfectly balanced blade.",
+      "love": "Warmth gathers around imagination giving words a shoreline with an ease that needs no performance — Your empathy gives affection character, while keeping what has spent its meaning fades when attraction is allowed to become steady, sensual presence — Tenderness deepens when attraction is allowed to settle into genuine presence.",
+      "work": "At work, imagination giving words a shoreline becomes convincing through substance — Your empathy shapes the proposal, and practical evidence prevents keeping what has spent its meaning from distracting the room from its durable value — At work, tangible proof gives an ambitious idea the weight it deserves.",
+      "finance": "A material question linked to imagination giving words a shoreline reveals the difference between price and worth — Your empathy favours lasting use, especially when keeping what has spent its meaning tries to make appetite sound urgent — A durable material choice outlasts the brief excitement of impulse.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "pisces",
+      "language": "de",
+      "general": "Fantasie gibt worten ein ufer gibt dem Tag eine reiche geerdete Textur — In einer alltäglichen Szene entdeckt Ihre Empathie, dass dauerhafte Bewegung leise und zugleich kühn sein kann — Der mögliche Haken ist zu behalten, was seinen Sinn erfüllt hat — dadurch wirkt eine einfache Wahl schwerer als nötig — Lassen Sie die Sinne mitentscheiden — Tempo, Komfort und praktische Details liefern wertvolle Hinweise — Nichts verlangt Spektakel — Der Sonntag gibt ihm einen ruhigen sinnlichen und dauerhaften Rhythmus — Ein greifbares Bild bleibt — eine perfekt ausgewogene Klinge.",
+      "love": "Wärme sammelt sich mühelos rund um Fantasie gibt Worten ein Ufer — Ihre Empathie gibt der Zuneigung Charakter — zu behalten, was seinen Sinn erfüllt hat verblasst, sobald Anziehung zu beständiger sinnlicher Präsenz werden darf — Zärtlichkeit vertieft sich wenn Anziehung zu echter Gegenwart werden darf.",
+      "work": "Im Beruf überzeugt Fantasie gibt Worten ein Ufer durch Substanz — Ihre Empathie formt den Vorschlag, und praktische Belege verhindern, dass zu behalten, was seinen Sinn erfüllt hat vom dauerhaften Wert ablenkt — Im Beruf gibt greifbarer Beleg einer ehrgeizigen Idee das nötige Gewicht.",
+      "finance": "Eine materielle Frage rund um Fantasie gibt Worten ein Ufer zeigt den Unterschied zwischen Preis und Wert — Ihre Empathie bevorzugt dauerhaften Nutzen, besonders wenn zu behalten, was seinen Sinn erfüllt hat den Appetit dringend erscheinen lässt — Eine beständige materielle Wahl überdauert den kurzen Reiz des Impulses.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "pisces",
+      "language": "es",
+      "general": "La imaginación da una orilla a las palabras da al día una textura rica y arraigada — En una escena cotidiana, su empatía descubre que un movimiento duradero puede ser silencioso y audaz — El posible tropiezo es guardar lo que ya agotó su sentido, que vuelve pesada una elección sencilla — Los sentidos aportan información — ritmo, comodidad y detalle práctico cuentan — Nada exige espectáculo — El domingo le da un ritmo sereno, sensual y duradero — Queda una imagen tangible — una hoja perfectamente equilibrada.",
+      "love": "La calidez se reúne alrededor de la imaginación da una orilla a las palabras sin esfuerzo ni puesta en escena — Su empatía da carácter al afecto — guardar lo que ya agotó su sentido se disipa cuando la atracción puede convertirse en presencia sensual y constante — La ternura crece cuando la atracción puede asentarse en una presencia auténtica.",
+      "work": "En el trabajo, la imaginación da una orilla a las palabras convence mediante la sustancia — Su empatía da forma a la propuesta, y una prueba práctica evita que guardar lo que ya agotó su sentido distraiga de su valor duradero — En el trabajo una prueba tangible da a una idea ambiciosa el peso merecido.",
+      "finance": "Una cuestión material ligada a la imaginación da una orilla a las palabras muestra la diferencia entre precio y valor — Su empatía prefiere el uso duradero, especialmente cuando guardar lo que ya agotó su sentido intenta convertir el apetito en urgencia — Una elección material duradera sobrevive al breve brillo del impulso.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "pisces",
+      "language": "it",
+      "general": "L’immaginazione dà una riva alle parole dà alla giornata una consistenza ricca e concreta — In una scena quotidiana, la vostra empatia scopre che un movimento durevole può essere quieto e audace — Il possibile ostacolo è tenere ciò che ha esaurito il senso, che rende pesante una scelta semplice — I sensi offrono informazioni — ritmo, comodità e dettagli pratici contano — Nulla chiede spettacolo — La domenica gli dà un ritmo sereno, sensuale e durevole — Resta un’immagine concreta — una lama perfettamente bilanciata.",
+      "love": "Il calore si raccoglie intorno a l’immaginazione dà una riva alle parole senza sforzo né scena — La vostra empatia dà carattere all’affetto — tenere ciò che ha esaurito il senso sfuma quando l’attrazione può diventare presenza sensuale e costante — La tenerezza cresce quando l’attrazione può posarsi in una presenza autentica.",
+      "work": "Nel lavoro, l’immaginazione dà una riva alle parole convince attraverso la sostanza — La vostra empatia modella la proposta, e una prova pratica impedisce a tenere ciò che ha esaurito il senso di nascondere il suo valore durevole — Nel lavoro una prova tangibile dà a un’idea ambiziosa il peso che merita.",
+      "finance": "Una questione materiale legata a l’immaginazione dà una riva alle parole mostra la differenza tra prezzo e valore — La vostra empatia preferisce l’uso duraturo, soprattutto quando tenere ciò che ha esaurito il senso prova a trasformare l’appetito in urgenza — Una scelta materiale durevole supera il breve fascino dell’impulso.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "pisces",
+      "language": "pt",
+      "general": "A imaginação dá margem às palavras dá ao dia uma textura rica e concreta — Numa cena quotidiana, a sua empatia descobre que um movimento duradouro pode ser sereno e audaz — O possível obstáculo é guardar o que já cumpriu o seu sentido, que torna pesada uma escolha simples — Os sentidos trazem informação — ritmo, conforto e pormenor prático contam — Nada exige espetáculo — O domingo dá-lhe um ritmo sereno, sensual e duradouro — Fica uma imagem tangível — uma lâmina perfeitamente equilibrada.",
+      "love": "O calor reúne-se em torno de a imaginação dá margem às palavras sem esforço nem encenação — A sua empatia dá caráter ao afeto — guardar o que já cumpriu o seu sentido desvanece quando a atração pode tornar-se presença sensual e constante — A ternura aprofunda-se quando a atração assenta numa presença autêntica.",
+      "work": "No trabalho, a imaginação dá margem às palavras convence pela substância — A sua empatia molda a proposta, e uma prova prática impede que guardar o que já cumpriu o seu sentido esconda o seu valor duradouro — No trabalho uma prova tangível dá a uma ideia ambiciosa o peso merecido.",
+      "finance": "Uma questão material ligada a a imaginação dá margem às palavras mostra a diferença entre preço e valor — A sua empatia prefere uso duradouro, sobretudo quando guardar o que já cumpriu o seu sentido tenta transformar apetite em urgência — Uma escolha material duradoura supera o brilho breve do impulso.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "pisces",
+      "language": "ru",
+      "general": "Воображение даёт словам берег придаёт дню насыщенную и устойчивую фактуру — В обычной сцене ваша эмпатия обнаруживает, что прочное движение бывает тихим и смелым — Возможная помеха — сохранение исчерпавшего смысл — из-за неё простой выбор кажется тяжёлым — Чувства тоже дают информацию — темп, комфорт и практические детали важны — Здесь не нужен спектакль — Воскресенье задаёт ему спокойный чувственный и прочный ритм — Остаётся один ощутимый образ — идеально сбалансированный клинок.",
+      "love": "Тепло без усилий собирается вокруг темы «воображение даёт словам берег» — Ваша эмпатия придаёт чувству характер — сохранение исчерпавшего смысл отступает, когда влечение становится устойчивым чувственным присутствием — Нежность углубляется когда влечение становится подлинным присутствием.",
+      "work": "В работе тема «воображение даёт словам берег» убеждает содержанием — Ваша эмпатия формирует предложение, а практические доказательства не позволяют теме «сохранение исчерпавшего смысл» скрыть его прочную ценность — В работе осязаемое доказательство придаёт смелой идее заслуженный вес.",
+      "finance": "Материальный вопрос вокруг темы «воображение даёт словам берег» показывает разницу цены и ценности — Ваша эмпатия выбирает долгую пользу, особенно когда сохранение исчерпавшего смысл пытается выдать желание за срочность — Прочный материальный выбор переживает краткий блеск импульса.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-20",
+      "sign": "pisces",
+      "language": "nl",
+      "general": "Verbeelding geeft woorden een oever geeft de dag een rijke, geaarde textuur — In een gewone scène ontdekt je empathie dat blijvende beweging stil én gedurfd kan zijn — De mogelijke hindernis is bewaren wat zijn betekenis al gaf, waardoor een eenvoudige keuze zwaarder lijkt — De zintuigen leveren informatie — tempo, comfort en praktisch detail tellen — Niets vraagt om vertoon — Zondag geeft het een kalm, zinnelijk en duurzaam ritme — Eén tastbaar beeld blijft — een perfect uitgebalanceerd lemmet.",
+      "love": "Warmte verzamelt zich moeiteloos rond verbeelding geeft woorden een oever — Je empathie geeft genegenheid karakter — bewaren wat zijn betekenis al gaf vervaagt wanneer aantrekking een standvastige, zinnelijke aanwezigheid mag worden — Tederheid verdiept wanneer aantrekking in echte aanwezigheid mag landen.",
+      "work": "Op het werk overtuigt verbeelding geeft woorden een oever door inhoud — Je empathie vormt het voorstel, en praktisch bewijs voorkomt dat bewaren wat zijn betekenis al gaf de blijvende waarde aan het zicht onttrekt — Op het werk geeft tastbaar bewijs een ambitieus idee het verdiende gewicht.",
+      "finance": "Een materiële vraag rond verbeelding geeft woorden een oever toont het verschil tussen prijs en waarde — Je empathie kiest voor duurzaam gebruik, vooral wanneer bewaren wat zijn betekenis al gaf trek als urgentie probeert te verkopen — Een duurzame materiële keuze overleeft de korte glans van een impuls.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    }
+  ]
+}
