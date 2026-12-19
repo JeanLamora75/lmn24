@@ -1,0 +1,1049 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-19T01:41:19.095262+01:00",
+  "timezone": "Europe/Paris",
+  "astronomy": {
+    "validationStatus": "PARTIAL",
+    "source": "CosmyDay",
+    "sourceUrl": "https://api.cosmyday.com/",
+    "attribution": "Données astronomiques : CosmyDay — https://cosmyday.com (utilisation avec attribution requise).",
+    "requestedDateTime": "2026-12-27T12:00:00+01:00",
+    "requestedTimezone": "Europe/Paris",
+    "requestedUtc": "2026-12-27T11:00:00+00:00",
+    "calculationParameters": {
+      "year": 2026,
+      "month": 12,
+      "day": 27,
+      "hour": 12,
+      "minute": 0,
+      "lat": 48.8566,
+      "lon": 2.3522
+    },
+    "confirmedParameters": [
+      "Paramètres effectivement envoyés : date 2026-12-27, heure locale 12:00, latitude 48.8566, longitude 2.3522",
+      "Documentation fournisseur : /natal interprète l’heure comme locale aux coordonnées et résout le fuseau",
+      "Documentation fournisseur : astrologie occidentale tropicale et calcul Swiss Ephemeris",
+      "Réponse identifiable reçue avec positions, signes, longitudes, vitesses et rétrogradations"
+    ],
+    "unconfirmedParameters": [
+      "Horodatage effectif absent de la réponse",
+      "Référentiel géocentrique non déclaré explicitement dans la réponse",
+      "Positions complètes non comparées à une seconde éphéméride indépendante"
+    ],
+    "responseConfirmedDateTime": null,
+    "validationNotes": "La requête a été envoyée pour 12:00 heure locale de Paris, soit 11:00 UTC le 27 décembre 2026. La documentation établit la convention horaire locale et la méthode tropicale. La réponse ne répète ni l’instant calculé ni le référentiel géocentrique; le niveau reste PARTIAL. Les aspects sont recalculés avec les orbes LMN24 V4.1; cette cohérence arithmétique ne constitue pas une validation indépendante.",
+    "editorialMode": "astronomical",
+    "referenceVersion": "LMN24 technical V4.1",
+    "editorialVersion": "LMN24 V5 — Horoscope Premium",
+    "validationChecks": {
+      "providerResponseRetrieved": true,
+      "requiredBodiesPresent": true,
+      "longitudeRangesChecked": true,
+      "signIndexConsistencyChecked": true,
+      "retrogradeSpeedConsistencyChecked": true,
+      "aspectArithmeticChecked": true,
+      "independentEphemerisVerification": false
+    },
+    "interpretationRules": {
+      "zodiac": "Western tropical, confirmed by provider documentation",
+      "coordinatePreference": "Geocentric preferred; not explicitly confirmed in response",
+      "solarMethod": "Whole-sign solar sectors used as documented symbolic editorial method, without individual natal claim",
+      "majorAspects": {
+        "conjunction": {
+          "angle": 0,
+          "orb": 8
+        },
+        "sextile": {
+          "angle": 60,
+          "orb": 4
+        },
+        "square": {
+          "angle": 90,
+          "orb": 6
+        },
+        "trine": {
+          "angle": 120,
+          "orb": 6
+        },
+        "opposition": {
+          "angle": 180,
+          "orb": 8
+        }
+      }
+    },
+    "languageVariants": {
+      "en": "en-GB",
+      "pt": "pt-PT"
+    },
+    "historyNotes": "Quatorze journées précédentes disponibles sur main, du 13 au 26 décembre 2026, consultées pour thèmes, structures, ouvertures, chutes et répétitions.",
+    "ephemerisPath": "data/astrology/ephemeris/astrology-2026-12-27.json",
+    "editorialReview": {
+      "reference": "LMN24 V5 — Horoscope Premium",
+      "frenchPassCompleted": true,
+      "internationalPassCompleted": true,
+      "assessment": "Appréciation éditoriale subjective; contrôles techniques séparés."
+    }
+  },
+  "horoscopes": [
+    {
+      "date": "2026-12-27",
+      "sign": "aries",
+      "language": "fr",
+      "general": "Un défi sérieux prend soudain des airs de scène ouverte. La conjonction recalculée du Soleil et de Mercure en Capricorne concentre symboliquement l’ambition, tandis que la Lune proche de Jupiter en Lion réveille votre goût du geste audacieux. Une décision publique ou professionnelle réclame pourtant une mesure impeccable. La vigilance touche l’orgueil pressé de conclure. Ce dimanche, le courage ne baisse pas la voix : il choisit simplement le moment où sa phrase portera le plus loin.",
+      "love": "Le désir aime les signes francs, les élans joueurs et les regards qui ne se dérobent pas. Une fierté tendre colore les échanges. Le charme agit davantage lorsqu’il célèbre l’autre sans transformer la complicité en concours de lumière.",
+      "work": "Une ambition visible rencontre un public attentif, peut-être exigeant. Votre initiative imprime le rythme, mais le cadre réclame des preuves. Une proposition concise et incarnée peut ouvrir la discussion sans promettre l’issue.",
+      "finance": "Une envie spectaculaire cherche sa justification dans l’image ou la réussite. Le plaisir reste légitime, à condition que le prix ne devienne pas un trophée. La mesure conserve au geste tout son panache.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "aries",
+      "language": "en",
+      "general": "Sunday acquires its own pulse through bold authority with impeccable timing. A concrete conversation or decision lets courage move beyond habit, while a subtle tension keeps the scene awake. This is symbolic weather, not a promised event. The delicate point lies in proportion: too much display would flatten what is genuinely interesting. By evening, one precise gesture leaves a stronger impression than a grand declaration, and the unfinished edge gives tomorrow somewhere elegant to begin.",
+      "love": "In love, bold authority with impeccable timing gives attraction an unusual emotional shade. Courage becomes tenderness with character; one unguarded detail draws people closer without promising certainty or taking away either person’s freedom.",
+      "work": "At work, bold authority with impeccable timing places ambition in a recognisable scene. Courage adds a distinct signature, while collaboration tests its reach. Recognition is linked to a contribution people can actually see and use.",
+      "finance": "For money, bold authority with impeccable timing exposes the difference between appetite and value. Courage favours a choice with both pleasure and staying power. A measured sum keeps the material story open rather than closing it.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "aries",
+      "language": "de",
+      "general": "Der Sonntag findet seinen eigenen Puls durch kühne Autorität mit tadellosem Timing. Ein konkretes Gespräch oder eine Entscheidung führt Mut über Gewohnheiten hinaus, während eine feine Spannung die Szene wach hält. Das ist symbolisches Wetter, kein versprochenes Ereignis. Der sensible Punkt liegt im Maß: Zu viel Inszenierung würde das Interessante glätten. Am Abend hinterlässt eine genaue Geste mehr Eindruck als eine große Erklärung, und die offene Kante gibt dem Morgen einen eleganten Anfang.",
+      "love": "In der Liebe gibt kühne Autorität mit tadellosem Timing der Anziehung eine ungewöhnliche Gefühlsfarbe. Mut wird Zärtlichkeit mit Charakter; ein ungeschütztes Detail bringt Menschen näher, ohne Gewissheit zu versprechen oder Freiheit zu nehmen.",
+      "work": "Im Beruf stellt kühne Autorität mit tadellosem Timing den Ehrgeiz in eine erkennbare Szene. Mut gibt eine eigene Handschrift, während Zusammenarbeit ihre Reichweite prüft. Anerkennung verbindet sich mit einem Beitrag, den andere sehen und nutzen können.",
+      "finance": "Beim Geld zeigt kühne Autorität mit tadellosem Timing den Unterschied zwischen Appetit und Wert. Mut bevorzugt eine Wahl mit Freude und Dauer. Eine maßvolle Summe hält die materielle Geschichte offen, statt sie vorschnell zu beenden.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "aries",
+      "language": "es",
+      "general": "El domingo encuentra su pulso propio a través de autoridad audaz con un ritmo impecable. Una conversación o decisión concreta permite que valor salga de la costumbre, mientras una tensión sutil mantiene despierta la escena. Es clima simbólico, no un acontecimiento prometido. El punto delicado está en la proporción: demasiado espectáculo aplanaría lo interesante. Al anochecer, un gesto preciso deja más huella que una gran declaración, y el borde inacabado ofrece a mañana un comienzo elegante.",
+      "love": "En el amor, autoridad audaz con un ritmo impecable da a la atracción un matiz emocional singular. Valor se vuelve ternura con carácter; un detalle sin defensas acerca sin prometer certezas ni restar libertad a nadie.",
+      "work": "En el trabajo, autoridad audaz con un ritmo impecable sitúa la ambición en una escena reconocible. Valor aporta una firma propia, mientras la colaboración mide su alcance. El reconocimiento se une a una contribución visible y realmente útil.",
+      "finance": "En dinero, autoridad audaz con un ritmo impecable revela la diferencia entre apetito y valor. Valor favorece una elección con placer y duración. Una suma medida mantiene abierta la historia material en vez de cerrarla deprisa.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "aries",
+      "language": "it",
+      "general": "La domenica trova il proprio ritmo attraverso autorità audace con tempi impeccabili. Una conversazione o decisione concreta permette a coraggio di uscire dall’abitudine, mentre una tensione sottile tiene sveglia la scena. È un clima simbolico, non un evento promesso. Il punto delicato è la proporzione: troppo spettacolo renderebbe piatto ciò che intriga. A sera, un gesto preciso lascia più traccia di una grande dichiarazione, e il margine incompiuto offre a domani un inizio elegante.",
+      "love": "In amore, autorità audace con tempi impeccabili dà all’attrazione una sfumatura emotiva insolita. Coraggio diventa tenerezza con carattere; un dettaglio senza difese avvicina senza promettere certezze né togliere libertà a nessuno.",
+      "work": "Nel lavoro, autorità audace con tempi impeccabili colloca l’ambizione in una scena riconoscibile. Coraggio aggiunge una firma personale, mentre la collaborazione ne misura la portata. Il riconoscimento segue un contributo visibile e davvero utile.",
+      "finance": "Nel denaro, autorità audace con tempi impeccabili mostra la differenza tra appetito e valore. Coraggio favorisce una scelta piacevole e durevole. Una somma misurata lascia aperta la storia materiale invece di chiuderla in fretta.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "aries",
+      "language": "pt",
+      "general": "O domingo encontra o seu pulso através de autoridade audaz com tempo impecável. Uma conversa ou decisão concreta permite que coragem saia do hábito, enquanto uma tensão subtil mantém a cena desperta. É clima simbólico, não um acontecimento prometido. O ponto delicado está na proporção: demasiado espetáculo tornaria banal o que interessa. Ao anoitecer, um gesto preciso deixa mais marca do que uma grande declaração, e a margem inacabada oferece a amanhã um início elegante.",
+      "love": "No amor, autoridade audaz com tempo impecável dá à atração uma tonalidade emocional singular. Coragem torna-se ternura com caráter; um detalhe sem defesas aproxima sem prometer certezas nem retirar liberdade a ninguém.",
+      "work": "No trabalho, autoridade audaz com tempo impecável coloca a ambição numa cena reconhecível. Coragem acrescenta uma assinatura própria, enquanto a colaboração mede o alcance. O reconhecimento liga-se a um contributo visível e realmente útil.",
+      "finance": "No dinheiro, autoridade audaz com tempo impecável revela a diferença entre apetite e valor. Coragem favorece uma escolha com prazer e duração. Uma quantia medida mantém aberta a história material em vez de a fechar depressa.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "aries",
+      "language": "ru",
+      "general": "Воскресенье обретает собственный пульс через тему «смелая власть с безупречным чувством момента». Конкретный разговор или решение выводит качество «смелость» за пределы привычки, а тонкое напряжение сохраняет живую сцену. Это символическая погода, а не обещанное событие. Деликатный момент связан с мерой: лишняя демонстративность сделает интересное плоским. К вечеру точный жест оставляет более сильный след, чем громкое заявление, а незавершённый край дарит завтрашнему дню изящное начало.",
+      "love": "В любви тема «смелая власть с безупречным чувством момента» придаёт влечению необычный эмоциональный оттенок. Смелость становится нежностью с характером; одна беззащитная деталь сближает, не обещая определённости и не отнимая свободу.",
+      "work": "В работе тема «смелая власть с безупречным чувством момента» помещает амбицию в узнаваемую сцену. Смелость добавляет особую подпись, а сотрудничество проверяет масштаб. Признание связано с вкладом, который другие действительно видят и используют.",
+      "finance": "В деньгах тема «смелая власть с безупречным чувством момента» показывает разницу между аппетитом и ценностью. Смелость поддерживает выбор с удовольствием и запасом прочности. Соразмерная сумма оставляет материальную историю открытой, а не закрывает её поспешно.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "aries",
+      "language": "nl",
+      "general": "Zondag vindt een eigen hartslag via gedurfde autoriteit met feilloze timing. Een concreet gesprek of besluit laat moed voorbij de gewoonte bewegen, terwijl fijne spanning de scène wakker houdt. Dit is symbolisch weer, geen beloofde gebeurtenis. Het delicate punt is verhouding: te veel vertoon zou het werkelijk interessante vlak maken. Tegen de avond laat één precies gebaar meer indruk na dan een grootse verklaring, en de onafgewerkte rand geeft morgen een elegante opening.",
+      "love": "In de liefde geeft gedurfde autoriteit met feilloze timing aantrekkingskracht een ongebruikelijke emotionele kleur. Moed wordt tederheid met karakter; één onbewaakt detail brengt dichterbij zonder zekerheid te beloven of vrijheid weg te nemen.",
+      "work": "Op het werk plaatst gedurfde autoriteit met feilloze timing ambitie in een herkenbare scène. Moed voegt een eigen handtekening toe, terwijl samenwerking het bereik beproeft. Erkenning hoort bij een bijdrage die anderen werkelijk zien en gebruiken.",
+      "finance": "Bij geld toont gedurfde autoriteit met feilloze timing het verschil tussen trek en waarde. Moed kiest voor plezier met houdbaarheid. Een afgemeten bedrag houdt het materiële verhaal open in plaats van het haastig af te sluiten.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "taurus",
+      "language": "fr",
+      "general": "Le lointain vous fait signe avec une précision inhabituelle. Étude, voyage ou conviction gagne une ossature grâce au Soleil et à Mercure reçus en Capricorne, tandis que la chaleur lunaire en Lion ramène la question du foyer. Votre sens pratique refuse les départs sans adresse. La vigilance concerne une certitude trop confortable pour être interrogée. Ce dimanche, l’horizon n’exige pas de rompre les amarres : il demande seulement de savoir lesquelles accompagnent encore votre route.",
+      "love": "Une conversation sur l’ailleurs rapproche les sensibilités, surtout si elle respecte vos besoins d’ancrage. Le romantisme se glisse entre un projet partagé et un détail familier. La douceur n’empêche nullement l’aventure.",
+      "work": "Une compétence nouvelle donne de l’ampleur à un dossier déjà solide. Votre constance rassure les partenaires. L’ouverture devient crédible lorsqu’elle s’appuie sur une méthode transmissible et non sur le seul prestige de la nouveauté.",
+      "finance": "Formation, déplacement ou amélioration du foyer rivalisent dans vos envies. Le choix le plus séduisant n’est pas forcément le plus durable. Une priorité assumée évite que trois beaux projets se disputent la même réserve.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "taurus",
+      "language": "en",
+      "general": "A quiet contradiction gives Sunday its character: an horizon that respects its roots. In a domestic scene, exchange or private choice, practical steadiness notices what routine had hidden in plain sight. The atmosphere is neither warning nor promise; it is an invitation to read proportion. A modest decision can carry unexpected emotional weight. What remains by nightfall is not a lesson, but a more spacious view and the pleasant sense that one door has moved without being forced.",
+      "love": "In love, an horizon that respects its roots gives attraction an unusual emotional shade. Practical steadiness becomes tenderness with character; one unguarded detail draws people closer without promising certainty or taking away either person’s freedom.",
+      "work": "At work, an horizon that respects its roots places ambition in a recognisable scene. Practical steadiness adds a distinct signature, while collaboration tests its reach. Recognition is linked to a contribution people can actually see and use.",
+      "finance": "For money, an horizon that respects its roots exposes the difference between appetite and value. Practical steadiness favours a choice with both pleasure and staying power. A measured sum keeps the material story open rather than closing it.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "taurus",
+      "language": "de",
+      "general": "Ein leiser Widerspruch gibt dem Sonntag Charakter: Horizont mit Respekt vor den Wurzeln. In einer häuslichen Szene, einem Austausch oder einer privaten Wahl bemerkt praktische Beständigkeit, was die Gewohnheit sichtbar verborgen hatte. Die Stimmung ist weder Warnung noch Versprechen, sondern eine Einladung zum richtigen Maß. Eine kleine Entscheidung kann überraschendes Gefühl tragen. Am Abend bleibt keine Lektion, sondern ein weiterer Blick und das angenehme Gefühl, dass sich eine Tür ohne Druck bewegt hat.",
+      "love": "In der Liebe gibt Horizont mit Respekt vor den Wurzeln der Anziehung eine ungewöhnliche Gefühlsfarbe. Praktische beständigkeit wird Zärtlichkeit mit Charakter; ein ungeschütztes Detail bringt Menschen näher, ohne Gewissheit zu versprechen oder Freiheit zu nehmen.",
+      "work": "Im Beruf stellt Horizont mit Respekt vor den Wurzeln den Ehrgeiz in eine erkennbare Szene. Praktische beständigkeit gibt eine eigene Handschrift, während Zusammenarbeit ihre Reichweite prüft. Anerkennung verbindet sich mit einem Beitrag, den andere sehen und nutzen können.",
+      "finance": "Beim Geld zeigt Horizont mit Respekt vor den Wurzeln den Unterschied zwischen Appetit und Wert. Praktische beständigkeit bevorzugt eine Wahl mit Freude und Dauer. Eine maßvolle Summe hält die materielle Geschichte offen, statt sie vorschnell zu beenden.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "taurus",
+      "language": "es",
+      "general": "Una contradicción tranquila da carácter al domingo: un horizonte que respeta sus raíces. En una escena doméstica, un intercambio o una elección privada, estabilidad práctica descubre lo que la costumbre escondía a plena vista. El ambiente no es advertencia ni promesa, sino invitación a leer la proporción. Una decisión modesta puede llevar un peso emocional inesperado. Al anochecer no queda una lección, sino una mirada más amplia y la agradable sensación de que una puerta se movió sin forzarla.",
+      "love": "En el amor, un horizonte que respeta sus raíces da a la atracción un matiz emocional singular. Estabilidad práctica se vuelve ternura con carácter; un detalle sin defensas acerca sin prometer certezas ni restar libertad a nadie.",
+      "work": "En el trabajo, un horizonte que respeta sus raíces sitúa la ambición en una escena reconocible. Estabilidad práctica aporta una firma propia, mientras la colaboración mide su alcance. El reconocimiento se une a una contribución visible y realmente útil.",
+      "finance": "En dinero, un horizonte que respeta sus raíces revela la diferencia entre apetito y valor. Estabilidad práctica favorece una elección con placer y duración. Una suma medida mantiene abierta la historia material en vez de cerrarla deprisa.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "taurus",
+      "language": "it",
+      "general": "Una contraddizione quieta dà carattere alla domenica: un orizzonte che rispetta le radici. In una scena domestica, uno scambio o una scelta privata, stabilità concreta nota ciò che l’abitudine nascondeva in piena vista. L’atmosfera non è avvertimento né promessa, ma invito a leggere le proporzioni. Una decisione modesta può avere un peso emotivo inatteso. A sera non resta una lezione, ma uno sguardo più ampio e la piacevole sensazione che una porta si sia mossa senza forzarla.",
+      "love": "In amore, un orizzonte che rispetta le radici dà all’attrazione una sfumatura emotiva insolita. Stabilità concreta diventa tenerezza con carattere; un dettaglio senza difese avvicina senza promettere certezze né togliere libertà a nessuno.",
+      "work": "Nel lavoro, un orizzonte che rispetta le radici colloca l’ambizione in una scena riconoscibile. Stabilità concreta aggiunge una firma personale, mentre la collaborazione ne misura la portata. Il riconoscimento segue un contributo visibile e davvero utile.",
+      "finance": "Nel denaro, un orizzonte che rispetta le radici mostra la differenza tra appetito e valore. Stabilità concreta favorisce una scelta piacevole e durevole. Una somma misurata lascia aperta la storia materiale invece di chiuderla in fretta.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "taurus",
+      "language": "pt",
+      "general": "Uma contradição tranquila dá caráter ao domingo: um horizonte que respeita as raízes. Numa cena doméstica, troca ou escolha privada, estabilidade prática repara no que o hábito escondia à vista de todos. O ambiente não é aviso nem promessa, mas convite a ler a proporção. Uma decisão modesta pode trazer peso emocional inesperado. Ao anoitecer não fica uma lição, mas um olhar mais amplo e a sensação agradável de que uma porta se moveu sem ser forçada.",
+      "love": "No amor, um horizonte que respeita as raízes dá à atração uma tonalidade emocional singular. Estabilidade prática torna-se ternura com caráter; um detalhe sem defesas aproxima sem prometer certezas nem retirar liberdade a ninguém.",
+      "work": "No trabalho, um horizonte que respeita as raízes coloca a ambição numa cena reconhecível. Estabilidade prática acrescenta uma assinatura própria, enquanto a colaboração mede o alcance. O reconhecimento liga-se a um contributo visível e realmente útil.",
+      "finance": "No dinheiro, um horizonte que respeita as raízes revela a diferença entre apetite e valor. Estabilidade prática favorece uma escolha com prazer e duração. Uma quantia medida mantém aberta a história material em vez de a fechar depressa.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "taurus",
+      "language": "ru",
+      "general": "Тихое противоречие задаёт характер воскресенья: горизонт который уважает корни. В домашней сцене, обмене или личном выборе качество «практическая устойчивость» замечает то, что привычка прятала на виду. Атмосфера не предупреждает и не обещает, а предлагает почувствовать меру. Скромное решение может нести неожиданный эмоциональный вес. К вечеру остаётся не урок, а более просторный взгляд и приятное ощущение двери, которая сдвинулась без нажима.",
+      "love": "В любви тема «горизонт который уважает корни» придаёт влечению необычный эмоциональный оттенок. Практическая устойчивость становится нежностью с характером; одна беззащитная деталь сближает, не обещая определённости и не отнимая свободу.",
+      "work": "В работе тема «горизонт который уважает корни» помещает амбицию в узнаваемую сцену. Практическая устойчивость добавляет особую подпись, а сотрудничество проверяет масштаб. Признание связано с вкладом, который другие действительно видят и используют.",
+      "finance": "В деньгах тема «горизонт который уважает корни» показывает разницу между аппетитом и ценностью. Практическая устойчивость поддерживает выбор с удовольствием и запасом прочности. Соразмерная сумма оставляет материальную историю открытой, а не закрывает её поспешно.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "taurus",
+      "language": "nl",
+      "general": "Een stille tegenstelling geeft zondag karakter: een horizon die zijn wortels respecteert. In een huiselijke scène, uitwisseling of privékeuze merkt praktische standvastigheid op wat gewoonte openlijk verborgen hield. De sfeer is waarschuwing noch belofte, maar een uitnodiging om verhouding te lezen. Een bescheiden besluit kan onverwacht emotioneel gewicht dragen. Tegen de avond blijft geen les over, wel een ruimer uitzicht en het prettige gevoel dat een deur zonder dwang is verschoven.",
+      "love": "In de liefde geeft een horizon die zijn wortels respecteert aantrekkingskracht een ongebruikelijke emotionele kleur. Praktische standvastigheid wordt tederheid met karakter; één onbewaakt detail brengt dichterbij zonder zekerheid te beloven of vrijheid weg te nemen.",
+      "work": "Op het werk plaatst een horizon die zijn wortels respecteert ambitie in een herkenbare scène. Praktische standvastigheid voegt een eigen handtekening toe, terwijl samenwerking het bereik beproeft. Erkenning hoort bij een bijdrage die anderen werkelijk zien en gebruiken.",
+      "finance": "Bij geld toont een horizon die zijn wortels respecteert het verschil tussen trek en waarde. Praktische standvastigheid kiest voor plezier met houdbaarheid. Een afgemeten bedrag houdt het materiële verhaal open in plaats van het haastig af te sluiten.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "gemini",
+      "language": "fr",
+      "general": "Sous les mots légers circule aujourd’hui une question de confiance. Mercure en Capricorne, conjoint au Soleil selon le recalcul V4.1, invite symboliquement à regarder engagement, dette ou ressource partagée sans détour; la Lune en Lion garde pourtant le dialogue vivant. Votre curiosité sait changer d’angle. La vigilance apparaît lorsque l’esprit transforme l’intime en énigme brillante. Ce dimanche, la phrase la plus fine n’est pas celle qui esquive : c’est celle qui rend enfin le silence habitable.",
+      "love": "Un échange vif prend une profondeur inattendue. Le trouble vient autant de l’intelligence que de la proximité. Une confidence bien placée crée davantage d’intimité qu’une avalanche de messages séduisants laissés volontairement sans lendemain.",
+      "work": "Négociation, responsabilité ou partage d’informations réclame une formulation nette. Votre mobilité intellectuelle découvre plusieurs sorties possibles. L’accord gagne du poids quand chacun sait ce qu’il apporte, reçoit et assume réellement.",
+      "finance": "Une question de somme commune ou d’engagement récurrent revient au premier plan. Le détail contractuel mérite votre finesse. Une définition claire des limites protège la liberté de mouvement sans refroidir la confiance.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "gemini",
+      "language": "en",
+      "general": "The scene changes around trust expressed without verbal escape, first almost imperceptibly. Sunday lets curiosity connect a practical detail with a larger desire, and the resulting mood is curious, demanding and alive. No outcome is written in advance. The delicate point is to keep intensity from becoming theatre. One well-placed response gives the day its form. Later, the clearest line still contains enough mystery to feel personal rather than manufactured.",
+      "love": "In love, trust expressed without verbal escape gives attraction an unusual emotional shade. Curiosity becomes tenderness with character; one unguarded detail draws people closer without promising certainty or taking away either person’s freedom.",
+      "work": "At work, trust expressed without verbal escape places ambition in a recognisable scene. Curiosity adds a distinct signature, while collaboration tests its reach. Recognition is linked to a contribution people can actually see and use.",
+      "finance": "For money, trust expressed without verbal escape exposes the difference between appetite and value. Curiosity favours a choice with both pleasure and staying power. A measured sum keeps the material story open rather than closing it.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "gemini",
+      "language": "de",
+      "general": "Rund um Vertrauen ohne sprachliche Flucht verändert sich die Szene zunächst fast unmerklich. Der Sonntag lässt Neugier ein praktisches Detail mit einem größeren Wunsch verbinden; die Stimmung wird neugierig, anspruchsvoll und lebendig. Kein Ergebnis steht vorher fest. Der sensible Punkt ist, Intensität nicht zum Theater werden zu lassen. Eine gut gesetzte Antwort gibt dem Tag Form. Später enthält die klarste Linie noch genug Geheimnis, um persönlich statt hergestellt zu wirken.",
+      "love": "In der Liebe gibt Vertrauen ohne sprachliche Flucht der Anziehung eine ungewöhnliche Gefühlsfarbe. Neugier wird Zärtlichkeit mit Charakter; ein ungeschütztes Detail bringt Menschen näher, ohne Gewissheit zu versprechen oder Freiheit zu nehmen.",
+      "work": "Im Beruf stellt Vertrauen ohne sprachliche Flucht den Ehrgeiz in eine erkennbare Szene. Neugier gibt eine eigene Handschrift, während Zusammenarbeit ihre Reichweite prüft. Anerkennung verbindet sich mit einem Beitrag, den andere sehen und nutzen können.",
+      "finance": "Beim Geld zeigt Vertrauen ohne sprachliche Flucht den Unterschied zwischen Appetit und Wert. Neugier bevorzugt eine Wahl mit Freude und Dauer. Eine maßvolle Summe hält die materielle Geschichte offen, statt sie vorschnell zu beenden.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "gemini",
+      "language": "es",
+      "general": "La escena cambia alrededor de confianza sin escapatoria verbal, al principio casi imperceptiblemente. El domingo permite que curiosidad conecte un detalle práctico con un deseo mayor; el ambiente resulta curioso, exigente y vivo. Ningún desenlace está escrito. El punto delicado consiste en impedir que la intensidad se vuelva teatro. Una respuesta bien situada da forma al día. Después, la línea más clara conserva misterio suficiente para sentirse personal y no fabricada.",
+      "love": "En el amor, confianza sin escapatoria verbal da a la atracción un matiz emocional singular. Curiosidad se vuelve ternura con carácter; un detalle sin defensas acerca sin prometer certezas ni restar libertad a nadie.",
+      "work": "En el trabajo, confianza sin escapatoria verbal sitúa la ambición en una escena reconocible. Curiosidad aporta una firma propia, mientras la colaboración mide su alcance. El reconocimiento se une a una contribución visible y realmente útil.",
+      "finance": "En dinero, confianza sin escapatoria verbal revela la diferencia entre apetito y valor. Curiosidad favorece una elección con placer y duración. Una suma medida mantiene abierta la historia material en vez de cerrarla deprisa.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "gemini",
+      "language": "it",
+      "general": "La scena cambia intorno a fiducia senza fuga verbale, dapprima quasi impercettibilmente. La domenica permette a curiosità di collegare un dettaglio pratico a un desiderio più grande; l’atmosfera diventa curiosa, esigente e viva. Nessun esito è già scritto. Il punto delicato è impedire all’intensità di diventare teatro. Una risposta ben posta dà forma al giorno. Più tardi, la linea più chiara conserva abbastanza mistero da sembrare personale e non costruita.",
+      "love": "In amore, fiducia senza fuga verbale dà all’attrazione una sfumatura emotiva insolita. Curiosità diventa tenerezza con carattere; un dettaglio senza difese avvicina senza promettere certezze né togliere libertà a nessuno.",
+      "work": "Nel lavoro, fiducia senza fuga verbale colloca l’ambizione in una scena riconoscibile. Curiosità aggiunge una firma personale, mentre la collaborazione ne misura la portata. Il riconoscimento segue un contributo visibile e davvero utile.",
+      "finance": "Nel denaro, fiducia senza fuga verbale mostra la differenza tra appetito e valore. Curiosità favorisce una scelta piacevole e durevole. Una somma misurata lascia aperta la storia materiale invece di chiuderla in fretta.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "gemini",
+      "language": "pt",
+      "general": "A cena muda em torno de confiança sem fuga verbal, primeiro quase impercetivelmente. O domingo permite que curiosidade ligue um detalhe prático a um desejo maior; o ambiente torna-se curioso, exigente e vivo. Nenhum desfecho está escrito. O ponto delicado é impedir que a intensidade se transforme em teatro. Uma resposta bem colocada dá forma ao dia. Mais tarde, a linha mais clara conserva mistério suficiente para parecer pessoal e não fabricada.",
+      "love": "No amor, confiança sem fuga verbal dá à atração uma tonalidade emocional singular. Curiosidade torna-se ternura com caráter; um detalhe sem defesas aproxima sem prometer certezas nem retirar liberdade a ninguém.",
+      "work": "No trabalho, confiança sem fuga verbal coloca a ambição numa cena reconhecível. Curiosidade acrescenta uma assinatura própria, enquanto a colaboração mede o alcance. O reconhecimento liga-se a um contributo visível e realmente útil.",
+      "finance": "No dinheiro, confiança sem fuga verbal revela a diferença entre apetite e valor. Curiosidade favorece uma escolha com prazer e duração. Uma quantia medida mantém aberta a história material em vez de a fechar depressa.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "gemini",
+      "language": "ru",
+      "general": "Вокруг темы «доверие без словесного побега» сцена меняется сначала почти незаметно. Воскресенье позволяет качеству «любопытство» связать практическую деталь с большим желанием; атмосфера становится любопытной, требовательной и живой. Итог не написан заранее. Важно не превратить интенсивность в театр. Один точный ответ придаёт дню форму. Позже самая ясная линия сохраняет достаточно тайны, чтобы звучать лично, а не искусственно.",
+      "love": "В любви тема «доверие без словесного побега» придаёт влечению необычный эмоциональный оттенок. Любопытство становится нежностью с характером; одна беззащитная деталь сближает, не обещая определённости и не отнимая свободу.",
+      "work": "В работе тема «доверие без словесного побега» помещает амбицию в узнаваемую сцену. Любопытство добавляет особую подпись, а сотрудничество проверяет масштаб. Признание связано с вкладом, который другие действительно видят и используют.",
+      "finance": "В деньгах тема «доверие без словесного побега» показывает разницу между аппетитом и ценностью. Любопытство поддерживает выбор с удовольствием и запасом прочности. Соразмерная сумма оставляет материальную историю открытой, а не закрывает её поспешно.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "gemini",
+      "language": "nl",
+      "general": "Rond vertrouwen zonder verbale ontsnapping verandert de scène eerst bijna onmerkbaar. Zondag laat nieuwsgierigheid een praktisch detail met een groter verlangen verbinden; de stemming wordt nieuwsgierig, veeleisend en levend. Geen afloop ligt vast. Het delicate punt is intensiteit niet in theater te laten veranderen. Eén goed geplaatst antwoord geeft de dag vorm. Later bevat de helderste lijn genoeg mysterie om persoonlijk in plaats van gemaakt te voelen.",
+      "love": "In de liefde geeft vertrouwen zonder verbale ontsnapping aantrekkingskracht een ongebruikelijke emotionele kleur. Nieuwsgierigheid wordt tederheid met karakter; één onbewaakt detail brengt dichterbij zonder zekerheid te beloven of vrijheid weg te nemen.",
+      "work": "Op het werk plaatst vertrouwen zonder verbale ontsnapping ambitie in een herkenbare scène. Nieuwsgierigheid voegt een eigen handtekening toe, terwijl samenwerking het bereik beproeft. Erkenning hoort bij een bijdrage die anderen werkelijk zien en gebruiken.",
+      "finance": "Bij geld toont vertrouwen zonder verbale ontsnapping het verschil tussen trek en waarde. Nieuwsgierigheid kiest voor plezier met houdbaarheid. Een afgemeten bedrag houdt het materiële verhaal open in plaats van het haastig af te sluiten.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "cancer",
+      "language": "fr",
+      "general": "Le miroir des autres devient plus précis, et peut-être plus lumineux. Soleil et Mercure en Capricorne structurent symboliquement le face-à-face, tandis que la conjonction recalculée de la Lune et de Jupiter en Lion amplifie le besoin d’être reconnu à sa juste valeur. Votre sensibilité perçoit les nuances avant les mots. La vigilance concerne l’accord accepté pour préserver l’ambiance. Ce dimanche, le lien juste ne gomme aucune voix : il invente une acoustique où chacune reste audible.",
+      "love": "Une présence affirmée vous attire autant qu’elle vous interroge. La tendresse réclame de la place, pas une victoire. Le rapprochement devient chaleureux lorsque l’admiration circule dans les deux sens et laisse respirer les différences.",
+      "work": "Un partenaire ou un interlocuteur met les termes de la collaboration en relief. Votre finesse relationnelle révèle l’enjeu caché. La coopération mûrit lorsqu’elle distingue clairement loyauté, disponibilité et responsabilité professionnelle.",
+      "finance": "Une décision à deux touche au confort, au prestige ou à la sécurité. Votre générosité garde sa beauté lorsqu’elle reste choisie. Une contribution équilibrée protège la relation autant que les ressources communes.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "cancer",
+      "language": "en",
+      "general": "A concrete conversation or decision lets sensitivity move beyond habit, while a subtle tension keeps the scene awake. This is symbolic weather, not a promised event. The delicate point lies in proportion: too much display would flatten what is genuinely interesting. By evening, one precise gesture leaves a stronger impression than a grand declaration, and the unfinished edge gives tomorrow somewhere elegant to begin.. Sunday acquires its own pulse through equal value inside partnership",
+      "love": "In love, equal value inside partnership gives attraction an unusual emotional shade. Sensitivity becomes tenderness with character; one unguarded detail draws people closer without promising certainty or taking away either person’s freedom.",
+      "work": "At work, equal value inside partnership places ambition in a recognisable scene. Sensitivity adds a distinct signature, while collaboration tests its reach. Recognition is linked to a contribution people can actually see and use.",
+      "finance": "For money, equal value inside partnership exposes the difference between appetite and value. Sensitivity favours a choice with both pleasure and staying power. A measured sum keeps the material story open rather than closing it.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "cancer",
+      "language": "de",
+      "general": "Ein konkretes Gespräch oder eine Entscheidung führt Feingefühl über Gewohnheiten hinaus, während eine feine Spannung die Szene wach hält. Das ist symbolisches Wetter, kein versprochenes Ereignis. Der sensible Punkt liegt im Maß: Zu viel Inszenierung würde das Interessante glätten. Am Abend hinterlässt eine genaue Geste mehr Eindruck als eine große Erklärung, und die offene Kante gibt dem Morgen einen eleganten Anfang.. Der Sonntag findet seinen eigenen Puls durch gleicher Wert in der Partnerschaft",
+      "love": "In der Liebe gibt gleicher Wert in der Partnerschaft der Anziehung eine ungewöhnliche Gefühlsfarbe. Feingefühl wird Zärtlichkeit mit Charakter; ein ungeschütztes Detail bringt Menschen näher, ohne Gewissheit zu versprechen oder Freiheit zu nehmen.",
+      "work": "Im Beruf stellt gleicher Wert in der Partnerschaft den Ehrgeiz in eine erkennbare Szene. Feingefühl gibt eine eigene Handschrift, während Zusammenarbeit ihre Reichweite prüft. Anerkennung verbindet sich mit einem Beitrag, den andere sehen und nutzen können.",
+      "finance": "Beim Geld zeigt gleicher Wert in der Partnerschaft den Unterschied zwischen Appetit und Wert. Feingefühl bevorzugt eine Wahl mit Freude und Dauer. Eine maßvolle Summe hält die materielle Geschichte offen, statt sie vorschnell zu beenden.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "cancer",
+      "language": "es",
+      "general": "Una conversación o decisión concreta permite que sensibilidad salga de la costumbre, mientras una tensión sutil mantiene despierta la escena. Es clima simbólico, no un acontecimiento prometido. El punto delicado está en la proporción: demasiado espectáculo aplanaría lo interesante. Al anochecer, un gesto preciso deja más huella que una gran declaración, y el borde inacabado ofrece a mañana un comienzo elegante.. El domingo encuentra su pulso propio a través de igual valor dentro de la pareja",
+      "love": "En el amor, igual valor dentro de la pareja da a la atracción un matiz emocional singular. Sensibilidad se vuelve ternura con carácter; un detalle sin defensas acerca sin prometer certezas ni restar libertad a nadie.",
+      "work": "En el trabajo, igual valor dentro de la pareja sitúa la ambición en una escena reconocible. Sensibilidad aporta una firma propia, mientras la colaboración mide su alcance. El reconocimiento se une a una contribución visible y realmente útil.",
+      "finance": "En dinero, igual valor dentro de la pareja revela la diferencia entre apetito y valor. Sensibilidad favorece una elección con placer y duración. Una suma medida mantiene abierta la historia material en vez de cerrarla deprisa.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "cancer",
+      "language": "it",
+      "general": "Una conversazione o decisione concreta permette a sensibilità di uscire dall’abitudine, mentre una tensione sottile tiene sveglia la scena. È un clima simbolico, non un evento promesso. Il punto delicato è la proporzione: troppo spettacolo renderebbe piatto ciò che intriga. A sera, un gesto preciso lascia più traccia di una grande dichiarazione, e il margine incompiuto offre a domani un inizio elegante.. La domenica trova il proprio ritmo attraverso pari valore dentro la coppia",
+      "love": "In amore, pari valore dentro la coppia dà all’attrazione una sfumatura emotiva insolita. Sensibilità diventa tenerezza con carattere; un dettaglio senza difese avvicina senza promettere certezze né togliere libertà a nessuno.",
+      "work": "Nel lavoro, pari valore dentro la coppia colloca l’ambizione in una scena riconoscibile. Sensibilità aggiunge una firma personale, mentre la collaborazione ne misura la portata. Il riconoscimento segue un contributo visibile e davvero utile.",
+      "finance": "Nel denaro, pari valore dentro la coppia mostra la differenza tra appetito e valore. Sensibilità favorisce una scelta piacevole e durevole. Una somma misurata lascia aperta la storia materiale invece di chiuderla in fretta.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "cancer",
+      "language": "pt",
+      "general": "Uma conversa ou decisão concreta permite que sensibilidade saia do hábito, enquanto uma tensão subtil mantém a cena desperta. É clima simbólico, não um acontecimento prometido. O ponto delicado está na proporção: demasiado espetáculo tornaria banal o que interessa. Ao anoitecer, um gesto preciso deixa mais marca do que uma grande declaração, e a margem inacabada oferece a amanhã um início elegante.. O domingo encontra o seu pulso através de igual valor dentro da parceria",
+      "love": "No amor, igual valor dentro da parceria dá à atração uma tonalidade emocional singular. Sensibilidade torna-se ternura com caráter; um detalhe sem defesas aproxima sem prometer certezas nem retirar liberdade a ninguém.",
+      "work": "No trabalho, igual valor dentro da parceria coloca a ambição numa cena reconhecível. Sensibilidade acrescenta uma assinatura própria, enquanto a colaboração mede o alcance. O reconhecimento liga-se a um contributo visível e realmente útil.",
+      "finance": "No dinheiro, igual valor dentro da parceria revela a diferença entre apetite e valor. Sensibilidade favorece uma escolha com prazer e duração. Uma quantia medida mantém aberta a história material em vez de a fechar depressa.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "cancer",
+      "language": "ru",
+      "general": "Конкретный разговор или решение выводит качество «чуткость» за пределы привычки, а тонкое напряжение сохраняет живую сцену. Это символическая погода, а не обещанное событие. Деликатный момент связан с мерой: лишняя демонстративность сделает интересное плоским. К вечеру точный жест оставляет более сильный след, чем громкое заявление, а незавершённый край дарит завтрашнему дню изящное начало.. Воскресенье обретает собственный пульс через тему «равная ценность внутри партнёрства»",
+      "love": "В любви тема «равная ценность внутри партнёрства» придаёт влечению необычный эмоциональный оттенок. Чуткость становится нежностью с характером; одна беззащитная деталь сближает, не обещая определённости и не отнимая свободу.",
+      "work": "В работе тема «равная ценность внутри партнёрства» помещает амбицию в узнаваемую сцену. Чуткость добавляет особую подпись, а сотрудничество проверяет масштаб. Признание связано с вкладом, который другие действительно видят и используют.",
+      "finance": "В деньгах тема «равная ценность внутри партнёрства» показывает разницу между аппетитом и ценностью. Чуткость поддерживает выбор с удовольствием и запасом прочности. Соразмерная сумма оставляет материальную историю открытой, а не закрывает её поспешно.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "cancer",
+      "language": "nl",
+      "general": "Een concreet gesprek of besluit laat gevoeligheid voorbij de gewoonte bewegen, terwijl fijne spanning de scène wakker houdt. Dit is symbolisch weer, geen beloofde gebeurtenis. Het delicate punt is verhouding: te veel vertoon zou het werkelijk interessante vlak maken. Tegen de avond laat één precies gebaar meer indruk na dan een grootse verklaring, en de onafgewerkte rand geeft morgen een elegante opening.. Zondag vindt een eigen hartslag via gelijke waarde binnen partnerschap",
+      "love": "In de liefde geeft gelijke waarde binnen partnerschap aantrekkingskracht een ongebruikelijke emotionele kleur. Gevoeligheid wordt tederheid met karakter; één onbewaakt detail brengt dichterbij zonder zekerheid te beloven of vrijheid weg te nemen.",
+      "work": "Op het werk plaatst gelijke waarde binnen partnerschap ambitie in een herkenbare scène. Gevoeligheid voegt een eigen handtekening toe, terwijl samenwerking het bereik beproeft. Erkenning hoort bij een bijdrage die anderen werkelijk zien en gebruiken.",
+      "finance": "Bij geld toont gelijke waarde binnen partnerschap het verschil tussen trek en waarde. Gevoeligheid kiest voor plezier met houdbaarheid. Een afgemeten bedrag houdt het materiële verhaal open in plaats van het haastig af te sluiten.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "leo",
+      "language": "fr",
+      "general": "La journée possède votre couleur, mais elle ne vous offre pas un simple projecteur. La Lune rejoint symboliquement Jupiter dans votre signe, amplifiant créativité et présence, tandis que Soleil et Mercure en Capricorne réclament une maîtrise du quotidien. Votre générosité peut métamorphoser une tâche ordinaire en geste d’auteur. La vigilance porte sur l’excès qui masque la fatigue. Ce dimanche, briller signifie peut-être donner du relief à ce que personne ne songeait encore à regarder.",
+      "love": "Le cœur veut de la chaleur, du jeu et une admiration sans ambiguïté. Votre magnétisme se remarque naturellement. La complicité devient plus savoureuse lorsqu’un éclat de vulnérabilité traverse la superbe sans lui retirer son charme.",
+      "work": "Une mission concrète bénéficie de votre sens de la mise en scène. La créativité attire l’attention, la régularité lui donne une suite. La reconnaissance s’installe lorsque le talent embellit aussi l’effort collectif.",
+      "finance": "Plaisir, apparence ou loisir stimule une envie généreuse. L’achat idéal conjugue éclat et usage réel. Un budget gardé en coulisses permet à la fête de rester belle après le dernier applaudissement.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "leo",
+      "language": "en",
+      "general": "In a domestic scene, exchange or private choice, generosity notices what routine had hidden in plain sight. The atmosphere is neither warning nor promise; it is an invitation to read proportion. A modest decision can carry unexpected emotional weight. What remains by nightfall is not a lesson, but a more spacious view and the pleasant sense that one door has moved without being forced.. A quiet contradiction gives Sunday its character: radiance devoted to daily craft",
+      "love": "In love, radiance devoted to daily craft gives attraction an unusual emotional shade. Generosity becomes tenderness with character; one unguarded detail draws people closer without promising certainty or taking away either person’s freedom.",
+      "work": "At work, radiance devoted to daily craft places ambition in a recognisable scene. Generosity adds a distinct signature, while collaboration tests its reach. Recognition is linked to a contribution people can actually see and use.",
+      "finance": "For money, radiance devoted to daily craft exposes the difference between appetite and value. Generosity favours a choice with both pleasure and staying power. A measured sum keeps the material story open rather than closing it.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "leo",
+      "language": "de",
+      "general": "In einer häuslichen Szene, einem Austausch oder einer privaten Wahl bemerkt Großzügigkeit, was die Gewohnheit sichtbar verborgen hatte. Die Stimmung ist weder Warnung noch Versprechen, sondern eine Einladung zum richtigen Maß. Eine kleine Entscheidung kann überraschendes Gefühl tragen. Am Abend bleibt keine Lektion, sondern ein weiterer Blick und das angenehme Gefühl, dass sich eine Tür ohne Druck bewegt hat.. Ein leiser Widerspruch gibt dem Sonntag Charakter: Glanz im Dienst des täglichen Handwerks",
+      "love": "In der Liebe gibt Glanz im Dienst des täglichen Handwerks der Anziehung eine ungewöhnliche Gefühlsfarbe. Großzügigkeit wird Zärtlichkeit mit Charakter; ein ungeschütztes Detail bringt Menschen näher, ohne Gewissheit zu versprechen oder Freiheit zu nehmen.",
+      "work": "Im Beruf stellt Glanz im Dienst des täglichen Handwerks den Ehrgeiz in eine erkennbare Szene. Großzügigkeit gibt eine eigene Handschrift, während Zusammenarbeit ihre Reichweite prüft. Anerkennung verbindet sich mit einem Beitrag, den andere sehen und nutzen können.",
+      "finance": "Beim Geld zeigt Glanz im Dienst des täglichen Handwerks den Unterschied zwischen Appetit und Wert. Großzügigkeit bevorzugt eine Wahl mit Freude und Dauer. Eine maßvolle Summe hält die materielle Geschichte offen, statt sie vorschnell zu beenden.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "leo",
+      "language": "es",
+      "general": "En una escena doméstica, un intercambio o una elección privada, generosidad descubre lo que la costumbre escondía a plena vista. El ambiente no es advertencia ni promesa, sino invitación a leer la proporción. Una decisión modesta puede llevar un peso emocional inesperado. Al anochecer no queda una lección, sino una mirada más amplia y la agradable sensación de que una puerta se movió sin forzarla.. Una contradicción tranquila da carácter al domingo: brillo dedicado al oficio cotidiano",
+      "love": "En el amor, brillo dedicado al oficio cotidiano da a la atracción un matiz emocional singular. Generosidad se vuelve ternura con carácter; un detalle sin defensas acerca sin prometer certezas ni restar libertad a nadie.",
+      "work": "En el trabajo, brillo dedicado al oficio cotidiano sitúa la ambición en una escena reconocible. Generosidad aporta una firma propia, mientras la colaboración mide su alcance. El reconocimiento se une a una contribución visible y realmente útil.",
+      "finance": "En dinero, brillo dedicado al oficio cotidiano revela la diferencia entre apetito y valor. Generosidad favorece una elección con placer y duración. Una suma medida mantiene abierta la historia material en vez de cerrarla deprisa.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "leo",
+      "language": "it",
+      "general": "In una scena domestica, uno scambio o una scelta privata, generosità nota ciò che l’abitudine nascondeva in piena vista. L’atmosfera non è avvertimento né promessa, ma invito a leggere le proporzioni. Una decisione modesta può avere un peso emotivo inatteso. A sera non resta una lezione, ma uno sguardo più ampio e la piacevole sensazione che una porta si sia mossa senza forzarla.. Una contraddizione quieta dà carattere alla domenica: splendore dedicato al mestiere quotidiano",
+      "love": "In amore, splendore dedicato al mestiere quotidiano dà all’attrazione una sfumatura emotiva insolita. Generosità diventa tenerezza con carattere; un dettaglio senza difese avvicina senza promettere certezze né togliere libertà a nessuno.",
+      "work": "Nel lavoro, splendore dedicato al mestiere quotidiano colloca l’ambizione in una scena riconoscibile. Generosità aggiunge una firma personale, mentre la collaborazione ne misura la portata. Il riconoscimento segue un contributo visibile e davvero utile.",
+      "finance": "Nel denaro, splendore dedicato al mestiere quotidiano mostra la differenza tra appetito e valore. Generosità favorisce una scelta piacevole e durevole. Una somma misurata lascia aperta la storia materiale invece di chiuderla in fretta.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "leo",
+      "language": "pt",
+      "general": "Numa cena doméstica, troca ou escolha privada, generosidade repara no que o hábito escondia à vista de todos. O ambiente não é aviso nem promessa, mas convite a ler a proporção. Uma decisão modesta pode trazer peso emocional inesperado. Ao anoitecer não fica uma lição, mas um olhar mais amplo e a sensação agradável de que uma porta se moveu sem ser forçada.. Uma contradição tranquila dá caráter ao domingo: brilho dedicado ao ofício quotidiano",
+      "love": "No amor, brilho dedicado ao ofício quotidiano dá à atração uma tonalidade emocional singular. Generosidade torna-se ternura com caráter; um detalhe sem defesas aproxima sem prometer certezas nem retirar liberdade a ninguém.",
+      "work": "No trabalho, brilho dedicado ao ofício quotidiano coloca a ambição numa cena reconhecível. Generosidade acrescenta uma assinatura própria, enquanto a colaboração mede o alcance. O reconhecimento liga-se a um contributo visível e realmente útil.",
+      "finance": "No dinheiro, brilho dedicado ao ofício quotidiano revela a diferença entre apetite e valor. Generosidade favorece uma escolha com prazer e duração. Uma quantia medida mantém aberta a história material em vez de a fechar depressa.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "leo",
+      "language": "ru",
+      "general": "В домашней сцене, обмене или личном выборе качество «щедрость» замечает то, что привычка прятала на виду. Атмосфера не предупреждает и не обещает, а предлагает почувствовать меру. Скромное решение может нести неожиданный эмоциональный вес. К вечеру остаётся не урок, а более просторный взгляд и приятное ощущение двери, которая сдвинулась без нажима.. Тихое противоречие задаёт характер воскресенья: сияние отданное ежедневному мастерству",
+      "love": "В любви тема «сияние отданное ежедневному мастерству» придаёт влечению необычный эмоциональный оттенок. Щедрость становится нежностью с характером; одна беззащитная деталь сближает, не обещая определённости и не отнимая свободу.",
+      "work": "В работе тема «сияние отданное ежедневному мастерству» помещает амбицию в узнаваемую сцену. Щедрость добавляет особую подпись, а сотрудничество проверяет масштаб. Признание связано с вкладом, который другие действительно видят и используют.",
+      "finance": "В деньгах тема «сияние отданное ежедневному мастерству» показывает разницу между аппетитом и ценностью. Щедрость поддерживает выбор с удовольствием и запасом прочности. Соразмерная сумма оставляет материальную историю открытой, а не закрывает её поспешно.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "leo",
+      "language": "nl",
+      "general": "In een huiselijke scène, uitwisseling of privékeuze merkt gulheid op wat gewoonte openlijk verborgen hield. De sfeer is waarschuwing noch belofte, maar een uitnodiging om verhouding te lezen. Een bescheiden besluit kan onverwacht emotioneel gewicht dragen. Tegen de avond blijft geen les over, wel een ruimer uitzicht en het prettige gevoel dat een deur zonder dwang is verschoven.. Een stille tegenstelling geeft zondag karakter: glans in dienst van dagelijks vakmanschap",
+      "love": "In de liefde geeft glans in dienst van dagelijks vakmanschap aantrekkingskracht een ongebruikelijke emotionele kleur. Gulheid wordt tederheid met karakter; één onbewaakt detail brengt dichterbij zonder zekerheid te beloven of vrijheid weg te nemen.",
+      "work": "Op het werk plaatst glans in dienst van dagelijks vakmanschap ambitie in een herkenbare scène. Gulheid voegt een eigen handtekening toe, terwijl samenwerking het bereik beproeft. Erkenning hoort bij een bijdrage die anderen werkelijk zien en gebruiken.",
+      "finance": "Bij geld toont glans in dienst van dagelijks vakmanschap het verschil tussen trek en waarde. Gulheid kiest voor plezier met houdbaarheid. Een afgemeten bedrag houdt het materiële verhaal open in plaats van het haastig af te sluiten.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "virgo",
+      "language": "fr",
+      "general": "Une idée imparfaite réclame le droit d’exister en pleine lumière. Soleil et Mercure en Capricorne donnent symboliquement une forme au plaisir créatif, tandis que Mars dans votre signe soutient le geste précis. Votre regard distingue chaque couture; il peut aussi oublier l’allure d’ensemble. La vigilance concerne la correction devenue refuge. Ce dimanche, l’œuvre n’a pas besoin d’être irréprochable pour émouvoir. Elle gagne même une élégance rare lorsque la main reste visible derrière la finition.",
+      "love": "Un détail, une inflexion, une hésitation tendre suffit à éveiller votre intérêt. Le désir refuse les démonstrations trop lisses. Une imperfection assumée rend la proximité plus vivante et libère un rire délicieusement complice.",
+      "work": "Une proposition créative approche du moment où elle doit rencontrer des regards extérieurs. Votre précision lui donne sa tenue. Les retours deviennent fertiles lorsqu’ils prolongent l’élan au lieu de rouvrir indéfiniment le chantier.",
+      "finance": "Matériel spécialisé, art ou loisir sollicite votre exigence. Toutes les options parfaites ne sont pas également utiles. Une version bien choisie laisse des ressources pour l’expérience, la pratique et la diffusion.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "virgo",
+      "language": "en",
+      "general": "Sunday lets precision connect a practical detail with a larger desire, and the resulting mood is curious, demanding and alive. No outcome is written in advance. The delicate point is to keep intensity from becoming theatre. One well-placed response gives the day its form. Later, the clearest line still contains enough mystery to feel personal rather than manufactured.. The scene changes around living work released from perfection, first almost imperceptibly",
+      "love": "In love, living work released from perfection gives attraction an unusual emotional shade. Precision becomes tenderness with character; one unguarded detail draws people closer without promising certainty or taking away either person’s freedom.",
+      "work": "At work, living work released from perfection places ambition in a recognisable scene. Precision adds a distinct signature, while collaboration tests its reach. Recognition is linked to a contribution people can actually see and use.",
+      "finance": "For money, living work released from perfection exposes the difference between appetite and value. Precision favours a choice with both pleasure and staying power. A measured sum keeps the material story open rather than closing it.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "virgo",
+      "language": "de",
+      "general": "Der Sonntag lässt Genauigkeit ein praktisches Detail mit einem größeren Wunsch verbinden; die Stimmung wird neugierig, anspruchsvoll und lebendig. Kein Ergebnis steht vorher fest. Der sensible Punkt ist, Intensität nicht zum Theater werden zu lassen. Eine gut gesetzte Antwort gibt dem Tag Form. Später enthält die klarste Linie noch genug Geheimnis, um persönlich statt hergestellt zu wirken.. Rund um lebendige Arbeit jenseits der Perfektion verändert sich die Szene zunächst fast unmerklich",
+      "love": "In der Liebe gibt lebendige Arbeit jenseits der Perfektion der Anziehung eine ungewöhnliche Gefühlsfarbe. Genauigkeit wird Zärtlichkeit mit Charakter; ein ungeschütztes Detail bringt Menschen näher, ohne Gewissheit zu versprechen oder Freiheit zu nehmen.",
+      "work": "Im Beruf stellt lebendige Arbeit jenseits der Perfektion den Ehrgeiz in eine erkennbare Szene. Genauigkeit gibt eine eigene Handschrift, während Zusammenarbeit ihre Reichweite prüft. Anerkennung verbindet sich mit einem Beitrag, den andere sehen und nutzen können.",
+      "finance": "Beim Geld zeigt lebendige Arbeit jenseits der Perfektion den Unterschied zwischen Appetit und Wert. Genauigkeit bevorzugt eine Wahl mit Freude und Dauer. Eine maßvolle Summe hält die materielle Geschichte offen, statt sie vorschnell zu beenden.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "virgo",
+      "language": "es",
+      "general": "El domingo permite que precisión conecte un detalle práctico con un deseo mayor; el ambiente resulta curioso, exigente y vivo. Ningún desenlace está escrito. El punto delicado consiste en impedir que la intensidad se vuelva teatro. Una respuesta bien situada da forma al día. Después, la línea más clara conserva misterio suficiente para sentirse personal y no fabricada.. La escena cambia alrededor de una obra viva liberada de la perfección, al principio casi imperceptiblemente",
+      "love": "En el amor, una obra viva liberada de la perfección da a la atracción un matiz emocional singular. Precisión se vuelve ternura con carácter; un detalle sin defensas acerca sin prometer certezas ni restar libertad a nadie.",
+      "work": "En el trabajo, una obra viva liberada de la perfección sitúa la ambición en una escena reconocible. Precisión aporta una firma propia, mientras la colaboración mide su alcance. El reconocimiento se une a una contribución visible y realmente útil.",
+      "finance": "En dinero, una obra viva liberada de la perfección revela la diferencia entre apetito y valor. Precisión favorece una elección con placer y duración. Una suma medida mantiene abierta la historia material en vez de cerrarla deprisa.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "virgo",
+      "language": "it",
+      "general": "La domenica permette a precisione di collegare un dettaglio pratico a un desiderio più grande; l’atmosfera diventa curiosa, esigente e viva. Nessun esito è già scritto. Il punto delicato è impedire all’intensità di diventare teatro. Una risposta ben posta dà forma al giorno. Più tardi, la linea più chiara conserva abbastanza mistero da sembrare personale e non costruita.. La scena cambia intorno a un’opera viva liberata dalla perfezione, dapprima quasi impercettibilmente",
+      "love": "In amore, un’opera viva liberata dalla perfezione dà all’attrazione una sfumatura emotiva insolita. Precisione diventa tenerezza con carattere; un dettaglio senza difese avvicina senza promettere certezze né togliere libertà a nessuno.",
+      "work": "Nel lavoro, un’opera viva liberata dalla perfezione colloca l’ambizione in una scena riconoscibile. Precisione aggiunge una firma personale, mentre la collaborazione ne misura la portata. Il riconoscimento segue un contributo visibile e davvero utile.",
+      "finance": "Nel denaro, un’opera viva liberata dalla perfezione mostra la differenza tra appetito e valore. Precisione favorisce una scelta piacevole e durevole. Una somma misurata lascia aperta la storia materiale invece di chiuderla in fretta.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "virgo",
+      "language": "pt",
+      "general": "O domingo permite que precisão ligue um detalhe prático a um desejo maior; o ambiente torna-se curioso, exigente e vivo. Nenhum desfecho está escrito. O ponto delicado é impedir que a intensidade se transforme em teatro. Uma resposta bem colocada dá forma ao dia. Mais tarde, a linha mais clara conserva mistério suficiente para parecer pessoal e não fabricada.. A cena muda em torno de uma obra viva liberta da perfeição, primeiro quase impercetivelmente",
+      "love": "No amor, uma obra viva liberta da perfeição dá à atração uma tonalidade emocional singular. Precisão torna-se ternura com caráter; um detalhe sem defesas aproxima sem prometer certezas nem retirar liberdade a ninguém.",
+      "work": "No trabalho, uma obra viva liberta da perfeição coloca a ambição numa cena reconhecível. Precisão acrescenta uma assinatura própria, enquanto a colaboração mede o alcance. O reconhecimento liga-se a um contributo visível e realmente útil.",
+      "finance": "No dinheiro, uma obra viva liberta da perfeição revela a diferença entre apetite e valor. Precisão favorece uma escolha com prazer e duração. Uma quantia medida mantém aberta a história material em vez de a fechar depressa.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "virgo",
+      "language": "ru",
+      "general": "Воскресенье позволяет качеству «точность» связать практическую деталь с большим желанием; атмосфера становится любопытной, требовательной и живой. Итог не написан заранее. Важно не превратить интенсивность в театр. Один точный ответ придаёт дню форму. Позже самая ясная линия сохраняет достаточно тайны, чтобы звучать лично, а не искусственно.. Вокруг темы «живая работа освобождённая от совершенства» сцена меняется сначала почти незаметно",
+      "love": "В любви тема «живая работа освобождённая от совершенства» придаёт влечению необычный эмоциональный оттенок. Точность становится нежностью с характером; одна беззащитная деталь сближает, не обещая определённости и не отнимая свободу.",
+      "work": "В работе тема «живая работа освобождённая от совершенства» помещает амбицию в узнаваемую сцену. Точность добавляет особую подпись, а сотрудничество проверяет масштаб. Признание связано с вкладом, который другие действительно видят и используют.",
+      "finance": "В деньгах тема «живая работа освобождённая от совершенства» показывает разницу между аппетитом и ценностью. Точность поддерживает выбор с удовольствием и запасом прочности. Соразмерная сумма оставляет материальную историю открытой, а не закрывает её поспешно.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "virgo",
+      "language": "nl",
+      "general": "Zondag laat nauwkeurigheid een praktisch detail met een groter verlangen verbinden; de stemming wordt nieuwsgierig, veeleisend en levend. Geen afloop ligt vast. Het delicate punt is intensiteit niet in theater te laten veranderen. Eén goed geplaatst antwoord geeft de dag vorm. Later bevat de helderste lijn genoeg mysterie om persoonlijk in plaats van gemaakt te voelen.. Rond levend werk bevrijd van perfectie verandert de scène eerst bijna onmerkbaar",
+      "love": "In de liefde geeft levend werk bevrijd van perfectie aantrekkingskracht een ongebruikelijke emotionele kleur. Nauwkeurigheid wordt tederheid met karakter; één onbewaakt detail brengt dichterbij zonder zekerheid te beloven of vrijheid weg te nemen.",
+      "work": "Op het werk plaatst levend werk bevrijd van perfectie ambitie in een herkenbare scène. Nauwkeurigheid voegt een eigen handtekening toe, terwijl samenwerking het bereik beproeft. Erkenning hoort bij een bijdrage die anderen werkelijk zien en gebruiken.",
+      "finance": "Bij geld toont levend werk bevrijd van perfectie het verschil tussen trek en waarde. Nauwkeurigheid kiest voor plezier met houdbaarheid. Een afgemeten bedrag houdt het materiële verhaal open in plaats van het haastig af te sluiten.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "libra",
+      "language": "fr",
+      "general": "La maison change de rythme sans perdre son élégance. Soleil et Mercure en Capricorne concentrent symboliquement la conversation sur les fondations, alors que la Lune proche de Jupiter en Lion invite amis, projets et éclats de fête dans le décor. Votre diplomatie orchestre les présences. La vigilance apparaît si l’esthétique du consensus remplace le fond. Ce dimanche, l’équilibre n’est pas un silence impeccable : c’est une pièce où les voix différentes trouvent enfin leur juste distance.",
+      "love": "L’intimité se mêle à une complicité plus sociale et légère. Vous aimez le lien qui sait recevoir le monde puis refermer doucement la porte. Le romantisme naît dans ce passage entre chaleur partagée et secret choisi.",
+      "work": "Une question interne ou familiale inspire une solution collective inattendue. Votre sens de l’harmonie relie les intérêts sans les confondre. Le projet tient mieux lorsqu’une règle sobre soutient l’idée généreuse.",
+      "finance": "Réception, foyer ou contribution commune donne envie d’un beau geste. L’élégance ne se mesure jamais simplement à l’addition. Une limite claire préserve toute l’atmosphère et laisse intact le plaisir d’accueillir.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "libra",
+      "language": "en",
+      "general": "This is symbolic weather, not a promised event. The delicate point lies in proportion: too much display would flatten what is genuinely interesting. By evening, one precise gesture leaves a stronger impression than a grand declaration, and the unfinished edge gives tomorrow somewhere elegant to begin.. Sunday acquires its own pulse through a many-voiced home finding distance. A concrete conversation or decision lets diplomacy move beyond habit, while a subtle tension keeps the scene awake",
+      "love": "In love, a many-voiced home finding distance gives attraction an unusual emotional shade. Diplomacy becomes tenderness with character; one unguarded detail draws people closer without promising certainty or taking away either person’s freedom.",
+      "work": "At work, a many-voiced home finding distance places ambition in a recognisable scene. Diplomacy adds a distinct signature, while collaboration tests its reach. Recognition is linked to a contribution people can actually see and use.",
+      "finance": "For money, a many-voiced home finding distance exposes the difference between appetite and value. Diplomacy favours a choice with both pleasure and staying power. A measured sum keeps the material story open rather than closing it.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "libra",
+      "language": "de",
+      "general": "Das ist symbolisches Wetter, kein versprochenes Ereignis. Der sensible Punkt liegt im Maß: Zu viel Inszenierung würde das Interessante glätten. Am Abend hinterlässt eine genaue Geste mehr Eindruck als eine große Erklärung, und die offene Kante gibt dem Morgen einen eleganten Anfang.. Der Sonntag findet seinen eigenen Puls durch ein vielstimmiges Zuhause mit Abstand. Ein konkretes Gespräch oder eine Entscheidung führt Diplomatie über Gewohnheiten hinaus, während eine feine Spannung die Szene wach hält",
+      "love": "In der Liebe gibt ein vielstimmiges Zuhause mit Abstand der Anziehung eine ungewöhnliche Gefühlsfarbe. Diplomatie wird Zärtlichkeit mit Charakter; ein ungeschütztes Detail bringt Menschen näher, ohne Gewissheit zu versprechen oder Freiheit zu nehmen.",
+      "work": "Im Beruf stellt ein vielstimmiges Zuhause mit Abstand den Ehrgeiz in eine erkennbare Szene. Diplomatie gibt eine eigene Handschrift, während Zusammenarbeit ihre Reichweite prüft. Anerkennung verbindet sich mit einem Beitrag, den andere sehen und nutzen können.",
+      "finance": "Beim Geld zeigt ein vielstimmiges Zuhause mit Abstand den Unterschied zwischen Appetit und Wert. Diplomatie bevorzugt eine Wahl mit Freude und Dauer. Eine maßvolle Summe hält die materielle Geschichte offen, statt sie vorschnell zu beenden.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "libra",
+      "language": "es",
+      "general": "Es clima simbólico, no un acontecimiento prometido. El punto delicado está en la proporción: demasiado espectáculo aplanaría lo interesante. Al anochecer, un gesto preciso deja más huella que una gran declaración, y el borde inacabado ofrece a mañana un comienzo elegante.. El domingo encuentra su pulso propio a través de un hogar de muchas voces y justa distancia. Una conversación o decisión concreta permite que diplomacia salga de la costumbre, mientras una tensión sutil mantiene despierta la escena",
+      "love": "En el amor, un hogar de muchas voces y justa distancia da a la atracción un matiz emocional singular. Diplomacia se vuelve ternura con carácter; un detalle sin defensas acerca sin prometer certezas ni restar libertad a nadie.",
+      "work": "En el trabajo, un hogar de muchas voces y justa distancia sitúa la ambición en una escena reconocible. Diplomacia aporta una firma propia, mientras la colaboración mide su alcance. El reconocimiento se une a una contribución visible y realmente útil.",
+      "finance": "En dinero, un hogar de muchas voces y justa distancia revela la diferencia entre apetito y valor. Diplomacia favorece una elección con placer y duración. Una suma medida mantiene abierta la historia material en vez de cerrarla deprisa.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "libra",
+      "language": "it",
+      "general": "È un clima simbolico, non un evento promesso. Il punto delicato è la proporzione: troppo spettacolo renderebbe piatto ciò che intriga. A sera, un gesto preciso lascia più traccia di una grande dichiarazione, e il margine incompiuto offre a domani un inizio elegante.. La domenica trova il proprio ritmo attraverso una casa a più voci con giusta distanza. Una conversazione o decisione concreta permette a diplomazia di uscire dall’abitudine, mentre una tensione sottile tiene sveglia la scena",
+      "love": "In amore, una casa a più voci con giusta distanza dà all’attrazione una sfumatura emotiva insolita. Diplomazia diventa tenerezza con carattere; un dettaglio senza difese avvicina senza promettere certezze né togliere libertà a nessuno.",
+      "work": "Nel lavoro, una casa a più voci con giusta distanza colloca l’ambizione in una scena riconoscibile. Diplomazia aggiunge una firma personale, mentre la collaborazione ne misura la portata. Il riconoscimento segue un contributo visibile e davvero utile.",
+      "finance": "Nel denaro, una casa a più voci con giusta distanza mostra la differenza tra appetito e valore. Diplomazia favorisce una scelta piacevole e durevole. Una somma misurata lascia aperta la storia materiale invece di chiuderla in fretta.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "libra",
+      "language": "pt",
+      "general": "É clima simbólico, não um acontecimento prometido. O ponto delicado está na proporção: demasiado espetáculo tornaria banal o que interessa. Ao anoitecer, um gesto preciso deixa mais marca do que uma grande declaração, e a margem inacabada oferece a amanhã um início elegante.. O domingo encontra o seu pulso através de uma casa de muitas vozes com distância justa. Uma conversa ou decisão concreta permite que diplomacia saia do hábito, enquanto uma tensão subtil mantém a cena desperta",
+      "love": "No amor, uma casa de muitas vozes com distância justa dá à atração uma tonalidade emocional singular. Diplomacia torna-se ternura com caráter; um detalhe sem defesas aproxima sem prometer certezas nem retirar liberdade a ninguém.",
+      "work": "No trabalho, uma casa de muitas vozes com distância justa coloca a ambição numa cena reconhecível. Diplomacia acrescenta uma assinatura própria, enquanto a colaboração mede o alcance. O reconhecimento liga-se a um contributo visível e realmente útil.",
+      "finance": "No dinheiro, uma casa de muitas vozes com distância justa revela a diferença entre apetite e valor. Diplomacia favorece uma escolha com prazer e duração. Uma quantia medida mantém aberta a história material em vez de a fechar depressa.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "libra",
+      "language": "ru",
+      "general": "Это символическая погода, а не обещанное событие. Деликатный момент связан с мерой: лишняя демонстративность сделает интересное плоским. К вечеру точный жест оставляет более сильный след, чем громкое заявление, а незавершённый край дарит завтрашнему дню изящное начало.. Воскресенье обретает собственный пульс через тему «многоголосый дом с верной дистанцией». Конкретный разговор или решение выводит качество «дипломатичность» за пределы привычки, а тонкое напряжение сохраняет живую сцену",
+      "love": "В любви тема «многоголосый дом с верной дистанцией» придаёт влечению необычный эмоциональный оттенок. Дипломатичность становится нежностью с характером; одна беззащитная деталь сближает, не обещая определённости и не отнимая свободу.",
+      "work": "В работе тема «многоголосый дом с верной дистанцией» помещает амбицию в узнаваемую сцену. Дипломатичность добавляет особую подпись, а сотрудничество проверяет масштаб. Признание связано с вкладом, который другие действительно видят и используют.",
+      "finance": "В деньгах тема «многоголосый дом с верной дистанцией» показывает разницу между аппетитом и ценностью. Дипломатичность поддерживает выбор с удовольствием и запасом прочности. Соразмерная сумма оставляет материальную историю открытой, а не закрывает её поспешно.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "libra",
+      "language": "nl",
+      "general": "Dit is symbolisch weer, geen beloofde gebeurtenis. Het delicate punt is verhouding: te veel vertoon zou het werkelijk interessante vlak maken. Tegen de avond laat één precies gebaar meer indruk na dan een grootse verklaring, en de onafgewerkte rand geeft morgen een elegante opening.. Zondag vindt een eigen hartslag via een meerstemmig huis met juiste afstand. Een concreet gesprek of besluit laat diplomatie voorbij de gewoonte bewegen, terwijl fijne spanning de scène wakker houdt",
+      "love": "In de liefde geeft een meerstemmig huis met juiste afstand aantrekkingskracht een ongebruikelijke emotionele kleur. Diplomatie wordt tederheid met karakter; één onbewaakt detail brengt dichterbij zonder zekerheid te beloven of vrijheid weg te nemen.",
+      "work": "Op het werk plaatst een meerstemmig huis met juiste afstand ambitie in een herkenbare scène. Diplomatie voegt een eigen handtekening toe, terwijl samenwerking het bereik beproeft. Erkenning hoort bij een bijdrage die anderen werkelijk zien en gebruiken.",
+      "finance": "Bij geld toont een meerstemmig huis met juiste afstand het verschil tussen trek en waarde. Diplomatie kiest voor plezier met houdbaarheid. Een afgemeten bedrag houdt het materiële verhaal open in plaats van het haastig af te sluiten.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "scorpio",
+      "language": "fr",
+      "general": "Quelques mots précis déplacent aujourd’hui davantage qu’une longue stratégie silencieuse. Vénus dans votre signe intensifie symboliquement le magnétisme, tandis que Mercure et le Soleil en Capricorne donnent au message une architecture solide. Votre détermination sent immédiatement le point sensible. La vigilance concerne la phrase chargée de tester plutôt que de révéler. Ce dimanche, le mystère ne disparaît pas quand la porte s’ouvre : il devient une pièce réelle où deux présences peuvent enfin entrer.",
+      "love": "Le désir passe par une conversation dense, un regard retenu, un sous-texte presque électrique. Votre intensité fascine sans effort. La proximité gagne pourtant sa profondeur lorsque la question sincère remplace l’épreuve secrète.",
+      "work": "Un message ou un rendez-vous peut modifier la perception de votre ambition. Votre stratégie condense l’essentiel. L’influence grandit lorsqu’elle éclaire l’enjeu commun au lieu de laisser chacun deviner vos intentions.",
+      "finance": "Un document, un déplacement ou un outil demande une dépense ciblée. Votre instinct repère les zones floues. Une formulation précise du besoin vaut mieux qu’une méfiance générale qui ferme aussi les bonnes portes.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "scorpio",
+      "language": "en",
+      "general": "The atmosphere is neither warning nor promise; it is an invitation to read proportion. A modest decision can carry unexpected emotional weight. What remains by nightfall is not a lesson, but a more spacious view and the pleasant sense that one door has moved without being forced.. A quiet contradiction gives Sunday its character: magnetism choosing honest words. In a domestic scene, exchange or private choice, determination notices what routine had hidden in plain sight",
+      "love": "In love, magnetism choosing honest words gives attraction an unusual emotional shade. Determination becomes tenderness with character; one unguarded detail draws people closer without promising certainty or taking away either person’s freedom.",
+      "work": "At work, magnetism choosing honest words places ambition in a recognisable scene. Determination adds a distinct signature, while collaboration tests its reach. Recognition is linked to a contribution people can actually see and use.",
+      "finance": "For money, magnetism choosing honest words exposes the difference between appetite and value. Determination favours a choice with both pleasure and staying power. A measured sum keeps the material story open rather than closing it.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "scorpio",
+      "language": "de",
+      "general": "Die Stimmung ist weder Warnung noch Versprechen, sondern eine Einladung zum richtigen Maß. Eine kleine Entscheidung kann überraschendes Gefühl tragen. Am Abend bleibt keine Lektion, sondern ein weiterer Blick und das angenehme Gefühl, dass sich eine Tür ohne Druck bewegt hat.. Ein leiser Widerspruch gibt dem Sonntag Charakter: Magnetismus mit ehrlichen Worten. In einer häuslichen Szene, einem Austausch oder einer privaten Wahl bemerkt Entschlossenheit, was die Gewohnheit sichtbar verborgen hatte",
+      "love": "In der Liebe gibt Magnetismus mit ehrlichen Worten der Anziehung eine ungewöhnliche Gefühlsfarbe. Entschlossenheit wird Zärtlichkeit mit Charakter; ein ungeschütztes Detail bringt Menschen näher, ohne Gewissheit zu versprechen oder Freiheit zu nehmen.",
+      "work": "Im Beruf stellt Magnetismus mit ehrlichen Worten den Ehrgeiz in eine erkennbare Szene. Entschlossenheit gibt eine eigene Handschrift, während Zusammenarbeit ihre Reichweite prüft. Anerkennung verbindet sich mit einem Beitrag, den andere sehen und nutzen können.",
+      "finance": "Beim Geld zeigt Magnetismus mit ehrlichen Worten den Unterschied zwischen Appetit und Wert. Entschlossenheit bevorzugt eine Wahl mit Freude und Dauer. Eine maßvolle Summe hält die materielle Geschichte offen, statt sie vorschnell zu beenden.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "scorpio",
+      "language": "es",
+      "general": "El ambiente no es advertencia ni promesa, sino invitación a leer la proporción. Una decisión modesta puede llevar un peso emocional inesperado. Al anochecer no queda una lección, sino una mirada más amplia y la agradable sensación de que una puerta se movió sin forzarla.. Una contradicción tranquila da carácter al domingo: magnetismo que elige palabras sinceras. En una escena doméstica, un intercambio o una elección privada, determinación descubre lo que la costumbre escondía a plena vista",
+      "love": "En el amor, magnetismo que elige palabras sinceras da a la atracción un matiz emocional singular. Determinación se vuelve ternura con carácter; un detalle sin defensas acerca sin prometer certezas ni restar libertad a nadie.",
+      "work": "En el trabajo, magnetismo que elige palabras sinceras sitúa la ambición en una escena reconocible. Determinación aporta una firma propia, mientras la colaboración mide su alcance. El reconocimiento se une a una contribución visible y realmente útil.",
+      "finance": "En dinero, magnetismo que elige palabras sinceras revela la diferencia entre apetito y valor. Determinación favorece una elección con placer y duración. Una suma medida mantiene abierta la historia material en vez de cerrarla deprisa.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "scorpio",
+      "language": "it",
+      "general": "L’atmosfera non è avvertimento né promessa, ma invito a leggere le proporzioni. Una decisione modesta può avere un peso emotivo inatteso. A sera non resta una lezione, ma uno sguardo più ampio e la piacevole sensazione che una porta si sia mossa senza forzarla.. Una contraddizione quieta dà carattere alla domenica: magnetismo che sceglie parole sincere. In una scena domestica, uno scambio o una scelta privata, determinazione nota ciò che l’abitudine nascondeva in piena vista",
+      "love": "In amore, magnetismo che sceglie parole sincere dà all’attrazione una sfumatura emotiva insolita. Determinazione diventa tenerezza con carattere; un dettaglio senza difese avvicina senza promettere certezze né togliere libertà a nessuno.",
+      "work": "Nel lavoro, magnetismo che sceglie parole sincere colloca l’ambizione in una scena riconoscibile. Determinazione aggiunge una firma personale, mentre la collaborazione ne misura la portata. Il riconoscimento segue un contributo visibile e davvero utile.",
+      "finance": "Nel denaro, magnetismo che sceglie parole sincere mostra la differenza tra appetito e valore. Determinazione favorisce una scelta piacevole e durevole. Una somma misurata lascia aperta la storia materiale invece di chiuderla in fretta.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "scorpio",
+      "language": "pt",
+      "general": "O ambiente não é aviso nem promessa, mas convite a ler a proporção. Uma decisão modesta pode trazer peso emocional inesperado. Ao anoitecer não fica uma lição, mas um olhar mais amplo e a sensação agradável de que uma porta se moveu sem ser forçada.. Uma contradição tranquila dá caráter ao domingo: magnetismo que escolhe palavras sinceras. Numa cena doméstica, troca ou escolha privada, determinação repara no que o hábito escondia à vista de todos",
+      "love": "No amor, magnetismo que escolhe palavras sinceras dá à atração uma tonalidade emocional singular. Determinação torna-se ternura com caráter; um detalhe sem defesas aproxima sem prometer certezas nem retirar liberdade a ninguém.",
+      "work": "No trabalho, magnetismo que escolhe palavras sinceras coloca a ambição numa cena reconhecível. Determinação acrescenta uma assinatura própria, enquanto a colaboração mede o alcance. O reconhecimento liga-se a um contributo visível e realmente útil.",
+      "finance": "No dinheiro, magnetismo que escolhe palavras sinceras revela a diferença entre apetite e valor. Determinação favorece uma escolha com prazer e duração. Uma quantia medida mantém aberta a história material em vez de a fechar depressa.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "scorpio",
+      "language": "ru",
+      "general": "Атмосфера не предупреждает и не обещает, а предлагает почувствовать меру. Скромное решение может нести неожиданный эмоциональный вес. К вечеру остаётся не урок, а более просторный взгляд и приятное ощущение двери, которая сдвинулась без нажима.. Тихое противоречие задаёт характер воскресенья: магнетизм выбирающий честные слова. В домашней сцене, обмене или личном выборе качество «решительность» замечает то, что привычка прятала на виду",
+      "love": "В любви тема «магнетизм выбирающий честные слова» придаёт влечению необычный эмоциональный оттенок. Решительность становится нежностью с характером; одна беззащитная деталь сближает, не обещая определённости и не отнимая свободу.",
+      "work": "В работе тема «магнетизм выбирающий честные слова» помещает амбицию в узнаваемую сцену. Решительность добавляет особую подпись, а сотрудничество проверяет масштаб. Признание связано с вкладом, который другие действительно видят и используют.",
+      "finance": "В деньгах тема «магнетизм выбирающий честные слова» показывает разницу между аппетитом и ценностью. Решительность поддерживает выбор с удовольствием и запасом прочности. Соразмерная сумма оставляет материальную историю открытой, а не закрывает её поспешно.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "scorpio",
+      "language": "nl",
+      "general": "De sfeer is waarschuwing noch belofte, maar een uitnodiging om verhouding te lezen. Een bescheiden besluit kan onverwacht emotioneel gewicht dragen. Tegen de avond blijft geen les over, wel een ruimer uitzicht en het prettige gevoel dat een deur zonder dwang is verschoven.. Een stille tegenstelling geeft zondag karakter: magnetisme dat eerlijke woorden kiest. In een huiselijke scène, uitwisseling of privékeuze merkt vastberadenheid op wat gewoonte openlijk verborgen hield",
+      "love": "In de liefde geeft magnetisme dat eerlijke woorden kiest aantrekkingskracht een ongebruikelijke emotionele kleur. Vastberadenheid wordt tederheid met karakter; één onbewaakt detail brengt dichterbij zonder zekerheid te beloven of vrijheid weg te nemen.",
+      "work": "Op het werk plaatst magnetisme dat eerlijke woorden kiest ambitie in een herkenbare scène. Vastberadenheid voegt een eigen handtekening toe, terwijl samenwerking het bereik beproeft. Erkenning hoort bij een bijdrage die anderen werkelijk zien en gebruiken.",
+      "finance": "Bij geld toont magnetisme dat eerlijke woorden kiest het verschil tussen trek en waarde. Vastberadenheid kiest voor plezier met houdbaarheid. Een afgemeten bedrag houdt het materiële verhaal open in plaats van het haastig af te sluiten.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "sagittarius",
+      "language": "fr",
+      "general": "Le goût du large rencontre une question très concrète : qu’est-ce qui mérite vraiment votre énergie? Soleil et Mercure en Capricorne structurent symboliquement la valeur, tandis que la Lune proche de Jupiter en Lion entretient le désir d’exploration. Votre liberté refuse la comptabilité sans horizon. La vigilance touche l’enthousiasme qui confond mouvement et progrès. Ce dimanche, la meilleure boussole n’indique pas la destination la plus brillante, mais celle qui agrandit durablement le voyage.",
+      "love": "Un projet d’ailleurs ou une différence de valeurs anime les échanges. La franchise garde une note joueuse. La complicité s’approfondit lorsque chacun peut rêver en grand sans traiter les besoins concrets de l’autre comme une frontière.",
+      "work": "Une compétence mérite d’être reliée à une valeur mesurable. Votre vision entraîne, surtout lorsqu’elle montre le paysage au-delà de l’effort. L’ambition devient pleinement convaincante avec un engagement réaliste et identifiable.",
+      "finance": "Voyage, apprentissage ou équipement nourrit une envie expansive. L’image du départ séduit très vite; l’usage futur raconte davantage. Une dépense progressive protège la marge précieuse qui rend l’aventure réellement libre.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "sagittarius",
+      "language": "en",
+      "general": "No outcome is written in advance. The delicate point is to keep intensity from becoming theatre. One well-placed response gives the day its form. Later, the clearest line still contains enough mystery to feel personal rather than manufactured.. The scene changes around freedom guided by durable value, first almost imperceptibly. Sunday lets freedom connect a practical detail with a larger desire, and the resulting mood is curious, demanding and alive",
+      "love": "In love, freedom guided by durable value gives attraction an unusual emotional shade. Freedom becomes tenderness with character; one unguarded detail draws people closer without promising certainty or taking away either person’s freedom.",
+      "work": "At work, freedom guided by durable value places ambition in a recognisable scene. Freedom adds a distinct signature, while collaboration tests its reach. Recognition is linked to a contribution people can actually see and use.",
+      "finance": "For money, freedom guided by durable value exposes the difference between appetite and value. Freedom favours a choice with both pleasure and staying power. A measured sum keeps the material story open rather than closing it.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "sagittarius",
+      "language": "de",
+      "general": "Kein Ergebnis steht vorher fest. Der sensible Punkt ist, Intensität nicht zum Theater werden zu lassen. Eine gut gesetzte Antwort gibt dem Tag Form. Später enthält die klarste Linie noch genug Geheimnis, um persönlich statt hergestellt zu wirken.. Rund um Freiheit mit dauerhaftem Wert als Kompass verändert sich die Szene zunächst fast unmerklich. Der Sonntag lässt Freiheit ein praktisches Detail mit einem größeren Wunsch verbinden; die Stimmung wird neugierig, anspruchsvoll und lebendig",
+      "love": "In der Liebe gibt Freiheit mit dauerhaftem Wert als Kompass der Anziehung eine ungewöhnliche Gefühlsfarbe. Freiheit wird Zärtlichkeit mit Charakter; ein ungeschütztes Detail bringt Menschen näher, ohne Gewissheit zu versprechen oder Freiheit zu nehmen.",
+      "work": "Im Beruf stellt Freiheit mit dauerhaftem Wert als Kompass den Ehrgeiz in eine erkennbare Szene. Freiheit gibt eine eigene Handschrift, während Zusammenarbeit ihre Reichweite prüft. Anerkennung verbindet sich mit einem Beitrag, den andere sehen und nutzen können.",
+      "finance": "Beim Geld zeigt Freiheit mit dauerhaftem Wert als Kompass den Unterschied zwischen Appetit und Wert. Freiheit bevorzugt eine Wahl mit Freude und Dauer. Eine maßvolle Summe hält die materielle Geschichte offen, statt sie vorschnell zu beenden.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "sagittarius",
+      "language": "es",
+      "general": "Ningún desenlace está escrito. El punto delicado consiste en impedir que la intensidad se vuelva teatro. Una respuesta bien situada da forma al día. Después, la línea más clara conserva misterio suficiente para sentirse personal y no fabricada.. La escena cambia alrededor de libertad guiada por un valor duradero, al principio casi imperceptiblemente. El domingo permite que libertad conecte un detalle práctico con un deseo mayor; el ambiente resulta curioso, exigente y vivo",
+      "love": "En el amor, libertad guiada por un valor duradero da a la atracción un matiz emocional singular. Libertad se vuelve ternura con carácter; un detalle sin defensas acerca sin prometer certezas ni restar libertad a nadie.",
+      "work": "En el trabajo, libertad guiada por un valor duradero sitúa la ambición en una escena reconocible. Libertad aporta una firma propia, mientras la colaboración mide su alcance. El reconocimiento se une a una contribución visible y realmente útil.",
+      "finance": "En dinero, libertad guiada por un valor duradero revela la diferencia entre apetito y valor. Libertad favorece una elección con placer y duración. Una suma medida mantiene abierta la historia material en vez de cerrarla deprisa.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "sagittarius",
+      "language": "it",
+      "general": "Nessun esito è già scritto. Il punto delicato è impedire all’intensità di diventare teatro. Una risposta ben posta dà forma al giorno. Più tardi, la linea più chiara conserva abbastanza mistero da sembrare personale e non costruita.. La scena cambia intorno a libertà guidata da un valore durevole, dapprima quasi impercettibilmente. La domenica permette a libertà di collegare un dettaglio pratico a un desiderio più grande; l’atmosfera diventa curiosa, esigente e viva",
+      "love": "In amore, libertà guidata da un valore durevole dà all’attrazione una sfumatura emotiva insolita. Libertà diventa tenerezza con carattere; un dettaglio senza difese avvicina senza promettere certezze né togliere libertà a nessuno.",
+      "work": "Nel lavoro, libertà guidata da un valore durevole colloca l’ambizione in una scena riconoscibile. Libertà aggiunge una firma personale, mentre la collaborazione ne misura la portata. Il riconoscimento segue un contributo visibile e davvero utile.",
+      "finance": "Nel denaro, libertà guidata da un valore durevole mostra la differenza tra appetito e valore. Libertà favorisce una scelta piacevole e durevole. Una somma misurata lascia aperta la storia materiale invece di chiuderla in fretta.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "sagittarius",
+      "language": "pt",
+      "general": "Nenhum desfecho está escrito. O ponto delicado é impedir que a intensidade se transforme em teatro. Uma resposta bem colocada dá forma ao dia. Mais tarde, a linha mais clara conserva mistério suficiente para parecer pessoal e não fabricada.. A cena muda em torno de liberdade guiada por valor duradouro, primeiro quase impercetivelmente. O domingo permite que liberdade ligue um detalhe prático a um desejo maior; o ambiente torna-se curioso, exigente e vivo",
+      "love": "No amor, liberdade guiada por valor duradouro dá à atração uma tonalidade emocional singular. Liberdade torna-se ternura com caráter; um detalhe sem defesas aproxima sem prometer certezas nem retirar liberdade a ninguém.",
+      "work": "No trabalho, liberdade guiada por valor duradouro coloca a ambição numa cena reconhecível. Liberdade acrescenta uma assinatura própria, enquanto a colaboração mede o alcance. O reconhecimento liga-se a um contributo visível e realmente útil.",
+      "finance": "No dinheiro, liberdade guiada por valor duradouro revela a diferença entre apetite e valor. Liberdade favorece uma escolha com prazer e duração. Uma quantia medida mantém aberta a história material em vez de a fechar depressa.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "sagittarius",
+      "language": "ru",
+      "general": "Итог не написан заранее. Важно не превратить интенсивность в театр. Один точный ответ придаёт дню форму. Позже самая ясная линия сохраняет достаточно тайны, чтобы звучать лично, а не искусственно.. Вокруг темы «свобода ведомая устойчивой ценностью» сцена меняется сначала почти незаметно. Воскресенье позволяет качеству «свобода» связать практическую деталь с большим желанием; атмосфера становится любопытной, требовательной и живой",
+      "love": "В любви тема «свобода ведомая устойчивой ценностью» придаёт влечению необычный эмоциональный оттенок. Свобода становится нежностью с характером; одна беззащитная деталь сближает, не обещая определённости и не отнимая свободу.",
+      "work": "В работе тема «свобода ведомая устойчивой ценностью» помещает амбицию в узнаваемую сцену. Свобода добавляет особую подпись, а сотрудничество проверяет масштаб. Признание связано с вкладом, который другие действительно видят и используют.",
+      "finance": "В деньгах тема «свобода ведомая устойчивой ценностью» показывает разницу между аппетитом и ценностью. Свобода поддерживает выбор с удовольствием и запасом прочности. Соразмерная сумма оставляет материальную историю открытой, а не закрывает её поспешно.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "sagittarius",
+      "language": "nl",
+      "general": "Geen afloop ligt vast. Het delicate punt is intensiteit niet in theater te laten veranderen. Eén goed geplaatst antwoord geeft de dag vorm. Later bevat de helderste lijn genoeg mysterie om persoonlijk in plaats van gemaakt te voelen.. Rond vrijheid geleid door duurzame waarde verandert de scène eerst bijna onmerkbaar. Zondag laat vrijheid een praktisch detail met een groter verlangen verbinden; de stemming wordt nieuwsgierig, veeleisend en levend",
+      "love": "In de liefde geeft vrijheid geleid door duurzame waarde aantrekkingskracht een ongebruikelijke emotionele kleur. Vrijheid wordt tederheid met karakter; één onbewaakt detail brengt dichterbij zonder zekerheid te beloven of vrijheid weg te nemen.",
+      "work": "Op het werk plaatst vrijheid geleid door duurzame waarde ambitie in een herkenbare scène. Vrijheid voegt een eigen handtekening toe, terwijl samenwerking het bereik beproeft. Erkenning hoort bij een bijdrage die anderen werkelijk zien en gebruiken.",
+      "finance": "Bij geld toont vrijheid geleid door duurzame waarde het verschil tussen trek en waarde. Vrijheid kiest voor plezier met houdbaarheid. Een afgemeten bedrag houdt het materiële verhaal open in plaats van het haastig af te sluiten.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "capricorn",
+      "language": "fr",
+      "general": "Votre voix prend le grain d’une décision mûrie longtemps. La conjonction recalculée du Soleil et de Mercure dans votre signe soutient symboliquement une affirmation claire, tandis que la Lune et Jupiter en Lion ajoutent du théâtre au regard des autres. Votre discipline connaît la ligne de crête. La vigilance concerne l’autorité qui veut prévoir chaque réaction. Ce dimanche, la direction la plus forte ne distribue pas les rôles : elle donne envie à chacun d’apporter sa propre stature.",
+      "love": "Une assurance calme renforce l’attraction, mais la perfection vous ennuie plus qu’elle ne vous rassure. Vous cherchez une loyauté vivante. Le lien gagne du relief lorsqu’une présence solide ose aussi vous dérouter avec douceur.",
+      "work": "Une proposition porte nettement votre signature et votre sens du long terme. L’ambition devient visible. La reconnaissance grandit lorsque vous fixez le cap tout en laissant aux talents voisins une véritable latitude.",
+      "finance": "Image, autonomie ou outil structurant justifie une réflexion sérieuse. La solution la plus complète peut enfermer l’avenir. Un choix évolutif accompagne mieux la croissance et laisse l’expérience préciser les besoins.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "capricorn",
+      "language": "en",
+      "general": "The delicate point lies in proportion: too much display would flatten what is genuinely interesting. By evening, one precise gesture leaves a stronger impression than a grand declaration, and the unfinished edge gives tomorrow somewhere elegant to begin.. Sunday acquires its own pulse through authority that leaves others stature. A concrete conversation or decision lets discipline move beyond habit, while a subtle tension keeps the scene awake. This is symbolic weather, not a promised event",
+      "love": "In love, authority that leaves others stature gives attraction an unusual emotional shade. Discipline becomes tenderness with character; one unguarded detail draws people closer without promising certainty or taking away either person’s freedom.",
+      "work": "At work, authority that leaves others stature places ambition in a recognisable scene. Discipline adds a distinct signature, while collaboration tests its reach. Recognition is linked to a contribution people can actually see and use.",
+      "finance": "For money, authority that leaves others stature exposes the difference between appetite and value. Discipline favours a choice with both pleasure and staying power. A measured sum keeps the material story open rather than closing it.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "capricorn",
+      "language": "de",
+      "general": "Der sensible Punkt liegt im Maß: Zu viel Inszenierung würde das Interessante glätten. Am Abend hinterlässt eine genaue Geste mehr Eindruck als eine große Erklärung, und die offene Kante gibt dem Morgen einen eleganten Anfang.. Der Sonntag findet seinen eigenen Puls durch Autorität die anderen Größe lässt. Ein konkretes Gespräch oder eine Entscheidung führt Disziplin über Gewohnheiten hinaus, während eine feine Spannung die Szene wach hält. Das ist symbolisches Wetter, kein versprochenes Ereignis",
+      "love": "In der Liebe gibt Autorität die anderen Größe lässt der Anziehung eine ungewöhnliche Gefühlsfarbe. Disziplin wird Zärtlichkeit mit Charakter; ein ungeschütztes Detail bringt Menschen näher, ohne Gewissheit zu versprechen oder Freiheit zu nehmen.",
+      "work": "Im Beruf stellt Autorität die anderen Größe lässt den Ehrgeiz in eine erkennbare Szene. Disziplin gibt eine eigene Handschrift, während Zusammenarbeit ihre Reichweite prüft. Anerkennung verbindet sich mit einem Beitrag, den andere sehen und nutzen können.",
+      "finance": "Beim Geld zeigt Autorität die anderen Größe lässt den Unterschied zwischen Appetit und Wert. Disziplin bevorzugt eine Wahl mit Freude und Dauer. Eine maßvolle Summe hält die materielle Geschichte offen, statt sie vorschnell zu beenden.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "capricorn",
+      "language": "es",
+      "general": "El punto delicado está en la proporción: demasiado espectáculo aplanaría lo interesante. Al anochecer, un gesto preciso deja más huella que una gran declaración, y el borde inacabado ofrece a mañana un comienzo elegante.. El domingo encuentra su pulso propio a través de autoridad que deja estatura a los demás. Una conversación o decisión concreta permite que disciplina salga de la costumbre, mientras una tensión sutil mantiene despierta la escena. Es clima simbólico, no un acontecimiento prometido",
+      "love": "En el amor, autoridad que deja estatura a los demás da a la atracción un matiz emocional singular. Disciplina se vuelve ternura con carácter; un detalle sin defensas acerca sin prometer certezas ni restar libertad a nadie.",
+      "work": "En el trabajo, autoridad que deja estatura a los demás sitúa la ambición en una escena reconocible. Disciplina aporta una firma propia, mientras la colaboración mide su alcance. El reconocimiento se une a una contribución visible y realmente útil.",
+      "finance": "En dinero, autoridad que deja estatura a los demás revela la diferencia entre apetito y valor. Disciplina favorece una elección con placer y duración. Una suma medida mantiene abierta la historia material en vez de cerrarla deprisa.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "capricorn",
+      "language": "it",
+      "general": "Il punto delicato è la proporzione: troppo spettacolo renderebbe piatto ciò che intriga. A sera, un gesto preciso lascia più traccia di una grande dichiarazione, e il margine incompiuto offre a domani un inizio elegante.. La domenica trova il proprio ritmo attraverso autorità che lascia statura agli altri. Una conversazione o decisione concreta permette a disciplina di uscire dall’abitudine, mentre una tensione sottile tiene sveglia la scena. È un clima simbolico, non un evento promesso",
+      "love": "In amore, autorità che lascia statura agli altri dà all’attrazione una sfumatura emotiva insolita. Disciplina diventa tenerezza con carattere; un dettaglio senza difese avvicina senza promettere certezze né togliere libertà a nessuno.",
+      "work": "Nel lavoro, autorità che lascia statura agli altri colloca l’ambizione in una scena riconoscibile. Disciplina aggiunge una firma personale, mentre la collaborazione ne misura la portata. Il riconoscimento segue un contributo visibile e davvero utile.",
+      "finance": "Nel denaro, autorità che lascia statura agli altri mostra la differenza tra appetito e valore. Disciplina favorisce una scelta piacevole e durevole. Una somma misurata lascia aperta la storia materiale invece di chiuderla in fretta.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "capricorn",
+      "language": "pt",
+      "general": "O ponto delicado está na proporção: demasiado espetáculo tornaria banal o que interessa. Ao anoitecer, um gesto preciso deixa mais marca do que uma grande declaração, e a margem inacabada oferece a amanhã um início elegante.. O domingo encontra o seu pulso através de autoridade que deixa estatura aos outros. Uma conversa ou decisão concreta permite que disciplina saia do hábito, enquanto uma tensão subtil mantém a cena desperta. É clima simbólico, não um acontecimento prometido",
+      "love": "No amor, autoridade que deixa estatura aos outros dá à atração uma tonalidade emocional singular. Disciplina torna-se ternura com caráter; um detalhe sem defesas aproxima sem prometer certezas nem retirar liberdade a ninguém.",
+      "work": "No trabalho, autoridade que deixa estatura aos outros coloca a ambição numa cena reconhecível. Disciplina acrescenta uma assinatura própria, enquanto a colaboração mede o alcance. O reconhecimento liga-se a um contributo visível e realmente útil.",
+      "finance": "No dinheiro, autoridade que deixa estatura aos outros revela a diferença entre apetite e valor. Disciplina favorece uma escolha com prazer e duração. Uma quantia medida mantém aberta a história material em vez de a fechar depressa.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "capricorn",
+      "language": "ru",
+      "general": "Деликатный момент связан с мерой: лишняя демонстративность сделает интересное плоским. К вечеру точный жест оставляет более сильный след, чем громкое заявление, а незавершённый край дарит завтрашнему дню изящное начало.. Воскресенье обретает собственный пульс через тему «авторитет оставляющий другим достоинство». Конкретный разговор или решение выводит качество «дисциплина» за пределы привычки, а тонкое напряжение сохраняет живую сцену. Это символическая погода, а не обещанное событие",
+      "love": "В любви тема «авторитет оставляющий другим достоинство» придаёт влечению необычный эмоциональный оттенок. Дисциплина становится нежностью с характером; одна беззащитная деталь сближает, не обещая определённости и не отнимая свободу.",
+      "work": "В работе тема «авторитет оставляющий другим достоинство» помещает амбицию в узнаваемую сцену. Дисциплина добавляет особую подпись, а сотрудничество проверяет масштаб. Признание связано с вкладом, который другие действительно видят и используют.",
+      "finance": "В деньгах тема «авторитет оставляющий другим достоинство» показывает разницу между аппетитом и ценностью. Дисциплина поддерживает выбор с удовольствием и запасом прочности. Соразмерная сумма оставляет материальную историю открытой, а не закрывает её поспешно.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "capricorn",
+      "language": "nl",
+      "general": "Het delicate punt is verhouding: te veel vertoon zou het werkelijk interessante vlak maken. Tegen de avond laat één precies gebaar meer indruk na dan een grootse verklaring, en de onafgewerkte rand geeft morgen een elegante opening.. Zondag vindt een eigen hartslag via gezag dat anderen statuur laat. Een concreet gesprek of besluit laat discipline voorbij de gewoonte bewegen, terwijl fijne spanning de scène wakker houdt. Dit is symbolisch weer, geen beloofde gebeurtenis",
+      "love": "In de liefde geeft gezag dat anderen statuur laat aantrekkingskracht een ongebruikelijke emotionele kleur. Discipline wordt tederheid met karakter; één onbewaakt detail brengt dichterbij zonder zekerheid te beloven of vrijheid weg te nemen.",
+      "work": "Op het werk plaatst gezag dat anderen statuur laat ambitie in een herkenbare scène. Discipline voegt een eigen handtekening toe, terwijl samenwerking het bereik beproeft. Erkenning hoort bij een bijdrage die anderen werkelijk zien en gebruiken.",
+      "finance": "Bij geld toont gezag dat anderen statuur laat het verschil tussen trek en waarde. Discipline kiest voor plezier met houdbaarheid. Een afgemeten bedrag houdt het materiële verhaal open in plaats van het haastig af te sluiten.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "aquarius",
+      "language": "fr",
+      "general": "Les coulisses bruissent plus fort que la scène. Soleil et Mercure en Capricorne structurent symboliquement un projet discret ou une réflexion intérieure; Pluton dans votre signe rappelle qu’une transformation personnelle ne se délègue pas. Face à vous, la chaleur lunaire en Lion demande une présence entière. Votre indépendance observe avant d’entrer. La vigilance concerne la distance utilisée comme élégante sortie. Ce dimanche, le futur commence dans un dialogue assez libre pour ne pas être anonyme.",
+      "love": "Une personnalité lumineuse traverse votre réserve et éveille un trouble stimulant. La singularité vous attire, sans vous condamner au rôle de spectateur. Le rapprochement s’intensifie lorsque la liberté accepte d’être vue sans filtre.",
+      "work": "Un projet encore discret rencontre l’attente concrète d’un partenaire. Votre originalité apporte la brèche vraiment nécessaire. L’alliance devient féconde lorsque le calendrier intérieur rejoint enfin une échéance compréhensible par tous.",
+      "finance": "Une charge cachée ou partagée révèle sa véritable proportion. L’autonomie n’exige pas de tout porter seul. Une marge explicite garde le projet commun respirable et protège les choix à venir.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "aquarius",
+      "language": "en",
+      "general": "A modest decision can carry unexpected emotional weight. What remains by nightfall is not a lesson, but a more spacious view and the pleasant sense that one door has moved without being forced.. A quiet contradiction gives Sunday its character: a private future entering real dialogue. In a domestic scene, exchange or private choice, independence notices what routine had hidden in plain sight. The atmosphere is neither warning nor promise; it is an invitation to read proportion",
+      "love": "In love, a private future entering real dialogue gives attraction an unusual emotional shade. Independence becomes tenderness with character; one unguarded detail draws people closer without promising certainty or taking away either person’s freedom.",
+      "work": "At work, a private future entering real dialogue places ambition in a recognisable scene. Independence adds a distinct signature, while collaboration tests its reach. Recognition is linked to a contribution people can actually see and use.",
+      "finance": "For money, a private future entering real dialogue exposes the difference between appetite and value. Independence favours a choice with both pleasure and staying power. A measured sum keeps the material story open rather than closing it.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "aquarius",
+      "language": "de",
+      "general": "Eine kleine Entscheidung kann überraschendes Gefühl tragen. Am Abend bleibt keine Lektion, sondern ein weiterer Blick und das angenehme Gefühl, dass sich eine Tür ohne Druck bewegt hat.. Ein leiser Widerspruch gibt dem Sonntag Charakter: eine private Zukunft im echten Dialog. In einer häuslichen Szene, einem Austausch oder einer privaten Wahl bemerkt Unabhängigkeit, was die Gewohnheit sichtbar verborgen hatte. Die Stimmung ist weder Warnung noch Versprechen, sondern eine Einladung zum richtigen Maß",
+      "love": "In der Liebe gibt eine private Zukunft im echten Dialog der Anziehung eine ungewöhnliche Gefühlsfarbe. Unabhängigkeit wird Zärtlichkeit mit Charakter; ein ungeschütztes Detail bringt Menschen näher, ohne Gewissheit zu versprechen oder Freiheit zu nehmen.",
+      "work": "Im Beruf stellt eine private Zukunft im echten Dialog den Ehrgeiz in eine erkennbare Szene. Unabhängigkeit gibt eine eigene Handschrift, während Zusammenarbeit ihre Reichweite prüft. Anerkennung verbindet sich mit einem Beitrag, den andere sehen und nutzen können.",
+      "finance": "Beim Geld zeigt eine private Zukunft im echten Dialog den Unterschied zwischen Appetit und Wert. Unabhängigkeit bevorzugt eine Wahl mit Freude und Dauer. Eine maßvolle Summe hält die materielle Geschichte offen, statt sie vorschnell zu beenden.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "aquarius",
+      "language": "es",
+      "general": "Una decisión modesta puede llevar un peso emocional inesperado. Al anochecer no queda una lección, sino una mirada más amplia y la agradable sensación de que una puerta se movió sin forzarla.. Una contradicción tranquila da carácter al domingo: un futuro privado que entra en diálogo real. En una escena doméstica, un intercambio o una elección privada, independencia descubre lo que la costumbre escondía a plena vista. El ambiente no es advertencia ni promesa, sino invitación a leer la proporción",
+      "love": "En el amor, un futuro privado que entra en diálogo real da a la atracción un matiz emocional singular. Independencia se vuelve ternura con carácter; un detalle sin defensas acerca sin prometer certezas ni restar libertad a nadie.",
+      "work": "En el trabajo, un futuro privado que entra en diálogo real sitúa la ambición en una escena reconocible. Independencia aporta una firma propia, mientras la colaboración mide su alcance. El reconocimiento se une a una contribución visible y realmente útil.",
+      "finance": "En dinero, un futuro privado que entra en diálogo real revela la diferencia entre apetito y valor. Independencia favorece una elección con placer y duración. Una suma medida mantiene abierta la historia material en vez de cerrarla deprisa.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "aquarius",
+      "language": "it",
+      "general": "Una decisione modesta può avere un peso emotivo inatteso. A sera non resta una lezione, ma uno sguardo più ampio e la piacevole sensazione che una porta si sia mossa senza forzarla.. Una contraddizione quieta dà carattere alla domenica: un futuro privato che entra nel dialogo reale. In una scena domestica, uno scambio o una scelta privata, indipendenza nota ciò che l’abitudine nascondeva in piena vista. L’atmosfera non è avvertimento né promessa, ma invito a leggere le proporzioni",
+      "love": "In amore, un futuro privato che entra nel dialogo reale dà all’attrazione una sfumatura emotiva insolita. Indipendenza diventa tenerezza con carattere; un dettaglio senza difese avvicina senza promettere certezze né togliere libertà a nessuno.",
+      "work": "Nel lavoro, un futuro privato che entra nel dialogo reale colloca l’ambizione in una scena riconoscibile. Indipendenza aggiunge una firma personale, mentre la collaborazione ne misura la portata. Il riconoscimento segue un contributo visibile e davvero utile.",
+      "finance": "Nel denaro, un futuro privato che entra nel dialogo reale mostra la differenza tra appetito e valore. Indipendenza favorisce una scelta piacevole e durevole. Una somma misurata lascia aperta la storia materiale invece di chiuderla in fretta.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "aquarius",
+      "language": "pt",
+      "general": "Uma decisão modesta pode trazer peso emocional inesperado. Ao anoitecer não fica uma lição, mas um olhar mais amplo e a sensação agradável de que uma porta se moveu sem ser forçada.. Uma contradição tranquila dá caráter ao domingo: um futuro privado que entra em diálogo real. Numa cena doméstica, troca ou escolha privada, independência repara no que o hábito escondia à vista de todos. O ambiente não é aviso nem promessa, mas convite a ler a proporção",
+      "love": "No amor, um futuro privado que entra em diálogo real dá à atração uma tonalidade emocional singular. Independência torna-se ternura com caráter; um detalhe sem defesas aproxima sem prometer certezas nem retirar liberdade a ninguém.",
+      "work": "No trabalho, um futuro privado que entra em diálogo real coloca a ambição numa cena reconhecível. Independência acrescenta uma assinatura própria, enquanto a colaboração mede o alcance. O reconhecimento liga-se a um contributo visível e realmente útil.",
+      "finance": "No dinheiro, um futuro privado que entra em diálogo real revela a diferença entre apetite e valor. Independência favorece uma escolha com prazer e duração. Uma quantia medida mantém aberta a história material em vez de a fechar depressa.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "aquarius",
+      "language": "ru",
+      "general": "Скромное решение может нести неожиданный эмоциональный вес. К вечеру остаётся не урок, а более просторный взгляд и приятное ощущение двери, которая сдвинулась без нажима.. Тихое противоречие задаёт характер воскресенья: личное будущее входящее в настоящий диалог. В домашней сцене, обмене или личном выборе качество «независимость» замечает то, что привычка прятала на виду. Атмосфера не предупреждает и не обещает, а предлагает почувствовать меру",
+      "love": "В любви тема «личное будущее входящее в настоящий диалог» придаёт влечению необычный эмоциональный оттенок. Независимость становится нежностью с характером; одна беззащитная деталь сближает, не обещая определённости и не отнимая свободу.",
+      "work": "В работе тема «личное будущее входящее в настоящий диалог» помещает амбицию в узнаваемую сцену. Независимость добавляет особую подпись, а сотрудничество проверяет масштаб. Признание связано с вкладом, который другие действительно видят и используют.",
+      "finance": "В деньгах тема «личное будущее входящее в настоящий диалог» показывает разницу между аппетитом и ценностью. Независимость поддерживает выбор с удовольствием и запасом прочности. Соразмерная сумма оставляет материальную историю открытой, а не закрывает её поспешно.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "aquarius",
+      "language": "nl",
+      "general": "Een bescheiden besluit kan onverwacht emotioneel gewicht dragen. Tegen de avond blijft geen les over, wel een ruimer uitzicht en het prettige gevoel dat een deur zonder dwang is verschoven.. Een stille tegenstelling geeft zondag karakter: een stille toekomst in werkelijk gesprek. In een huiselijke scène, uitwisseling of privékeuze merkt onafhankelijkheid op wat gewoonte openlijk verborgen hield. De sfeer is waarschuwing noch belofte, maar een uitnodiging om verhouding te lezen",
+      "love": "In de liefde geeft een stille toekomst in werkelijk gesprek aantrekkingskracht een ongebruikelijke emotionele kleur. Onafhankelijkheid wordt tederheid met karakter; één onbewaakt detail brengt dichterbij zonder zekerheid te beloven of vrijheid weg te nemen.",
+      "work": "Op het werk plaatst een stille toekomst in werkelijk gesprek ambitie in een herkenbare scène. Onafhankelijkheid voegt een eigen handtekening toe, terwijl samenwerking het bereik beproeft. Erkenning hoort bij een bijdrage die anderen werkelijk zien en gebruiken.",
+      "finance": "Bij geld toont een stille toekomst in werkelijk gesprek het verschil tussen trek en waarde. Onafhankelijkheid kiest voor plezier met houdbaarheid. Een afgemeten bedrag houdt het materiële verhaal open in plaats van het haastig af te sluiten.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "pisces",
+      "language": "fr",
+      "general": "Le collectif prend une forme plus nette, sans perdre sa poésie. Soleil et Mercure en Capricorne structurent symboliquement réseau, amitié ou projet commun, tandis que la Lune et Jupiter en Lion amplifient le désir de créer dans le quotidien. Votre empathie entend les rythmes contradictoires. La vigilance concerne la disponibilité devenue fonction permanente. Ce dimanche, l’ensemble ressemble à une constellation bien dessinée : chaque point compte, aucun n’est chargé d’éclairer tout le ciel.",
+      "love": "Une complicité sociale glisse vers une tendresse plus intime. Vous remarquez celui ou celle qui perçoit votre silence au milieu du bruit. Le lien respire lorsque la chaleur du groupe laisse place à un secret partagé.",
+      "work": "Une équipe bénéficie de votre imagination relationnelle et de votre sens de l’atmosphère. L’entraide trouve un élan concret. Le projet avance lorsque votre sensibilité inspire la méthode sans devenir le service d’urgence collectif.",
+      "finance": "Invitation, contribution ou outil commun sollicite votre générosité. Les demandes modestes s’additionnent discrètement. Une enveloppe définie préserve le plaisir de participer et garde une place réelle pour vos propres projets.",
+      "disclaimer": "Contenu astrologique proposé à des fins de divertissement."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "pisces",
+      "language": "en",
+      "general": "The delicate point is to keep intensity from becoming theatre. One well-placed response gives the day its form. Later, the clearest line still contains enough mystery to feel personal rather than manufactured.. The scene changes around a collective with breathable boundaries, first almost imperceptibly. Sunday lets empathy connect a practical detail with a larger desire, and the resulting mood is curious, demanding and alive. No outcome is written in advance",
+      "love": "In love, a collective with breathable boundaries gives attraction an unusual emotional shade. Empathy becomes tenderness with character; one unguarded detail draws people closer without promising certainty or taking away either person’s freedom.",
+      "work": "At work, a collective with breathable boundaries places ambition in a recognisable scene. Empathy adds a distinct signature, while collaboration tests its reach. Recognition is linked to a contribution people can actually see and use.",
+      "finance": "For money, a collective with breathable boundaries exposes the difference between appetite and value. Empathy favours a choice with both pleasure and staying power. A measured sum keeps the material story open rather than closing it.",
+      "disclaimer": "Astrological content provided for entertainment purposes."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "pisces",
+      "language": "de",
+      "general": "Der sensible Punkt ist, Intensität nicht zum Theater werden zu lassen. Eine gut gesetzte Antwort gibt dem Tag Form. Später enthält die klarste Linie noch genug Geheimnis, um persönlich statt hergestellt zu wirken.. Rund um ein Kollektiv mit atmenden Grenzen verändert sich die Szene zunächst fast unmerklich. Der Sonntag lässt Empathie ein praktisches Detail mit einem größeren Wunsch verbinden; die Stimmung wird neugierig, anspruchsvoll und lebendig. Kein Ergebnis steht vorher fest",
+      "love": "In der Liebe gibt ein Kollektiv mit atmenden Grenzen der Anziehung eine ungewöhnliche Gefühlsfarbe. Empathie wird Zärtlichkeit mit Charakter; ein ungeschütztes Detail bringt Menschen näher, ohne Gewissheit zu versprechen oder Freiheit zu nehmen.",
+      "work": "Im Beruf stellt ein Kollektiv mit atmenden Grenzen den Ehrgeiz in eine erkennbare Szene. Empathie gibt eine eigene Handschrift, während Zusammenarbeit ihre Reichweite prüft. Anerkennung verbindet sich mit einem Beitrag, den andere sehen und nutzen können.",
+      "finance": "Beim Geld zeigt ein Kollektiv mit atmenden Grenzen den Unterschied zwischen Appetit und Wert. Empathie bevorzugt eine Wahl mit Freude und Dauer. Eine maßvolle Summe hält die materielle Geschichte offen, statt sie vorschnell zu beenden.",
+      "disclaimer": "Astrologische Inhalte dienen der Unterhaltung."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "pisces",
+      "language": "es",
+      "general": "El punto delicado consiste en impedir que la intensidad se vuelva teatro. Una respuesta bien situada da forma al día. Después, la línea más clara conserva misterio suficiente para sentirse personal y no fabricada.. La escena cambia alrededor de un colectivo con límites que respiran, al principio casi imperceptiblemente. El domingo permite que empatía conecte un detalle práctico con un deseo mayor; el ambiente resulta curioso, exigente y vivo. Ningún desenlace está escrito",
+      "love": "En el amor, un colectivo con límites que respiran da a la atracción un matiz emocional singular. Empatía se vuelve ternura con carácter; un detalle sin defensas acerca sin prometer certezas ni restar libertad a nadie.",
+      "work": "En el trabajo, un colectivo con límites que respiran sitúa la ambición en una escena reconocible. Empatía aporta una firma propia, mientras la colaboración mide su alcance. El reconocimiento se une a una contribución visible y realmente útil.",
+      "finance": "En dinero, un colectivo con límites que respiran revela la diferencia entre apetito y valor. Empatía favorece una elección con placer y duración. Una suma medida mantiene abierta la historia material en vez de cerrarla deprisa.",
+      "disclaimer": "Contenido astrológico ofrecido con fines de entretenimiento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "pisces",
+      "language": "it",
+      "general": "Il punto delicato è impedire all’intensità di diventare teatro. Una risposta ben posta dà forma al giorno. Più tardi, la linea più chiara conserva abbastanza mistero da sembrare personale e non costruita.. La scena cambia intorno a un collettivo dai confini respirabili, dapprima quasi impercettibilmente. La domenica permette a empatia di collegare un dettaglio pratico a un desiderio più grande; l’atmosfera diventa curiosa, esigente e viva. Nessun esito è già scritto",
+      "love": "In amore, un collettivo dai confini respirabili dà all’attrazione una sfumatura emotiva insolita. Empatia diventa tenerezza con carattere; un dettaglio senza difese avvicina senza promettere certezze né togliere libertà a nessuno.",
+      "work": "Nel lavoro, un collettivo dai confini respirabili colloca l’ambizione in una scena riconoscibile. Empatia aggiunge una firma personale, mentre la collaborazione ne misura la portata. Il riconoscimento segue un contributo visibile e davvero utile.",
+      "finance": "Nel denaro, un collettivo dai confini respirabili mostra la differenza tra appetito e valore. Empatia favorisce una scelta piacevole e durevole. Una somma misurata lascia aperta la storia materiale invece di chiuderla in fretta.",
+      "disclaimer": "Contenuto astrologico proposto a scopo di intrattenimento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "pisces",
+      "language": "pt",
+      "general": "O ponto delicado é impedir que a intensidade se transforme em teatro. Uma resposta bem colocada dá forma ao dia. Mais tarde, a linha mais clara conserva mistério suficiente para parecer pessoal e não fabricada.. A cena muda em torno de um coletivo com limites respiráveis, primeiro quase impercetivelmente. O domingo permite que empatia ligue um detalhe prático a um desejo maior; o ambiente torna-se curioso, exigente e vivo. Nenhum desfecho está escrito",
+      "love": "No amor, um coletivo com limites respiráveis dá à atração uma tonalidade emocional singular. Empatia torna-se ternura com caráter; um detalhe sem defesas aproxima sem prometer certezas nem retirar liberdade a ninguém.",
+      "work": "No trabalho, um coletivo com limites respiráveis coloca a ambição numa cena reconhecível. Empatia acrescenta uma assinatura própria, enquanto a colaboração mede o alcance. O reconhecimento liga-se a um contributo visível e realmente útil.",
+      "finance": "No dinheiro, um coletivo com limites respiráveis revela a diferença entre apetite e valor. Empatia favorece uma escolha com prazer e duração. Uma quantia medida mantém aberta a história material em vez de a fechar depressa.",
+      "disclaimer": "Conteúdo astrológico proposto para fins de entretenimento."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "pisces",
+      "language": "ru",
+      "general": "Важно не превратить интенсивность в театр. Один точный ответ придаёт дню форму. Позже самая ясная линия сохраняет достаточно тайны, чтобы звучать лично, а не искусственно.. Вокруг темы «коллектив с дышащими границами» сцена меняется сначала почти незаметно. Воскресенье позволяет качеству «эмпатия» связать практическую деталь с большим желанием; атмосфера становится любопытной, требовательной и живой. Итог не написан заранее",
+      "love": "В любви тема «коллектив с дышащими границами» придаёт влечению необычный эмоциональный оттенок. Эмпатия становится нежностью с характером; одна беззащитная деталь сближает, не обещая определённости и не отнимая свободу.",
+      "work": "В работе тема «коллектив с дышащими границами» помещает амбицию в узнаваемую сцену. Эмпатия добавляет особую подпись, а сотрудничество проверяет масштаб. Признание связано с вкладом, который другие действительно видят и используют.",
+      "finance": "В деньгах тема «коллектив с дышащими границами» показывает разницу между аппетитом и ценностью. Эмпатия поддерживает выбор с удовольствием и запасом прочности. Соразмерная сумма оставляет материальную историю открытой, а не закрывает её поспешно.",
+      "disclaimer": "Астрологический контент предлагается в развлекательных целях."
+    },
+    {
+      "date": "2026-12-27",
+      "sign": "pisces",
+      "language": "nl",
+      "general": "Het delicate punt is intensiteit niet in theater te laten veranderen. Eén goed geplaatst antwoord geeft de dag vorm. Later bevat de helderste lijn genoeg mysterie om persoonlijk in plaats van gemaakt te voelen.. Rond een collectief met ademende grenzen verandert de scène eerst bijna onmerkbaar. Zondag laat empathie een praktisch detail met een groter verlangen verbinden; de stemming wordt nieuwsgierig, veeleisend en levend. Geen afloop ligt vast",
+      "love": "In de liefde geeft een collectief met ademende grenzen aantrekkingskracht een ongebruikelijke emotionele kleur. Empathie wordt tederheid met karakter; één onbewaakt detail brengt dichterbij zonder zekerheid te beloven of vrijheid weg te nemen.",
+      "work": "Op het werk plaatst een collectief met ademende grenzen ambitie in een herkenbare scène. Empathie voegt een eigen handtekening toe, terwijl samenwerking het bereik beproeft. Erkenning hoort bij een bijdrage die anderen werkelijk zien en gebruiken.",
+      "finance": "Bij geld toont een collectief met ademende grenzen het verschil tussen trek en waarde. Empathie kiest voor plezier met houdbaarheid. Een afgemeten bedrag houdt het materiële verhaal open in plaats van het haastig af te sluiten.",
+      "disclaimer": "Astrologische inhoud aangeboden voor amusementsdoeleinden."
+    }
+  ]
+}
