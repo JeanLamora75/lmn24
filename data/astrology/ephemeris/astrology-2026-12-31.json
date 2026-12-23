@@ -1,0 +1,402 @@
+{
+  "date": "2026-12-31",
+  "requestedDateTime": "2026-12-31T12:00:00+01:00",
+  "requestedTimezone": "Europe/Paris",
+  "requestedUtc": "2026-12-31T11:00:00+00:00",
+  "provider": "CosmyDay",
+  "providerUrl": "https://api.cosmyday.com/",
+  "retrievedAt": "2026-12-23T01:33:31.922301+01:00",
+  "attribution": "Données astronomiques : CosmyDay — https://cosmyday.com (utilisation avec attribution requise).",
+  "request": {
+    "endpoint": "POST https://api.cosmyday.com/natal",
+    "parameters": {
+      "year": 2026,
+      "month": 12,
+      "day": 31,
+      "hour": 12,
+      "minute": 0,
+      "lat": 48.8566,
+      "lon": 2.3522
+    },
+    "documentedTimeConvention": "Local time at supplied coordinates; provider resolves timezone"
+  },
+  "responseIdentification": {
+    "houseSystem": "Placidus",
+    "ascendant": 354.0459,
+    "midheaven": 267.4703,
+    "planetCount": 14,
+    "httpStatus": 200
+  },
+  "positions": [
+    {
+      "body": "Sun",
+      "longitude": 279.7683,
+      "sign": "Capricorn",
+      "retrograde": false,
+      "speedLongitude": 1.0192
+    },
+    {
+      "body": "Moon",
+      "longitude": 197.7155,
+      "sign": "Libra",
+      "retrograde": false,
+      "speedLongitude": 12.8206
+    },
+    {
+      "body": "Mercury",
+      "longitude": 279.0341,
+      "sign": "Capricorn",
+      "retrograde": false,
+      "speedLongitude": 1.6007
+    },
+    {
+      "body": "Venus",
+      "longitude": 232.9496,
+      "sign": "Scorpio",
+      "retrograde": false,
+      "speedLongitude": 0.9958
+    },
+    {
+      "body": "Mars",
+      "longitude": 159.8074,
+      "sign": "Virgo",
+      "retrograde": false,
+      "speedLongitude": 0.1203
+    },
+    {
+      "body": "Jupiter",
+      "longitude": 146.4746,
+      "sign": "Leo",
+      "retrograde": true,
+      "speedLongitude": -0.0591
+    },
+    {
+      "body": "Saturn",
+      "longitude": 8.3119,
+      "sign": "Aries",
+      "retrograde": false,
+      "speedLongitude": 0.0368
+    },
+    {
+      "body": "Uranus",
+      "longitude": 62.3188,
+      "sign": "Gemini",
+      "retrograde": true,
+      "speedLongitude": -0.0308
+    },
+    {
+      "body": "Neptune",
+      "longitude": 1.7123,
+      "sign": "Aries",
+      "retrograde": false,
+      "speedLongitude": 0.0107
+    },
+    {
+      "body": "Pluto",
+      "longitude": 304.3356,
+      "sign": "Aquarius",
+      "retrograde": false,
+      "speedLongitude": 0.0294
+    },
+    {
+      "body": "NorthNode",
+      "longitude": 321.4705,
+      "sign": "Aquarius",
+      "retrograde": true,
+      "speedLongitude": -0.0181
+    },
+    {
+      "body": "Chiron",
+      "longitude": 26.2819,
+      "sign": "Aries",
+      "retrograde": true,
+      "speedLongitude": -0.0058
+    },
+    {
+      "body": "Lilith",
+      "longitude": 282.0155,
+      "sign": "Capricorn",
+      "retrograde": false,
+      "speedLongitude": 0.1113
+    },
+    {
+      "body": "SouthNode",
+      "longitude": 141.4705,
+      "sign": "Leo",
+      "retrograde": true,
+      "speedLongitude": -0.0181
+    }
+  ],
+  "derivedAspects": [
+    {
+      "a": "Sun",
+      "b": "Mercury",
+      "type": "conjunction",
+      "separation": 0.7342,
+      "targetAngle": 0,
+      "orb": 0.7342,
+      "allowedOrb": 8
+    },
+    {
+      "a": "Sun",
+      "b": "Mars",
+      "type": "trine",
+      "separation": 119.9609,
+      "targetAngle": 120,
+      "orb": 0.0391,
+      "allowedOrb": 6
+    },
+    {
+      "a": "Sun",
+      "b": "Saturn",
+      "type": "square",
+      "separation": 88.5436,
+      "targetAngle": 90,
+      "orb": 1.4564,
+      "allowedOrb": 6
+    },
+    {
+      "a": "Sun",
+      "b": "Lilith",
+      "type": "conjunction",
+      "separation": 2.2472,
+      "targetAngle": 0,
+      "orb": 2.2472,
+      "allowedOrb": 8
+    },
+    {
+      "a": "Moon",
+      "b": "NorthNode",
+      "type": "trine",
+      "separation": 123.755,
+      "targetAngle": 120,
+      "orb": 3.755,
+      "allowedOrb": 6
+    },
+    {
+      "a": "Moon",
+      "b": "Lilith",
+      "type": "square",
+      "separation": 84.3,
+      "targetAngle": 90,
+      "orb": 5.7,
+      "allowedOrb": 6
+    },
+    {
+      "a": "Moon",
+      "b": "SouthNode",
+      "type": "sextile",
+      "separation": 56.245,
+      "targetAngle": 60,
+      "orb": 3.755,
+      "allowedOrb": 4
+    },
+    {
+      "a": "Mercury",
+      "b": "Mars",
+      "type": "trine",
+      "separation": 119.2267,
+      "targetAngle": 120,
+      "orb": 0.7733,
+      "allowedOrb": 6
+    },
+    {
+      "a": "Mercury",
+      "b": "Saturn",
+      "type": "square",
+      "separation": 89.2778,
+      "targetAngle": 90,
+      "orb": 0.7222,
+      "allowedOrb": 6
+    },
+    {
+      "a": "Mercury",
+      "b": "Lilith",
+      "type": "conjunction",
+      "separation": 2.9814,
+      "targetAngle": 0,
+      "orb": 2.9814,
+      "allowedOrb": 8
+    },
+    {
+      "a": "Venus",
+      "b": "Jupiter",
+      "type": "square",
+      "separation": 86.475,
+      "targetAngle": 90,
+      "orb": 3.525,
+      "allowedOrb": 6
+    },
+    {
+      "a": "Venus",
+      "b": "NorthNode",
+      "type": "square",
+      "separation": 88.5209,
+      "targetAngle": 90,
+      "orb": 1.4791,
+      "allowedOrb": 6
+    },
+    {
+      "a": "Venus",
+      "b": "SouthNode",
+      "type": "square",
+      "separation": 91.4791,
+      "targetAngle": 90,
+      "orb": 1.4791,
+      "allowedOrb": 6
+    },
+    {
+      "a": "Mars",
+      "b": "Lilith",
+      "type": "trine",
+      "separation": 122.2081,
+      "targetAngle": 120,
+      "orb": 2.2081,
+      "allowedOrb": 6
+    },
+    {
+      "a": "Jupiter",
+      "b": "Uranus",
+      "type": "square",
+      "separation": 84.1558,
+      "targetAngle": 90,
+      "orb": 5.8442,
+      "allowedOrb": 6
+    },
+    {
+      "a": "Jupiter",
+      "b": "NorthNode",
+      "type": "opposition",
+      "separation": 174.9959,
+      "targetAngle": 180,
+      "orb": 5.0041,
+      "allowedOrb": 8
+    },
+    {
+      "a": "Jupiter",
+      "b": "Chiron",
+      "type": "trine",
+      "separation": 120.1927,
+      "targetAngle": 120,
+      "orb": 0.1927,
+      "allowedOrb": 6
+    },
+    {
+      "a": "Jupiter",
+      "b": "SouthNode",
+      "type": "conjunction",
+      "separation": 5.0041,
+      "targetAngle": 0,
+      "orb": 5.0041,
+      "allowedOrb": 8
+    },
+    {
+      "a": "Saturn",
+      "b": "Neptune",
+      "type": "conjunction",
+      "separation": 6.5996,
+      "targetAngle": 0,
+      "orb": 6.5996,
+      "allowedOrb": 8
+    },
+    {
+      "a": "Saturn",
+      "b": "Pluto",
+      "type": "sextile",
+      "separation": 63.9763,
+      "targetAngle": 60,
+      "orb": 3.9763,
+      "allowedOrb": 4
+    },
+    {
+      "a": "Saturn",
+      "b": "Lilith",
+      "type": "square",
+      "separation": 86.2964,
+      "targetAngle": 90,
+      "orb": 3.7036,
+      "allowedOrb": 6
+    },
+    {
+      "a": "Uranus",
+      "b": "Neptune",
+      "type": "sextile",
+      "separation": 60.6065,
+      "targetAngle": 60,
+      "orb": 0.6065,
+      "allowedOrb": 4
+    },
+    {
+      "a": "Uranus",
+      "b": "Pluto",
+      "type": "trine",
+      "separation": 117.9832,
+      "targetAngle": 120,
+      "orb": 2.0168,
+      "allowedOrb": 6
+    },
+    {
+      "a": "Neptune",
+      "b": "Pluto",
+      "type": "sextile",
+      "separation": 57.3767,
+      "targetAngle": 60,
+      "orb": 2.6233,
+      "allowedOrb": 4
+    },
+    {
+      "a": "NorthNode",
+      "b": "SouthNode",
+      "type": "opposition",
+      "separation": 180.0,
+      "targetAngle": 180,
+      "orb": 0.0,
+      "allowedOrb": 8
+    },
+    {
+      "a": "Chiron",
+      "b": "SouthNode",
+      "type": "trine",
+      "separation": 115.1886,
+      "targetAngle": 120,
+      "orb": 4.8114,
+      "allowedOrb": 6
+    }
+  ],
+  "aspectRules": {
+    "separationFormula": "min(abs(lonA-lonB), 360-abs(lonA-lonB))",
+    "orbs": {
+      "conjunction": {
+        "angle": 0,
+        "orb": 8
+      },
+      "sextile": {
+        "angle": 60,
+        "orb": 4
+      },
+      "square": {
+        "angle": 90,
+        "orb": 6
+      },
+      "trine": {
+        "angle": 120,
+        "orb": 6
+      },
+      "opposition": {
+        "angle": 180,
+        "orb": 8
+      }
+    }
+  },
+  "validation": {
+    "status": "PARTIAL",
+    "editorialMode": "astronomical",
+    "longitudeRangesChecked": true,
+    "signConsistencyChecked": true,
+    "retrogradeSpeedConsistencyChecked": true,
+    "aspectArithmeticChecked": true,
+    "independentEphemerisVerification": false,
+    "notes": "La requête a été envoyée pour 12:00 heure locale de Paris, soit 11:00 UTC le 31 décembre 2026. La documentation établit la convention horaire locale et la méthode tropicale. La réponse ne répète ni l’instant calculé ni le référentiel géocentrique; le niveau reste PARTIAL. Les aspects sont recalculés avec les orbes LMN24 V4.1; cette cohérence arithmétique ne constitue pas une validation indépendante."
+  },
+  "referenceVersion": "LMN24 technical V4.1"
+}
